@@ -1,0 +1,8624 @@
+TMS44C256, TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORIES
+JUNE
+
+Performance
+
+4 Organization
+
+Tolerance)
+
+Ranges:
+ACCESS
+
+ACCESS
+
+TIME
+
+100 ns
+120 ns
+
+TMS44C25_-15
+
+150
+
+TIME
+
+(MAX)
+
+= (MAX)
+
+40 ns
+
+70 ns
+
+25 ns
+30 ns
+
+ns
+
+45 ns
+55 ns
+
+@
+
+TMS44C256 — Enhanced Page Mode
+Operation with CAS-Before-RAS Refresh
+
+@
+
+TMS44C257
+Mode
+
+— Static Column
+
+Operation
+
+with
+
+20f] vss
+
+RAS([4
+TFOjs
+AO[fs
+
+17[1)GAS
+1whG
+15[)48
+
+Alff7
+A2(fs
+
+14 A7
+13 AS
+
+A3[}9
+Vec(10
+
+12[JA5
+11[JA4
+
+19[paa
+18f)pa3
+
+(TOP VIEW)
+
+CAS-Before-RAS
+
+paifJoe
+
+260
+
+AO{Jg
+
+isfjas
+
+Ai[fio
+
+17fJA7
+
+pa2fJ2
+w3
+RAS(]4
+TFs
+
+Long Refresh Period...
+512-Cycle Refresh in 8 ms (Max)
+3-State Unlatched
+
+1988
+
+DJ PACKAGEt
+
+Decode
+
+Refresh
+@
+
+paifj1
+
+pa2{j2
+wO3
+
+READ
+OR
+WRITE
+CYCLE
+(MIN)
+190 ns
+220 ns
+260 ns
+
+ta(C)
+taiCa)
+= ttcac! —s Itc aa)
+
+(MAX)
+
+TMS44C25_-10
+TMS44C25_-12
+
+ACCESS
+
+TIME
+
+taiAl
+(trac)
+
+MAY
+
+Dynamic RAMs
+
+x
+
+Single 5-V Supply (10%
+
+— REVISED
+
+EB
+
+262,144
+
+1986
+
+N PACKAGE
+(TOP VIEW)
+
+Output
+
+vss
+
+25[]pa4
+24{]0a3
+23] CAS
+220G
+
+Lower Power Dissipation
+Texas Instruments EPIC™
+
+CMOS
+
+Process
+
+All Inputs and Clocks Are TTL Compatible
+
+aA
+A312
+VecQ13
+
+High-Reliability Plastic 20-Pin 300-Mil-Wide
+DIP or 20/26-Lead Surface Mount (SO. J)
+Package
+@
+
+@
+
+Operation of TI's Megabit CMOS DRAMs
+Can Be Controlled by TI's SN74ALS6301
+and SN74ALS6302 Dynamic RAM
+Controllers
+Operating Free-Air Temperature
+0°C to 70°C
+
+TThe packages shown
+
+high-speed,
+
+. . .
+PIN NOMENCLATURE
+
+and TMS44C257
+
+1,048,576-bit
+
+here are for pinout reference only.
+
+The DJ package is actually 75% of the length of the N
+package.
+
+description
+The TMS44C256
+
+16eJA6
+isPJA5
+14Q)A4
+
+Dynamic
+
+series are
+Random-
+
+A0-A8B
+
+Address
+
+TAS
+ba1-Da04
+
+Column-Address Strobe
+Data In/Data Out
+
+G
+
+Data-Output Enable
+
+TF
+
+Test Function
+
+W
+
+Write Enable
+
+RAS
+
+Access Memories organized as 262,144 words
+of four bits each. They employ state-of-the-art
+EPIC™ (Enhanced Process Implanted CMOS)
+technology for high performance, reliability, and
+low power at a low cost.
+
+inputs
+
+Row-Address Strobe
+
+Vec
+
+5-V
+
+vss
+
+Ground
+
+Supply
+
+operation
+enhanced
+
+page mode
+
+(TMS44C256)
+
+Page-mode operation allows faster memory access by keeping the same row address while selecting random
+column addresses. The time for row-address setup and hold and address multiplex is thus eliminated. The
+maximum number of columns that may be accessed is determined by the maximum RAS low time and
+EPIC is a trademark of Texas Instruments Incorporated.
+PRODUCTION DATA documents contain information
+Current as of publication date. Products conform to
+Specifications per the terms of Texas Instruments
+standard warranty. Production pracessing does not
+necessarily include testing of ail parameters.
+
+POST
+
+wy
+TEXAS
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+Copyright
+
+©
+
+1986,
+
+Texas
+
+Instruments Incorporated
+
+4-119
+77001
+
+TMS44€256, TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORIES
+
+olweUudAg
+
+the CAS page-mode cycle time used. With minimum CAS page cycle time, all 512 columns specified by
+column addresses AO through A8 can be accessed without intervening RAS cycles.
+Unlike conventional page-mode DRAMs, the column-address buffers in this device are activated on the
+falling edgeof RAS. The buffers act as transparent or flow-through latches while CAS is high. The falling
+edge of CAS latches the column addresses. This feature allows the TMS44C256 to operate at a higher
+data bandwidth than conventional page-mode parts, since data retrieval begins as soon as column address
+
+SINVH
+
+is valid rather than when
+
+CAS transitions low. This performance
+
+improvement
+
+is referred to as ‘’enhanced
+
+page mode.”’ Valid column address may be presented immediately after thiRA) (row address hold time)
+has been satisfied, usually well in advance of the falling edge of CAS. In this case, data is obtained after
+ta(C) max (access time from CAS low), if ta(CA) max (access time from column address) has been satisfied.
+In the event that column addresses for the next page cycle are valid at the time CAS goes high, access time
+
+for the next cycle is determined by the later occurrence of ta(C) or ta(CPp} (access time from rising edge
+of CAS).
+static column
+
+decode mode
+
+The static column
+
+decode
+
+(TMS44C257)
+
+mode
+
+of operation allows high-speed read, write, or read-modify-write by reducing
+
+the number of required signal setup, hold, and transition timings. This is achieved by first addressing the
+row and column
+
+in the normal manner,
+
+but after the first access maintain CAS
+
+low. Subsequently changing
+
+the column address produces valid data at the ta(CA). The first bit is accessed in the normal manner with
+read data coming out at ta(C) time. Similarly, write or read-modify-write cycle times can be achieved with
+appropriate
+
+toggling
+
+of W.
+
+The
+
+addresses
+
+are latched
+
+of the internal write operation the addresses
+address
+
+during
+
+the
+
+write
+
+operation,
+
+but at the
+
+completion
+
+are unlatched.
+
+(AO through A8)
+
+Eighteen address bits are required to decode 1 of 262,144 storage cell locations. Nine row-address bits
+are set up on pins AO through A8 and latched onto the chip by the row-address strobe (RAS). Then nine
+column-address bits are set up on pins AO through A8 and latched onto the chip by the column-address
+strobe (CAS). All addresses must be stable on or before the falling edges of RAS and CAS. RAS is similar
+to a chip enable in that it activates the sense amplifiers as well as the row decoder. The TMS44C256
+CAS is used as a chip select activating the output buffer, as well as latching the address bits into the
+column-address buffers. The TMS44C257 column addresses are latched only on write cycles with the
+later of the CAS or W falling edge.
+write enable
+
+(W)
+
+The read or write mode is selected through the write-enable (W) input. A logic high on the W input selects
+the read mode and a logic low selects the write mode. The write-enable terminal can be driven from standard
+TTL circuits without a pull-up resistor. The data input is disabled when the read mode is selected. When
+W goes low prior to CAS (early write), data out will remain in the high-impedance state for the entire cycle
+permitting a write operation with 6G grounded. The TMS44C257 latches the column addresses on write
+cycles with the later of CAS or W falling edge.
+data in (DQ1-DQ4)
+Data is written during a write or read-modify-write cycle. Depending on the mode ofif operation, the falling
+edgeof CAS or W strobes data into the on-chip data latch. In an early write cycle, W is brought low prior
+to CAS and the data is strobed in by CCAS with setup and hold times referenced to this signal. In a delayed
+write or read-modify-write cycle, CAS will already be low, thus the data will be strobed in by W with setup
+and hold times referenced to this signal. In a delayed or read-modify-write cycle, G must be high to bring
+the output buffers to high impedance prior to impressing data on the {/O lines.
+
+TEXAS 4%
+
+4-120
+FOST
+
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+77001
+
+TMS44C256, TMS44C257
+262,144-WORD BY 4-BiT DYNAMIC RANDOM-ACCESS MEMORIES
+data out (DQ1-D04)
+
+output
+
+becomes
+
+valid after the access
+
+time
+
+has elapsed
+
+and
+
+remains
+
+valid while
+
+CAS
+
+and
+
+G
+
+Dynamic
+
+The
+The
+
+RAMs
+
+The three-state output buffer provides direct TTL compatibility (no pull-up resistor required) with a fanout
+of two Series 74 TTL loads. Data out is the same polarity as data in. The output is in the high-impedance
+(floating) state until CAS and G are brought low. In a read cyclethe output becomes valid after the access
+time interval ta(c) that begins with the negative transition of CAS as long as ta(R) and ta(CA) are satisfied.
+are low.
+
+CAS or G going high returns it to a high-impedance state. This is accomplished by bringing G high prior
+to applying data, thus satisfying tq(GHD).-
+
+output enable (G)
+G controls the impedance of the output buffers. When Gis high, the buffers will remain in the high-impedance
+state. Bringing G low during a normal cycle will activate the output buffers putting them in the lowimpedance state. It is necessary for both RAS and CAS to be brought low for the output buffers to go
+into the low-impedance state. Once in the low-impedance state, they will remain in the low-impedance
+state until either G or CAS is brought high.
+refresh
+A refresh
+
+operation
+
+must
+
+be performed
+
+at least once
+
+every eight milliseconds
+
+to retain
+
+data.
+
+This can
+
+be
+
+achieved by strobing each of the 512 rows (AO-A8). A normal read or write cycle will refresh all bits in
+each row that is selected. A RAS-only operation can be used by holding CAS at the high (inactive) level,
+thus conserving power as the output buffer remains in the high-impedance state. Externally generated
+addresses must be used for a RAS-only refresh. Hidden refresh may be performed while maintaining valid
+data at the output pin. This is accomplished by holding CAS at Vj. after a read operation and cycling RAS
+after a specified precharge period, similar to a RAS-only refresh cycle.
+CAS-before-RAS
+
+refresh
+
+CAS-before-RAS refresh is utilized by bringing CAS low earlier than RAS >[see parameter td(CLRL)R] and
+holding it low after RAS falls [see parameter td(RLCH)RI. For successive CAS-before-RAS refresh cycles,
+CAS can remain low while cycling RAS. The external address is ignored and the refresh address is generated
+internally. The external address is also ignored during the hidden refresh option.
+
+power up
+To achieve proper device operation, an initial pause of 200 us followed by a minimum of eight initialization
+cycles is required after power up to the full Vcc level.
+test function pin
+During normal device operation, the TF pin must be either disconnected or biased at a voltage less than
+or equal
+
+to Vcc.
+
+TEXAS
+
+POST
+
+%
+
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+4-121
+77001
+
+TMS44C256, TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORIES
+
+RAM
+
+aol __ 20D9/21D0
+Al
+ag (8)
+ag (9!
+ag iD)
+(12)
+AS
+~173)
+AGB
+a7 4)
+as—18)
+ay
+RAS
+(17)
+CAS
+wf
+g
+
+116)
+
+256K
+
+x 4
+
+Lo
+262,143
+1 99017/2108 J
+b> C20[ROW]
+G23/{REFRESH ROW!
+24[PWR DWN|
+b> C211COL|
+G24
+& — -23¢22
+bans
+
+24,25EN
+
+Neos
+
+poi~ To =
+an
+(2)ee
+DO2
+bas 8!
+(19)
+DQ4—+}
+This symbol is in accardance with ANSIIEEE
+
+=
+4.2264
+
+T
+
+SINVY 2Iweudg
+
+logic symbolt
+
+Std 91-1984 and IEC Publication 617-12.
+
+wy
+
+4-122
+POST
+
+TEXAS
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+®@
+
+HOUSTON
+
+TEXAS
+
+77001
+
+TMS44C256, TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORIES
+
+c
+
+|
+
+TIMING
+
+AND
+
+CONTROL
+
+Dynamic RAMs
+
+functional block diagram
+
+|
+
+ROW
+ADDRESS
+BUFFERS
+
+(9)
+
+os
+
+a0
+
+.
+
+Al
+A2
+
+256K | ROW | 256K
+ARRAY} DECOOE | ARRAY
+SENSE AMPLIFIERS
+
+_
+
+||
+
+DATA
+
+4
+
+IN
+
+A3
+A4
+
+e| COLUMN
+ADDRESS|~J
+
+AG
+
+(9)
+
+AS
+
+\/4
+
+BUFFERS
+
+ie
+
+4
+
+COLUMN
+
+DECODE
+
+”
+
+vo
+BUFFERS
+40F 8
+
+[ow
+
+=f
+
+SELECTION
+
+Pe
+
+a7
+
+~
+
+Ag
+
+SENSE
+
+ro)
+
+AMPLIFIERS
+
+256K
+
+ROW
+
+i
+
+v
+
+REG
+
+DATA
+
+OUT
+
+REG.
+
+~
+n
+
+256K
+
+ARRAY | DECODE | ARRAY
+
+}
+Dat
+
+absolute
+
+maximum
+
+ratings over operating
+
+A
+
+free-air temperature
+
+range
+
+(unless otherwise
+
+- pad
+
+noted) t
+
+Voltage range on any pin {see Note 1). . .
+20... 00...
+ees
+-1Vto7V
+Voltage range ON VCC... eee
+ee OVto7V
+Short circuit output current... 22.
+ee
+ees
+50 mA
+Power
+
+dissipation... 2.0.0...
+ee
+eee ee
+
+Operating free-air temperature
+
+Storage temperature range
+
+range...
+
+2.0...
+
+TStresses beyond those listed under ‘Absolute Maximum
+only and
+
+functional
+
+operation
+
+of the device
+
+at these
+
+ee
+
+1W
+
+eee 0°C to 70°C
+—65°C to 150°C
+
+Ratings’’ may cause permanent damage to the device. This is a stress rating
+
+or any
+
+other conditions
+
+beyond
+
+those
+
+indicated
+
+in the
+
+‘Recommended
+
+Operating
+
+Conditions” section of this specification is not implied. Exposure to absolute-maximum-rated conditions for extended periods may affect
+device reliability.
+NOTE 1: Alt voltage values in this data sheet are with respect to Vss-
+
+wy
+
+POST
+
+TEXAS
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+4-123
+77001
+
+TMS44C256, TMS44€257
+262,144-WORD BY 4-BiIT DYNAMIC RANDOM-ACCESS MEMORIES
+recommended
+
+MIN
+
+olmeudg
+SINWY
+|
+
+operating conditions
+voltage
+
+NOM
+
+4.5
+
+MAX
+5
+
+|
+
+5.5
+
+UNIT
+
+Vec
+
+Supply
+
+Vss
+
+Supply voltage
+
+VIH
+
+High-level input voltage
+
+2.4
+
+6.5
+
+Vit
+
+Low-level input voltage {see Note 2}
+
+-1
+
+0.8
+
+v
+
+Ta
+
+Operating free-air temperature
+
+ie]
+
+70
+
+°C
+
+0
+
+Vv
+
+Vv
+Vv
+
+NOTE 2: The algebraic convention, where the more negative {less positive) limit is designated as minimum, is used in this data sheet for
+logic voltage
+
+levels only.
+
+electrical characteristics over full ranges of recommended operating conditions (unless otherwise noted)
+PARAMETER
+
+TEST
+CONDITIONS
+
+VOH
+
+High-level output voltage
+
+{OH
+
+VOL
+
+Low-level output voltage
+
+lot = 4.2 mA
+Vp
+
+|
+
+=
+
+—SmA
+
+= OVO
+Vv
+
+Input current {leakage}
+
+TMS44C€25_-10
+—
+MIN
+MAX
+2.4
+
+| TMS44C25_-15
+=
+MIN
+MAX
+
+2.4
+
+UNIT
+
+2.4
+
+Vv
+
+0.4
+
+0.4
+
+0.4
+
+Vv
+
++10
+
++10
+
++10
+
+nA
+
++10
+
++10
+
++10
+
+pA
+
+70
+
+60
+
+55
+
+mA
+
+3
+
+3
+
+3
+
+mA
+
+65
+
+55
+
+50
+
+ma
+
+45
+
+35
+
+30
+
+mA
+
+45
+
+35
+
+30
+
+mA
+
+5.8V,
+
+=S5V,
+.
+
+cc
+
+All other
+
+| TMS44C25_-12
+—
+MIN
+MAX
+
+pins
+
+=OVtoVcc
+Vo
+lo
+
+Output current (leakage)
+
+= OV to Vcc.
+Vcc = 5.5 V.
+
+|
+
+TAS high
+lec
+
+Read/write
+
+tetrdw)
+
+cycle current
+After
+
+lec2
+
+= Minimum,
+
+Veco
+
+Standby current
+
+= 5.5V
+
+1 memory
+
+ViH
+lec3
+
+Average refresh current
+
+cycie,
+
+AAS and CAS high,
+= 2.4V
+
+te(rdW)
+
+= Minimum,
+
+Vv
+
+= 5.5V,
+cycling,
+
+aM
+
+CAS high
+lec4
+
+Average
+
+page
+
+current
+
+te(P)
+Vv
+
+= minimum,
+= 5.5V,
+
+pon
+
+low,
+
+CAS cycling
+te(rdWw) = Minimum,
+lcs
+
+Average static column
+decode
+
+Vcc
+
+current
+
+= 5.5V,
+
+RAS
+
+low,
+
+CAS cycling
+
+4-124
+
+TEXAS a
+INSTRUMENTS
+u
+
+POST
+
+OFFICE
+
+BOX
+
+1443
+
+®
+
+HOUSTON,
+
+TEXAS
+
+77061
+
+TMS44C256, TMS44C0257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORIES
+capacitance
+
+over
+
+recommended
+
+supply
+
+f = 1 MHz (see Note 3)
+
+voltage
+
+range
+
+and
+
+operating
+
+free-air temperature
+
+PARAMETER
+Cita)
+
+Input capacitance, address inputs
+
+Ciwac)
+
+input capacitance,
+
+strobe
+
+Cw)
+
+Input
+
+write-enabie
+
+Co
+
+Output capacitance
+
+NOTE
+
+Capacitance,
+
+3: Vcc equal to 5.0 V
+
+MIN
+
+MAX
+
+|
+
+<
+
+6
+
+pF
+
+[sj
+fs)
+
+7
+
+pF
+
+7
+
+pF
+
+=
+
+7
+
+pF
+
+&
+
+ALT.
+
+PARAMETER
+
+a
+
+supply voltage range and operating free-air temperature
+
+range (see Figure 1)
+
+SYMBOL
+
+TMS44C25_-10
+—
+MIN
+MAX
+
+| TMS44C25_-12
+—
+MIN
+MAX
+
+| TMS44C25_-15
+—
+MIN
+MAX
+
+UNIT
+ns
+
+ta(C)
+
+Access time from CAS low
+
+tcac
+
+25
+
+30
+
+40
+
+Ta(CA)
+
+Access time from column address
+
+ICAA
+
+45
+
+55
+
+70
+
+ns
+
+ta(R)
+
+Access time from RAS low
+
+tRAC
+
+100
+
+120
+
+150
+
+ns
+
+ta(G)
+
+Access time from G low
+
+tGac
+
+25
+
+30
+
+40
+
+ns
+
+t
+
+CaP
+
+50
+
+60
+
+78
+
+" Ss
+
+tWRA
+
+30
+
+35
+
+40
+
+ns
+
+tALW
+
+95
+
+115
+
+120
+
+ns
+
+t
+
+Access
+
+a(CP]
+
+time
+
+from
+
+(TMS44C256 only!
+
+ta(WHQ)
+
+c
+~~
+
++ 0.5 V and the bias on pins under test is 0.0 V.
+
+switching characteristics over recommended
+
+column
+
+precharge
+
+Access time from W high,
+=‘ Static column decode mode
+(see Note 4) (TMS44C257
+
+only)
+
+Access time from W law,
+taiWLQ)
+tgi
+
+dis(CH)
+
+tdi
+
+dis(G)
+
+NOTES:
+
+Static column decode mode
+(see Note 4) (TMS44C257 only)
+Output disable time after CAS
+
+t
+
+high isee Note 5}
+
+Output disable time after G
+
+t
+
+high (see Note 5)
+
+OFF
+
+GOFF
+
+0
+
+25
+
+is)
+
+30
+
+0
+
+35
+
+0
+
+25
+
+0
+
+30
+
+0
+
+35
+
+"
+
+s
+
+ns
+
+4. Read-modify-write operation only.
+5. tdis(CH) 89d tdig(G) are specified when the output is no longer driven.
+
+Texas
+
+POST
+
+EXAS
+
+INSTRUMENTS
+
+OFFICE
+
+8OX
+
+1443
+
+@
+
+HOUSTON.
+
+=
+
+UNIT
+
+inputs
+input
+
+range,
+
+TEXAS
+
+4-125
+77001
+
+TMS440256
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+timing requirements over recommended
+
+1]
+
+supply voltage range and operating free-air temperature range
+
+~“<
+3
+
+ALT.
+SYMBOL
+
+| TMS44C256-15
+MIN
+MAX
+
+UNIT
+
+teird)
+
+torw)
+
+Write cycle time
+
+twc
+
+tac
+
+190
+
+220
+
+220
+
+260
+
+260
+
+ns
+
+z
+
+tetrdW)
+
+Read-write/read-modify-write
+
+evete time
+
+tawc
+
+220
+
+255
+
+305
+
+ns
+
+Page-mode read or write
+
+A
+
+55
+
+65
+
+80
+
+=
+
+1
+
+a
+
+|
+
+| TMS44C256-12
+MIN
+MAX
+
+3
+
+o
+
+4
+
+|
+
+Read cycle time {see Note 7}
+
+TMS44C256-10
+MIN
+MAX
+
+c(P}
+
+cycle time (see Note 8}
+Page-mode read-modify-write
+
+190
+
+ns
+
+PC
+
+"
+
+t
+
+5
+
+125
+
+-_
+twiCH)
+
+er
+Pulse duration,
+
+_
+tcp
+
+10
+
+twiCL)
+
+Pulse duration, CAS low {see Note 9)
+
+tcAs
+
+25
+
+twiRH)
+
+Pulse duration RAS high (precharge)
+
+tae
+
+80
+
+t
+
+Non-page-mode
+——
+
+Ras
+
+100
+
+10,000
+
+120
+
+~=10,000
+
+150
+
+10,000
+
+100
+
+100,000
+
+120
+
+100,000
+
+150
+
+100,000
+
+wiRL)
+
+CAS high
+
+1
+
+pulse
+
+‘RAS low (see Note 10)
+Page-mode
+
+t
+
+duration,
+
+t
+
+pulse duration,
+
+wiRL)P
+twiWL)
+
+RAS low (see Note 10}
+Write pulse duration
+
+*suiCa)
+
+before CAS low
+
+t
+
+Row-address
+
+t
+
+Column-address setup time
+
+sulRA}
+
+setup
+
+RASP
+twPe
+
+=—
+
+tsuiO)
+
+setup
+setup
+
+90
+
+40
+100
+
+“
+ns
+ns
+
+o
+
+0
+
+0
+
+0
+
+0
+
+0
+
+ie)
+
+ns
+
+tRCS
+
+0
+
+0
+
+0
+
+ns
+
+i¢]
+
+0
+
+0
+
+ns
+
+t
+
+t
+
+before
+
+ns
+
+Go
+
+before
+
+time
+
+ns
+
+0
+
+ASC
+ASR
+
+time
+
+_
+ns
+
+10,000
+
+25
+
+W tow (see Note 11)
+Read
+
+25
+10,000
+
+20
+
+before RAS low
+Oata
+
+30
+
+15
+
+t
+
+time
+
+16
+
+10,000
+
+DS
+
+ns
+ns
+
+tgu(rd)
+
+CAS low
+
+t
+
+suWCL!
+
+W-low setup time before
+ae
+EAS low (see Note 12}
+
+t
+
+tsu(WCH)
+
+W-low setup time before
+TAS high
+
+tCWL
+
+25
+
+30
+
+40
+
+ns
+
+tsu(WRH)
+
+W-low setup time before
+RAS high
+
+tRWL
+
+25
+
+30
+
+40
+
+ns
+
+t
+
+Column-address hold time
+moe
+
+t
+
+20
+
+20
+
+25
+
+ns
+
+16
+
+16
+
+20
+
+ns
+
+hiCA)
+
+after CAS
+
+low
+
+(see
+
+Note
+
+11)
+
+Row-address hold time
+thiRA)
+
+wCcs
+
+t
+
+after RAS low
+
+CAH
+
+RAH
+
+Continued next page.
+NOTES:
+6. Timing measurements are referenced to Vi, max and Vjy min.
+7. All cycle times assume { = 5 as.
+
+8. top) > twiCH) min + twiCL) Min + 2te.
+
+9. In a read-modify-write cycle, tq{CLWL) 49¢ tsuiWCH} Must be observed. Depending on the user's transition times. this may
+require additional TAS tow time [tw(cL}l10. In a read-modify-write cycle, tg/RLWL) 29d tsu(WRH) Must be observed. Depending on the user’s transition times, this may
+require additional RAS fow time [tw RL)!11. Later of CAS or W in write operations.
+12.
+
+Early
+
+write
+
+operation
+
+only.
+
+TEXAS
+
+4-126
+POST
+
+%
+
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+77001
+
+TMS440256
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+timing requirements over recommended
+
+(continued)
+
+supply voltage range and operating free-air temperature range
+ALT.
+
+1
+
+HIRLCA
+
+70
+
+30
+
+100
+
+ns
+
+20
+
+25
+
+30
+
+ns
+
+70
+
+85
+
+110
+
+ns
+
+0
+
+0
+
+0
+
+ns
+
+19
+
+10
+
+10
+
+ns
+
+20
+
+25
+
+30
+
+ns
+
+70
+
+85
+
+100
+
+ns
+
+tCSH
+
+100
+
+120
+
+150
+
+ns
+
+‘CRP
+
+°
+
+9
+
+°
+
+ns
+
+tRSH
+
+25
+
+30
+
+40
+
+ns
+
+50
+
+60
+
+70
+
+ns
+
+y
+
+RAS low (see Note
+
+t
+
+Read hold time after
+
+t
+
+Read hold time after
+ee
+
+13]
+
+t
+
+ERE high (see Note 15)
+RAS high (see Note 15)
+
+*niCLw)
+
+t
+
+*htRLW)
+
+Write hold time after
+——=
+RAS low (see Note 13)
+
+t
+
+ta(RLCH)
+
+EAS high
+
+td(CHRL!
+
+BAS low
+
+ta(CLRH}
+
+Delay time, CAS low ta
+RAS high
+
+Delay
+
+time,
+
+RAS
+
+low
+
+ta
+
+Delay
+
+time,
+
+CAS
+
+high
+
+to
+
+Delay
+
+time,
+
+CAS
+
+low
+
+to
+
+d(CLWL)
+
+=<
+W low (see Note 4)
+
+*gtRLCL}
+
+Delay time, RAS low to
+wee
+CAS low (see Note 14)
+
+td{CARH}
+
+—s
+
+time,
+
+column
+
+RRH
+
+WCR
+
+cwd
+t
+
+RCD
+
+t
+
+column address (see Note 14)
+Delay time, column address
+to =<
+RAS high
+Delay
+
+RCH
+
+WCH
+
+t
+
+Delay time, RAS low to
+*dIRLCA}
+
+MAX
+
+MIN
+
+address
+
+RAD
+
+a
+
+25
+
+75
+
+25
+
+90
+
+30
+
+110
+
+ns
+
+20
+
+55
+
+20
+
+65
+
+25
+
+80
+
+ns
+
+t RAL
+
+45
+
+55
+
+70
+
+ns
+
+t
+
+45
+
+55
+
+70
+
+ns
+
+100
+
+120
+
+150
+
+ns
+
+45
+
+55
+
+70
+
+ns
+
+'d(CACH)
+
+to TAS high
+
+td(RLWL}
+
+Delay time, RAS low to
+_
+W low (see Note 4)
+
+*a(CAWL)
+
+=
+to W low (see Note 4)
+
+t,‘d(GHD)
+
+Delay time, G high before
+data at Da
+
+t GDD
+
+25
+
+30
+
+40
+
+ns
+
+'AIGLRH)
+
+19 RAS high
+
+Delay time, G low
+—
+
+t
+
+20
+
+25
+
+35
+
+ns
+
+Delay
+
+time,
+
+column
+
+t
+
+address
+
+t
+
+CAL
+RWD
+
+AWD
+
+GSR
+
+o
+rs
+‘S
+@
+
+=
+
+~~
+a
+
+Continued next page.
+NOTES:
+4. Read-modify-write operation only.
+11. Later of CAS or W in write operations.
+12.
+
+Early
+
+write operation
+
+14.
+
+Maximum
+
+13. The minimum
+
+only.
+
+value is measured
+
+value
+
+specified
+
+only
+
+when tg(RLCL) '§ Set to tq/RLCL) Min as a reference.
+to guarantee
+
+access
+
+time.
+
+1. Either thyRHrd) Of th(CHrd) Must be satisfied for a read cycle.
+
+T
+
+EXAS
+
+wy
+
+INSTRUMENTS
+
+POST OFFICE BOX
+
+1443
+
+@
+
+HOUSTON.
+
+TEXAS
+
+4-127
+77001
+
+s
+4
+
+MAX
+
+DHR
+
+Write hold time after
+CAS low (see Note 12)
+
+t
+
+DH
+
+t
+
+*hiRLD)
+
+'hIRHrd)
+
+AR
+
+MIN
+
+UNIT
+
+t
+
+Column-address hold time
+——
+otter RAS low (see Note 13)
+
+MAX
+
+| TMS44C256-15
+
+MIN
+
+TAS low (see Note 11)
+Data hold time after
+
+n(CHrd)
+
+| TMS44C256-12
+
+SYMBOL
+
+Data hold time after
+*hiD)
+
+TMS44C256-10
+
+TMS440256
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+timing requirements over recommended
+
+SINVH oilueuAg
+
+(concluded)
+
+supply voltage range and operating free-air temperature range
+ALT.
+SYMBOL
+
+Delay time, RAS tow ta
+TdIRLCHIR
+t,
+t
+
+GICLRLIR
+dIRHCLIR
+
+trf
+tr
+NOTE
+
+4-
+
+eR
+
+high (see Note
+
+t
+
+16)
+
+Delay time, CAS low to
+
+RAE tow see Note 16)
+
+Delay time, RAS high to
+
+2S low (see Note 16)
+Refresh time interval
+Transition time
+
+TMS44C256-10
+MIN
+MAX
+
+CHR
+
+25
+
+30
+
+10
+
+15
+
+CSR
+
+10
+
+t
+
+RPC
+
+0
+
+0
+8
+50
+
+3
+
+3
+
+16: CAS-before-RAS refresh only.
+
+TEXAS ap
+
+128
+
+u
+
+POST
+
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+| TMS44C256-15
+MIN
+MAX
+
+25
+
+t
+
+TREF
+ty
+
+| TMS44C256-12
+MIN
+MAX
+
+HOUSTON
+
+TEXAS
+
+7700!
+
+ns
+
+ns
+
+ie]
+8
+50
+
+3
+
+UNIT
+
+8
+50
+
+ns
+
+ms
+ns
+
+TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+ALT.
+te(ra}
+to(w)
+
+Read cycle time (see Note 7)
+Write cycle time
+Read-write/read-modify-write
+
+tclrdW)
+
+cycle time
+
+tefrd)SC
+t
+
+190
+190
+
+220
+220
+
+260
+260
+
+220
+
+255
+
+305
+
+50
+
+60
+
+30
+
+ns
+
+50
+
+60
+
+90
+
+ns
+
+100
+
+420
+
+150
+
+ns
+
+tscR
+
+read-only cycle time
+Static column decode mode
+
+t
+
+c{WISC
+
+write-only
+
+te(rdW)SC
+
+Static column decade mode
+.
+.
+read-modify-write cycle time
+
+time
+
+twiCH)
+
+Pulse duration, CAS high
+
+tcp
+
+410
+
+twiCL)
+
+Pulse duration, CAS low {see Note 9)
+
+CAS
+
+20
+
+twiRH}
+
+Pulse duration, RAS high (precharge)
+
+tRp
+
+80
+
+tscRDW
+
+Non-static column decode mode
+
+pulse duration, RAS low (see Note 10)
+
+twinLip
+
+SUS column decode mode
+
+twi(WL)
+
+Write pulse duration
+
+twiCAa)
+
+Static column decode mode
+column address pulse duration
+
+t
+
+pulse duration, RAS low {see Note
+
+tu
+
+10)
+
+*suiCA)
+
+Column-address setup times
+a
+before CAS low or W low (see Note 11)
+
+Data setup time before
+—
+W low (see Note 11)
+
+tsuird)
+
+CAS low
+
+t
+
+su(WCL)
+
+tsu(WCH)
+
+setup
+
+time
+
+W-low
+
+setup
+
+TAS high
+
+t
+
+ns
+10,000
+
+ns
+
+ns
+
+45
+
+55
+
+70
+
+ns
+
+10
+
+15
+
+25
+
+ns
+
+ie)
+
+0
+
+ie]
+
+ns
+
+0
+
+0
+
+0
+
+ns
+
+0
+
+0
+
+cé]
+
+ns
+
+0
+
+0
+
+0
+
+ns
+
+°
+
+0
+
+°
+
+ns
+
+tCWL
+
+25
+
+30
+
+40
+
+ns
+
+WHCH
+
+18)
+
+9
+
+9
+
+ns
+
+t
+
+W-high setup time before
+
+160
+
+ns
+
+ADP
+
+wi
+
+ASC
+ASR
+DS
+
+tacs
+
+‘sulWHCH)
+TE high (see Note 12)
+
+=©10,000
+
+ns
+
+25
+
+t
+
+time before
+
+100
+
+150 100,000]
+
+t
+
+&AS low (see Note 12}
+
+ns
+10,000
+
+20
+
+t
+
+before
+
+35
+
+120 100,000 |
+
+Read setup time before
+
+W-low
+
+120
+
+ns
+
+25
+10,000
+
+90
+10,000
+
+ns
+ns
+
+16
+
+Row address setup time
+
+tsu(D)
+
+25
+
+MAX
+
+100 100,000 |
+
+t
+
+WW high pulse duration
+
+before RAS law
+
+RAS
+
+45
+10,000
+
+MIN
+
+twe
+t
+
+wIWH)
+
+100
+
+MAX
+
+tRASP
+
+Static column decode mode
+
+tsu(RA)
+
+cSw
+
+MIN
+
+UNIT
+
+tRC
+twc
+
+AWC
+
+MAX
+
+| TMS44C257-15
+
+MIN
+
+q
+
+twiRl)
+
+| TMS44C257-12
+
+SYMBOL
+
+Static column decode mode
+
+cycle
+
+TMS44C257-10
+
+wes
+
+Dynamic RAMs
+
+timing requirements over recommended supply voltage range and operating free-air temperature range
+
+Continued next page.
+NOTES:
+6. Timing measurements are referenced to Vi_ max and Vijy min.
+7. All cycle times assume ty = 5 ns.
+9. in a read-modify-write cycle, tayCLWL 89d tsu(WCH) Must be observed. Depending on the user's transition times, this may
+
+require additional CAS low time [twicL}]-
+
+10. In a read-modify-write cycle, tg(RLWL) 29d tsu(WAH) Must be observed. Depending on the user’s transition times, this may
+
+require additional RAS low time [tw AL)l-
+
+11. Later of CAS or W
+12.
+
+Early
+
+write
+
+in write operations.
+
+operation
+
+only.
+
+POST
+
+wip
+TEXAS
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+4-129
+7700"
+
+TMS440257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+(continued)
+
+supply voltage range and operating free-air temperature range
+ALT.
+SYMBOL
+
+SINVH
+
+olweudg
+
+timing requirements over recommended
+
+tsu(WRH)
+
+W-low setup time before
+FAS high
+
+TRWL
+
+t
+
+Read-command
+
+setup
+
+time
+
+t
+
+Column-address
+
+setup
+
+time
+
+t
+
+suIRL'd)
+
+t
+
+t
+t
+
+su(CAR)
+
+before RAS high
+
+niCA)
+
+Column-address hold time
+=
+after TAS low, W low tsee Note
+Row-address hold time
+
+hiRA}
+
+t
+t
+
+t
+
+after RAS low
+
+11)
+
+40
+
+0
+
+0
+
+50
+
+60
+
+75
+
+20
+
+20
+
+25
+
+15
+
+15
+
+20
+
+100
+
+120
+
+150
+
+20
+
+25
+
+30
+
+70
+
+85
+
+110
+
+0
+
+0
+
+0
+
+10
+
+10
+
+10
+
+ns
+
+tWCH
+
+20
+
+25
+
+30
+
+ns
+
+t
+
+WCR
+
+70
+
+85
+
+100
+
+ns
+
+t,
+
+10
+
+15
+
+15
+
+ns
+
+5
+
+5
+
+5
+
+ns
+
+tCSH
+
+100
+
+120
+
+150
+
+ns
+
+tcRP
+
+8
+
+0
+
+0
+
+ns
+
+tRSH
+
+25
+
+30
+
+40
+
+ns
+
+cwD
+
+25
+
+30
+
+40
+
+ns
+
+wRP
+CAR
+
+t
+
+CAH
+
+t
+
+RAH
+t
+
+hid)
+
+Data hold time after
+=e
+CAS low (see Note 11}
+t
+
+hIRLD)
+
+Data hold time after
+RAS low (see Note 17)
+Read hold time after
+
+t
+
+hIRHrd)
+
+'HIRLW)
+
+RRS low (see Note 17)
+
+t
+
+after RAS high
+
+Write hold time after
+
+hold
+
+time
+
+address change
+
+td{RLCH)
+
+Delay time, RAS low to
+TAS high
+
+TWICHRLI
+
+AXE low
+
+Delay time, CAS low to
+
+BRS high
+
+t
+
+Delay time, CAS low to
+=
+
+a(CLWL) — W low Isee Note 4)
+
+ARH
+
+t
+
+Delay time, CAS high ta
+
+tAICLRH)
+
+RCH
+
+t
+
+after
+
+*hiCAa)
+
+DH
+
+t
+
+AH
+OH
+
+Continued next page.
+NOTES:
+4. Read-modify-write operation only.
+41. Later of CAS or W in write operations.
+15. Either thiRHrd) Of thiCHrd) Must be satisfied for a read cycle.
+17. The minimum value is measured when tg(RLCA} is set to tq(¢RALCA) Min as a reference
+
+4-130
+
+wy
+
+TEXAS
+INSTRUMENTS
+
+POST OFFICE BOX
+
+1443
+
+@
+
+HOUSTON.
+
+TEXAS 77001
+
+ns
+
+"
+ns
+"s
+
+.
+
+S
+
+ns
+“s
+ns
+
+OHR
+
+Column-address hold time
+Output
+
+AR
+
+t
+
+RAS high (see Note 15)
+
+thiCLW)
+
+MRHCA)
+
+17)
+
+Read hold time after
+
+Write hold time after
+TRE tow
+
+UNIT
+
+30
+
+Column-address hold time
+
+CAS high (see Note 15)
+
+| TMS44C257-15
+MIN
+MAX
+
+0
+
+after RAS tow (see Note
+
+hiCHrd)
+
+| TMS44C257-12
+MIN
+MAX
+
+25
+
+hIRLCA)
+
+t
+t
+
+before HAS low
+
+TMS44C257-10
+MIN
+MAX
+
+ns
+
+TMS44C€257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORIES
+timing requirements over recommended
+
+supply voltage range and operating free-air temperature range
+
+(concluded)
+
+ALT.
+
+TMS44C257-10
+
+SYMBOL
+t
+
+t
+t
+
+GIRLCL)
+
+Delay time, RAS low to
+RS low (see Note 14}
+
+dIRLCA)
+
+column address (see Note
+
+GICARH]
+
+to AAS high
+
+Delay
+
+t
+
+time,
+
+RAS
+
+low
+
+t
+,
+t
+
+14)
+
+time,
+
+column
+
+address
+
+Delay
+
+time,
+
+column
+
+address
+
+t
+
+d(CAWL}
+
+Delay time, column address
+=
+to W low {see Note 4}
+
+t
+
+d(GHD)
+
+data at DQ
+
+t, d(GLRH)
+
+Delay time, G low
+tg RAS high
+
+t
+
+Delay time, G high before
+
+Delay time,
+tdiwa)
+
+MAX
+
+MIN
+
+MAX
+
+MIN
+
+MAX
+
+25
+
+6
+
+25
+
+90
+
+30
+
+110
+
+55
+
+20
+
+65
+
+25
+
+80
+
+UNIT
+
+Ss
+
+Cc
+~~
+
+ns
+
+a)
+
+45
+
+55
+
+70
+
+100
+
+120
+
+150
+
+45
+
+55
+
+70
+
+ns
+
+25
+
+30
+
+40
+
+ns
+
+t GSR
+
+20
+
+25
+
+35
+
+ns
+
+tow
+
+ie)
+
+0
+
+e)
+
+ns
+
+25
+
+25
+
+30
+
+ns
+
+10
+
+10
+
+15
+
+ns
+
+i¢)
+
+0)
+
+ie)
+
+ns
+
+t
+
+GOD
+
+4o
+E
+
+ns
+
+70
+
+AWD
+
+¢
+
+s
+
+55
+
+RWD
+
+ns
+
+W high to output
+
+transition from high impedance
+to active
+Delay
+
+ta(RLCH)R
+*diCLRLIR
+
+low
+
+to
+
+CAS high (see Note
+
+time,
+
+16)
+
+Delay
+——
+
+to
+
+time,
+
+RAS
+
+CAS
+
+low
+
+t
+t
+
+RAS iow (see Note 16)
+Delay time RAS high to
+
+ta(RHCLIR
+
+CAS tow (see Note
+
+tre
+tr
+
+Refresh time interval
+Transition time
+
+NOTES:
+
+CHR
+
+t
+
+16)
+
+CSR
+RPC
+
+tREF
+ty
+
+8
+50
+
+3
+
+8
+50
+
+3
+
+3
+
+8
+50
+
+ms
+ns
+
+4. Read-modify-write operation only.
+14, Maximum value specified only to guarantee access time.
+16. CAS-before-RAS refresh only.
+
+PARAMETER
+
+MEASUREMENT
+
+INFORMATION
+
+1.31 V
+
+Vec
+
+Ry
+OUTPUT
+UNDER
+TEST
+
+T
+
+Ry
+OUTPUT
+UNDER
+TEST
+
+Cr = 100 pF
+
+CL = 100 pF
+
+(a) LOAD CIRCUIT
+
+FIGURE
+
+= 5V
+
+= 2182
+
+1. LOAD
+
+CIRCUITS
+
+T
+POST
+
+FOR TIMING
+
+EXAS
+
+6OX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+LOAD CIRCUIT
+
+PARAMETERS
+
+wy
+
+INSTRUMENTS
+
+OFFICE
+
+= 8289
+
+R2 = 2950
+
+{b) ALTERNATE
+
+4-131
+77001
+
+3
+a
+
+n
+
+45
+
+RAL
+
+t
+
+Delay time, RAS low to
+—
+WH low (see Note 4)
+
+t
+
+MIN
+
+20
+
+RAD
+
+t
+
+aRLWL
+
+t
+
+| TMS44C257-15
+
+RCD
+
+to
+
+Delay
+
+| TMS44C257-12
+
+TMS44C256
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+olweudAg
+
+read cycle timing
+h
+
+RAS
+
+N
+
+SINWH
+
+|
+TAS
+CAS
+
+!
+
+tcird)
+
+bee.
+
+aaa
+
+| be—tatRECL)
+|
++
+
+1! l
+
+'hiRA)—ol
+
+“7
+
+be
+
+be
+
+tsuiRa)
+
+—~
+
+Pe
+
+tach)
+
+——o
+tdi RLCH}
+rm
+
+mt
+
+swt) —
+
+iF
+
+jet
+
+TsulCA)
+
+1
+
+y
+
+Vin
+
+\
+I
+{
+be tye; ——ed
+
+VIL
+
+!
+|
+t— ta(CHRLI——=
+Li
+
+|
+
+taicachi———>4 )
+
+seh
+
+vin
+
+:
+
+oli
+|
+
+I
+
+I |
+it Jt}
+
+tairical | ry |
+
+| ot
+| |
+
+=|
+
+twiAL}
+
+twice}
+
+————>4
+
+I
+
+|
+
+A0-A8
+
+_
+
+w
+
+|
+
+Do}.
+
+{|
+{
+ke
+
+Daa
+
+be
+
+4-132
+
+NC
+may
+
+go from
+
+1| |
+
+-
+
+fee} ——
+
+1
+
+high
+
+impedance
+
+VI
+
+/_note
+¢
+(
+
+a GLa)
+
+to an invalid
+
+data
+
+tig CH} ——
+
+I
+
+VALID
+
+——H1
+
+state
+
+|
+
+7“
+
+/
+prior to the specified
+
+TEXAS 4
+
+OST
+
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON.
+
+TEXAS
+
+77001
+
+|
+
+Von
+
+i
+
+y
+
+ae
+
+fo
+{
+
+Output
+
+tall]
+
+Va 18 _ &
+|
+
+taiR)
+
+g
+18:
+
+<—_
+
+ta CA)
+
+HI-Z:
+
+Vit
+
+1 mene
+'
+thiCHrd)
+
+ii
+
+|
+
+|
+
+NOTE
+
+Tm
+
+|
+
+Vin
+
+!
+
+!
+
+VoL
+tis)
+
+V
+
+1H
+
+Vit
+
+access
+
+time.
+
+TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+a
+
+te(rd)
+
+I b-i
+
+RAS
+
+t
+
+CAS
+
+tuna
+
+/
+
+|
+
+taiALCL} ——eef
+
+a
+
+|
+
+—taiRLCA)
+
+|
+Met Lt, tsulCA} ——
+h(RA);
+
+ROW
+
+|
+
+py
+
+pat.
+5
+
+[tet
+
+ma
+
+COLUMN
+
+uray
+
+1)
+
+om
+
+I
+
+||
+
+taiCAa)
+
+18
+
+\"
+
+ht
+
+ViL
+
+Vin
+VIL
+
+tera)
+- thiCHrd)
+
+tdisico)
+
+———4
+
+VALID
+T|
+
+el
+
+ta(R)
+
+I\
+
+SKK RAN ARAAXXXXXY
+
+he——
+
+7 wore
+NOTE
+
+HLz
+
+twiCH)——-—-»I1
+bene,
+|
+
+45050;050;6
+45450,0.6 Oil
+OXXKXKX
+DON'T CARECKKXXXX)
+
+I
+|
+pt—— tac) ——o
+|
+
+{
+
+Vin
+
+j
+
+|
+
+DON’T CARE
+
+i
+
+|
+
+hIRLCA}
+
+-_—
+po4
+
+taicHAL)
+
+{
+
+Ta{GAGH)
+Hd (CARH)
+
+Vit
+
+wi) Ot
+
+Pett
+
+:
+
+f
+
+wee
+
+"
+
+-
+
+Vin
+
+\
+
+|
+
+SCL)
+
+!
+
+A0-AB ond
+
+ICL
+
+‘dIALCH)
+
+I
+
+w
+
+H
+
+NI
+' -w|
+
+=Te
+
+~
+
+t ‘wiRL)
+
+|
+
+RAMs
+
+cycle timing
+
+Dynamic
+
+read
+
+tag)
+o> |
+ta(GLRH) ——>I
+
+Vou
+Fr
+
+>
+/
+
+iL
+
+Ke tdis(G)
+
+Vou
+Vi
+Vit
+
+NOTE
+
+18: Output may go from high impedance to an invalid data state prior to the specified access time.
+
+4
+
+POST
+
+TEXAS
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+4-133
+77001
+
+TMS440256
+262,144-WORD BY 4-BIT DYNAMIC RANDGM-ACCESS
+
+MEMORY
+
+-
+
+|
+|
+
+; co!
+
+f
+
+t
+
+; Se
+
+i
+
+CRSry
+
+I
+
+“|
+
+taALcL
+
+{
+
+b
+
+N
+
+|
+
+|
+
+tact) ———"4
+
+'
+
+twiCl)
+
+ta(RLCH)
+
+rt teuiray
+
+1
+th(RA)
+
+be ———
+
+thiRLCA)
+
+CACH} ——————al
+tdiCARH}
+{
+
+tsul CA)
+
+|
+
+Lt
+
+YY
+IM
+
+;
+
+beer
+|
+_
+
+\
+
+(
+=
+
+al
+
+tsy(D}
+
+td CHL) ————
+
+VAAALMAAVALS
+
+|
+
+*
+
+twiCH)
+
+|
+
+PY
+
+-|
+
+{
+
+-—_
+
+tsu{WRHI
+ThCLW)
+
+~
+
+CECCEECEEE
+
+CK
+
++— tw WL) ————>
+1 be thip) 4
+thiRLDI
+ma
+
+——=4}
+
+l
+
+vauo Data
+
+LECECEOCECECECECECECECEO
+
+OO"
+
+VV
+
+YVY¥V/V/
+
+OOOO
+
+KOKO
+
+i
+INSTRUMENTS
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+|H
+
+RRR SRR KR RRORNR
+
+77001
+
+VIH
+
+BE ORK RY
+
+LECOCCECECETOCECECEECETCECCES
+
+TEXAS 4%
+
+POST OFFICE ROX
+
+Varay,
+
+TERRA ERT RRR ARERR
+
+VY
+
+ViL
+
+ViL
+
+QOAAL
+
+t
+
+thiRLW)
+
+wm
+yy
+
+PY
+
+SERRA
+CARER
+Y
+
+4-134
+
+YY
+
+t suiWCLI
+
+|
+
+Dae OX
+
+VY
+
+VIL
+
+I
+
+tdiRLCA Prot thic(CA)
+|
+pe} — t tsuiwer)——ey |
+t
+T
+
+W SSGDON'T CARE
+he———
+
+|
+
+twiRH}
+
+bop
+
+|
+
+beta
+b
+y
+f=—+
+
+aod
+
+|
+
+inal
+
+Vin
+
+es
+
+|
+
+aj
+
+oe
+
+|
+
+1
+lA
+
+fo
+
+RAS
+
+TotW)
+
+twiRL)
+
+ee
+
+SINVH olweuAg
+
+early write cycle timing
+
+Vin
+
+ViH
+
+TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+——er|
+
+to(w)
+
+— [
+
+| rr
+
+«
+
+td(RLCL)
+
+—e/ be———
+
+rt tour
+[
+|
+u
+'
+thiRAl
+
+—
+
+Po
+
+A0-A8 ROX
+
+Row
+
+—
+
+|
+
+i
+
+pa.
+pa4
+
+retell
+
+hica)
+
+at
+
+thicLw)
+
+t tsuiWCL)
+
+CARE
+f=—_
+
+A
+
+———}
+tsar;
+tsu(WRH}
+
+“RIRLW)
+
+;
+
+wt) ———4
+tw
+1 be thipy
+
+tsuiD)
+
+vi
+
+DON'T CARE
+
+aon
+
+pont
+i
+laa
+
+|
+|
+
+on
+
+thiRLD)
+——1
+
+Vit
+
+tsu(WHCH)
+
+oy
+
+|
+
+oee
+
+KKK
+
+‘
+
+LAAN
+
+FOU
+
+VOY
+
+KXKKKLKN
+
+Rr CONT CARE ROARK
+
+EOE
+
+VV
+
+VY
+
+YCCOCECECESCCECEEEEECE
+
+4
+
+POST
+
+TEXAS
+INSTRUMENTS
+
+GFFICE
+
+BOX
+
+Vin
+
+ON vi
+
+:
+DON'T CARE
+
+VALID DATA
+
+cy COCUUCCENECEECECECECET
+
+"ore"
+
+Vin
+
+|
+
+R RR RRR
+RRR
+© RRRER
+
+_
+
+Vit
+
+\
+
+!
+
+COLUMN
+
+|
+
+|
+
+twiCH)
+
+/\
+N
+}
+————al_ | |
+tai cach}
+bo
+1
+taicanH)
+aot
+f+
+i |
+lt 'su
+:
+
+begat ty ALCA}
+
+FON
+
+vin
+
+tierce
+
+T
+
+Vit
+
+|
+
+rtd
+
+H
+
+)
+
+ta(CHRLI ————»
+
+it
+
+twit}
+
+td(RLCH)
+
+| b=
+
+_
+
+tgicuR) ———>4
+
+\
+
+4
+
+Vso
+
+RAS
+
+CAs
+
+ViIK
+
+on
+
+twiRL)
+
+|
+
+RAMs
+
+cycle timing
+
+Dynamic
+
+early write
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+vi
+
+CE
+
+6:6:
+
+Soy
+¢ () ()
+
+VIH
+
+R A,
+
+4-135
+77001
+
+TMS44C256, TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS
+
+MEMORIES
+
+SINVH o1weudg
+
+write cycle timing
+
+| +
+
+RAS
+
+be—te
+| [7
+
+tatRECL) —-
+
+ON|
+
+|
+
+_
+
+Pf
+
+4
+
+td (CLRHI —
+
+pe
+
+all
+
+wich)
+
+tsu(cAa)—p———oy |
+bo
+
+Vie
+
+|
+
+Vin
+
+fi I
+
+twiCH}————4
+
+oe
+{
+
+\TS vit
+
+Vin
+y
+
+.
+
+CONT
+
+eae’
+
+a's'S'S'o' SOO
+
+‘
+
+A
+
+thicAy™
+NGTE
+11 —tsuweHs
+We
+——=!
+
+t
+
+Lad
+
+be
+
+tsuiD)
+
+KY
+
+tai GHD) ——=4
+
+-
+
+thiD}
+
+VALID
+
+DATA
+
+hae
+
+Vit
+
+|
+
+HIRLW) pe———tw WL]
+4
+
+A
+
+—
+ONT
+
+= tsu( WRH)
+
+O'6'8'O'S'
+
+CARER
+
+|.
+
+thiRLD)
+
+CARE XY
+VIH'VOH
+Vir/Vor
+
+t
+
+Vin
+
+é _/
+
+Vit
+
+NOTE 11: Later of TAS or W in write operation.
+
+4-136
+
+|
+I
+
+he
+twin —>}
+bee—td CHRL] —4
+
+~|
+
+taiCARH}
+
+Pt tsuiRA)
+
+taincal L$»
++
+
+x
+
+ho
+
+tarnitcu
+
+4+
+
+thiRA)
+
+ViH
+
+f|
+
+1
+
+mS
+
+-
+
+=|
+
+NN
+—
+
+AO-A8
+
+tctw)
+
+twiRL!}
+wi
+
+TEXAS 4
+
+POST
+
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+77001
+
+TMS440256
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+‘nad
+
+| baw
+
+RAS
+
+NN
+I
+
+aol bets
+i Pr
+
+tatnucty
+
+—e
+
+7
+
+N
+
+J
+
+—_—
+
+TAS
+
+ctrdW)
+
+twiRL}
+
+|
+
+; PrtaiRica)
+
+th(RA)—ae—ot
+—_ bet tut)
+
+i
+
+p=
+
+-|
+
+twich, ————4_
+
+| fe
+
+I
+
+;
+
+tdicHRLi
+
+i!
+
+!
+|
+
+I
+
+thiRLCa) +>
+
+| PR
+
+—
+
+y
+
+beet tsuica)
+|
+r
+
+ro]
+
+Vs
+|
+
+I
+
+|
+
+V
+
+\
+|
+
+Vit
+
+I
+
+tH
+
+Vs
+
+A
+twiCH}
+
+Dynamic RAMs
+
+read-write/read-modify-write cycle timing
+
+>I
+
+|
+
+VIL
+
+|
+
+A0-A8
+id
+
+.
+
+—T
+
+ay.
+
+tHiCA) +—+
+
+:
+
+pe
+
+ene
+1
+
+w
+
+pF
+
+f
+
+bat.
+oa4
+
+TV VV UVY UV VY
+
+XXX
+
+.
+
+|
+
+|
+
+I
+
+~
+
+|
+
+\I
+
+bo—ta(G)
+
+teu WRH}
+
+—4
+
+h>—
+
+tac)
+
+tsuiD} —
+|
+
+! bee
+
+=
+
+Vit
+
+thiD)
+
+f
+
+ovation
+
+Vit
+
+TEXAS
+
+%
+
+INSTRUMENTS
+BOX
+
+1443
+
+VIH'YOH
+
+OCA AAAAAAX
+Wi Ve)
+
+Vin
+
+7
+
+OFFICE
+
+TVVVYVYTY
+
+dont cared)
+
+taisiay ||
+
+fe GO}
+
+—y
+
+POST
+
+|
+
+It
+
+vauo out
+
+re tala)
+
+tal
+
+be—
+l
+
+jt
+
+I
+
+—ot
+
+tae wu
+
+YY
+
+awa
+
+be taicewu-m Het
+
+AAXXXXXX
+
+oad
+ra
+
+dicCAwL}
+
+ra
+
+= tsulwCHi
+
+@
+
+HOUSTON
+
+TEXAS
+
+4-137
+77001
+
+TMS44C256
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+read cycle timing
+twiRH)
+—
+RAS
+
+\ }
+
+twiRLIP
+
+|
+
+11
+
+ta(RLCL)
+| ———— ta(RLCH)
+
+“|
+tT
+
+TT
+
+\
+
+|
+wi
+
+|
+
+1]
+
+N
+
+I
+
+|
+
+a
+
+A0-A8
+
+:
+
+ROW
+
+NM
+
+,
+
+_
+
+Le ¢
+—l
+faIRLCAl
+be—t-——
+tsutrd)
+Pt
+r 4
+|
+
+!
+
+|
+
+|
+
+I
+
+{
+
+|
+
+T
+
+IDZALAAALALS
+
+|
+|
+|
+
+T
+
+pa4
+
+X|
+
+NOTE 18
+
+.
+
+|
+
+vit
+
+|
+
+||J
+
+{
+
+CECLELELNEOE
+
+XXX
+
+DON'T CARE
+
+l
+l
+b=—— third)
+to
+1
+hIRHrd) 4
+
+rtacaym
+NOTE 20 I
+
+|
+
+y
+
+|
+
+T
+
+be _ tac)
+
+——=y
+
+NOTE 20
+NOTE 19
+
+(q
+
+{
+
+—™1
+
+(X)
+
+VIH
+Vit
+
+i
+
+& VIH
+Vit
+
+——
+VALID OUT
+
+I
+
+tdisiCH}
+
+{
+|
+
+|
+
+a
+
+It
+u
+
+G
+
+NOTES:
+
+ta(G)
+
+|
+
+1 |
+| |
+
+I
+
+r
+
+|
+
+||
+
+dH
+
+>
+
+VIL
+
+|
+
+|
+
+T
+
+|
+
+VIH
+
+COLUMN
+
+{
+
+__ 1
+|
+
+t
+
+COKKAAAAAADKAN
+
+T
+
+|
+
+Vin
+
+I |
+
+/
+
+ta(CARHIT
+
+|
+
+{
+|
+|{
+
+talc) tea
+
+tain
+
+_t
+
+VAV AV AVAVAV AT,
+
+1
+
+td(CHRL) —"
+| |
+
+be taicLRH———w4
+\
+
+le +
+_
+p
+“aICACHI™
+
+thica)
+
+if
+
+m—
+!
+
+ctP)
+
+\
+
+| p>
+
+he—— taica)
+
+|
+
+hee
+
+pai.
+
+{
+\
+
+T
+
+T
+
+wicHr
+
+DON'T CARE
+
+T
+
+4
+
+_
+
+wi
+
+{
+|
+
+COLUMN
+
+T
+
+po
+
+|
+
+|
+
+:
+
+bae-t,
+
+|
+
+VK
+|
+i
+
+A
+
+peat rs
+teuical oe
+|
+
+|
+
+retnra mt
+
+(
+
+—
+
+H
+
+I
+th(RLCA) >
+
+beet
+tsu(RA)
+|
+i
+I
+
+F
+[
+
+wiclT——t
+
+1 |
+
+2
+
+°
+
+SINVYH DlueuAg
+
+enhanced page-mode
+
+/
+
+y
+
+Ou
+
+VoL
+
+tdis(G)
+Vin
+VIL
+
+18. Output may go from high impedance to an invalid data state pnor to the specified access time.
+19.
+
+A write cycle or read-modify-write cycle can be mixed
+
+with the read cycles as !ong as the write and read-modify-write timing
+
+specifications are not violated.
+20. Access time is ta(cp) OF tajcA) dependent.
+
+4-138
+
+TEXAS
+
+POST
+
+4%
+
+INSTRUMENTS
+
+OFFICE
+
+8Ox
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+77001
+
+TMS44C256
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+write
+
+cycle
+
+timing
+
+|
+
+onl
+—al
+
+twiRLIP
+
+zi
+
+i
+
+(
+
+[ rm
+
+tgiRLCH)
+
+[
+
+|it be ——
+
+tt
+
+—
+
+TAS
+
+|
+
+\
+
+|
+
+AO0-A8
+
+Nf
+
+tare)
+tsu(CA)-™}
+
+J
+
+~—-
+
++*+—>! | jp--———— tp} =
+—oP) |
+fa twicHi-et
+|
+
+\
+
+I!
+
+/ i
+!
+
+\
+
+|
+
+{
+t
+
+ROW
+
+i
+
+|
+
+1
+tgiarcal—o
+
+|
+
+x
+
+COLUMN
+
+A
+
+te
+
+T
+bel
+
+ped
+
+twiwiyod
+
+y
+
+a
+
+—
+
+NOTES:
+
+| |
+
+>
+
+COLUMN
+
+I
+
+ViH
+
+VIH
+
+VIL
+
+j
+!
+|
+
+Vv
+
+IH
+
+VIL
+
+—al
+
+tsuiweH)—
+
+KY
+
+VALID DATA
+
+|
+H
+
+|
+
+KAA
+
+;,
+
+A
+
+ViH
+
+Y
+
+ViL
+
+!
+baa |
+I
+
+thiD}
+NOTE 22
+
+DQ1po4a
+
+a
+|
+
+T
+
+tsuiwoH|
+
+ve.
+
+i
+
+|
+
+be—— ta(CHRL —|
+Cr |
+1
+qT +
+
+be— taicacHimy |
+be ——— taicaniy}
+
+ON
+
+T
+
+\
+
+twiRHI
+
+ta(cLRHti—>} |
+
+it
+
+| >
+thiaca)
+1-4 ;
+tnira) —
+I
+tcay——>4
+| FP
+|
+1
+|
+if
+FeL teuiRa)
+i
+H
+!
+
+be —
+
+Ww
+
+ol
+
+twicL)
+
+|
+
+RAMs
+
+page-mode
+
+Dynamic
+
+enhanced
+
+IN
+
+I
+
+‘m
+
+Fe td(GHD)
+
+21. A read cycle or a read-modify-write cycle can be intermixed with the write cycles as long as the read and read-modify-write
+timing
+
+specifications
+
+are not
+
+violated.
+
+22. Referenced to CAS or W, whichever occurs last.
+
+EXAS
+
+wy
+
+INSTRUMENTS
+
+POST OFFICE BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+4-139
+7700"
+
+TMS440256
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+page-mode
+
+__
+
+AAS
+
+Ki
+
+SINWY
+
+olueUdg
+
+enhanced
+
+read-modify-write
+
+cycle timing
+
+bee
+
+k
+
+|
+
+r—
+
+taiRLCL}——t
+
+ae
+
++ pe
+
+tick)my
+
+P|
+4)
+3
+
+I
+|| b-—_——_§ t hIRLCAI tj
+
+th(RA} ate!
+
+rc
+
+cL
+
+|
+
+—~
+
+tainucay +=
+|
+
+A0-A8
+
+Xe
+
+———-t
+
+1
+
+COLUMN
+
+{
+
+ii!
+
+PX
+
+Lt!
+r+
+
+1I | ‘aroun
+
+|
+
+e+
+
+tt
+
+|
+
+VE
+
+RY
+
+|
+
+H
+
+J
+COLUMN
+
+————>4
+
+a:
+
+a ro,
+
+wok
+
+je
+
+tev(D let Pe
+
+¢ vauo =X
+
+NOTES:
+
+taig)
+
+tsulweH)
+
+iH
+
+ARE XXXX
+~
+
+iH
+
+ViL
+
+—
+
+{
+
+|
+
+I
+
+tsuiwaH)
+VIH
+
+Vit
+
+(1 ——rt
+tac)
+
+i
+
+“4
+
+|
+
+p++
+
+I
+
+|
+
+et
+
+NOTE 18
+
+vaio w SRRK GAP
+
+Im
+aa tatC)
+beet tac
+f=— tar) —ep
+\ ho
+
+taiCHRL ~_
+
+Vit
+
+|
+a
+
+Vit
+
+AI
+
+\ || NOTE 18
+
+860666606666.
+
+{
+
+v
+
+-—|
+
+I
+
+twiCH)
+
+:
+
+l (
+
+td {RLWL)
+
+r-
+
+tai CLRH}—————x|
+
+ViH
+
+|
+
+|
+
+taicawL|
+
+|
+
+thicay
+
+rt tac
+
+tsu(ray-h—_ to
+
+Bas
+
+, ti
+
+aN
+-——
+
+be t d(RLCH)ath
+—————4{ 4
+
+|
+
+tsu(RA)
+
+twiRH}) —~
+
+twiRLIP
+
+tdis(G@) +>
+
+istg)
+
+td(GHD)
+
+f
+
+\
+
+/
+
+i
+
+|
+
+v IH
+
+18. Output may go from high impedance to an invalid data state prior to the specified access time.
+23.
+
+A read or a write cycle can be intermixed with read-modify-write cycles as long as the read and write cycle timing specifications
+
+are not violated.
+
+EXAS
+
+4-140
+POST
+
+wy
+
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+77001
+
+TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+1
+
+I
+
+!
+
+ino
+anva
+
+pea
+
+HO18IP:
+
+tise,
+
+\
+
+i
+
+Siweudg
+
+Wa
+HIA
+
+Wa
+
+HO,
+
+W
+
+!
+
+HOM,
+
+el
+
+‘aWI]
+
+COCCCS
+
+je
+
+|
+|
+
+(HH19)P;
+
+SS|90R
+
+(p1)2,
+
+palploads
+
+a1e\S
+
+COUCTS,
+
+AREY
+
+(HO),
+
+lo
+
+1
+
+eep
+
+—
+
+a
+
+ay] 0} JOUd
+
+l
+
+'
+
+d(T),
+
+be——
+
+—____»l
+
+RERARK_twwmicg
+
+SOON
+u
+
+(early
+
+ho
+
+;
+<<
+
+1
+
+"la
+YY?
+
+I
+a (TYHOIP,
+
+i ore ‘8
+po EV ONS;
+
+(WOH
+
+wwnroo —
+
+A
+
+=
+
+!
+'
+
+|
+
+| -—_—r-
+
+_——
+
+|
+
+I
+
+pI}eAu!
+
+ue O} BdUepedU!
+
+(ovals
+I
+
+rl To
+73
+(WOWWP:
+
+wom
+
+“ne
+
+fe
+
+yBiy
+
+~~
+
+|
+|
+
+wos
+
+—
+
+|
+
+inding
+
+pod
+“LOG
+
+06 Aew
+
+Led pe
+gypsy
+
+T ten wl
++
+
+(HOTH)Py
+
+>|
+
+|
+
+(Paqy}ns,
+wna
+
+oT,
+
+pot10) ren}
+i]
+
+aoe
+
+sv-0vV
+
+‘gL
+
+JLON
+
+77001
+
+TEXAS
+
+HOUSTON
+
+@
+
+1443
+
+BOX
+
+OFFICE
+
+Hn RIX
+Mh
+
+HIA
+Ta
+Hi,
+
+(He),
+
+it
+poe
+
+jo
+
+4-141
+
+TEXAS 4%
+IN STRUMENTS
+
+POST
+
+s
+iw
+
+it
+ior
+i>
+
+SINWH
+
+static column decode mode read timing with CAS cycling
+
+TMS44C256, TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS
+
+olweudg
+
+static column
+
+decode
+
+mode
+
+read
+
+cycle timing
+
+k
+
+SINWH
+
+RAS
+
+I
+i
+—~
+!
+ao
+
+o-as
+A0-A\
+
+Vin
+
+i
+
+fl
+
+ta ALCL} —}
+
+mat t H(RA)
+
+bob
+
+teu)
+
+T
+
+peel
+
+bot
+
+\
+
+{
+
+|
+
+Tonaise
+
+Vi
+
+rm tsu(CAR)
+
+tsuiAtrai
+
+XY
+%
+8)
+
+pai--
+
+[
+
+1a —twiCA)—ed
+
+Hi
+
+\
+
+{
+
+beet taic)
+I
+$$]
+7
+
+ouT
+
+CARE
+
+TK
+
+thiRHrd)
+
+|
+
+Xy "
+IL
+
+—
+
+[
+
+y
+
+ROS
+
+rm—=rtncaal
+VALID
+OUT
+
+| RR
+
+PON TARR)
+
+OXX CARE
+
+vauD
+
+YY
+
+disiGi-e4
+
+\
+
+/
+
+IH
+
+VIL
+Vou
+
+QUT
+
+te
+
+wore
+G
+
+=
+
+Y
+
+|
+pny
+
+SN NOTE i VALID REON
+
+pa4a
+
+Vv
+
+Xone
+x CARE XOX!
+*¥’)
+
+COLUMN
+T
+
+td{RLCA)
+
+on
+IH
+| poet thiRHCA)
+Vv IL
+!
+
+J
+
+=
+
+I!
+
+(X! ROW NI
+
+w %XX
+0)
+
+|
+
+fet
+
+{
+
+DO
+
++|
+
+thiRLCA]
+
+I
+
+cas
+
+tw(RH) ae
+
+twiRLIP
+
+1 p—
+_
+
+MEMORIES
+
+Vou
+
+t
+
+ViH
+Vit
+
+NOTE
+
+18:
+
+Output
+
+may
+
+go from
+
+high
+
+impedance
+
+to an
+
+invalid
+
+data
+
+state
+
+prior to the specified
+
+4%
+
+4-142
+POST
+
+TEXAS
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+77001
+
+access
+
+time.
+
+TMS440257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+‘wiRH) t+
+twiRLP
+
+=i i
+
+td(ALCH}
+N
+trl
+
+(
+
+be—
+
+eae
+
+ol
+
+X)
+
+Ao-as()yy
+i
+
+.
+
+et fsuiRAl
+
+| tee thina
+1
+or
+a
+f
+(
+
+re
+—ICAI
+
+COLUMN
+
+tT
+| pty ‘ ta(RLCA)
+eet -thiD)
+—~ Pep tsu(Alra} !
+
+I
+H
+
+|
+
+—wl
+
+I
+
+COLUMN
+
+t suCA) ol 1 po
+tt
+
+|
+
+b—thiRLD};
+
+|
+
+l
+
+beet
+
+b-=———te(wig¢ ——>!
+
+td(CLRH) +=-———>
+
+|
+
+# ||
+
+Vues
+
+1 Noy tt
+
+{
+
+H
+
+He tdi CHALey
+1! ||
+
+|
+Ii
+
+VALID
+IN
+
+tiga)
+|
+
+1
+
+I
+
+I
+
+COLUMN
+
+I
+
+Vin
+
+1
+
+'
+
+ft
+
+VIH
+
+‘/
+\
+
+v
+
+tw (We}
+
+*nid)
+
+vawp
+IN
+
+VALID
+IN
+
+t6(GHD)
+
+=
+6
+
+Vi
+Vit
+
+|
+
+beg———eel—
+
++
+
+[Po 'sucaRi te) oe
+pe-thiRHCA)
+1
+|
+
+T tu T W.
+beeper
+=i
+I
+sulWCHI
+ptwiWwH) "|
+'su{WRH)
+
+|
+
+ih tsu(D)
+
+}
+
+f—twicm
+
+|
+h
+tsu(Caj—t—e
+
+td(RLCL)
+twiCL
+wiCll
+
+hee
+
+w
+Dat.
+Daa
+
+;
+
+—1 ol
+| b————_thinLcaA)
+
+—U
+I
+i
+AS
+
+I
+
+|
+
+<=
+
+AS
+
+|
+
+|
+if
+
+Dynamic RAMs
+
+static column decode mode early write cycle timing
+
+nz
+
+iL
+
+Vi
+Vv IL
+Vin
+Vin
+
+POST
+
+TEXAS %
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+4-143
+77001
+
+TMS44C257
+
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+write cycle timing
+mode
+decode
+
+Ta
+Ht,
+
+( HM)M, S|
+
+(HUMINS; 4-—_
+
+et
+hae} —_tuwoins, —-|
+a
+
+f
+L
+|
+
+x
+
+NAWNTOD
+
+IX
+
+NWN109
+
+[+——os1m1o,
+
+sey
+
+y
+
+po ivoins,
+
+XI
+
+Lj
+
+1
+
+fe
+
+|
+
+H
+Ly
+
+!
+|
+|
+J
+
+) mow
+
+|
+
+(paTUIns, fo j—
+
+h
+
+(GHD)P; ane
+NI
+
+(aTH)4,
+
+anlvA
+
+{a)ns, |
+
+(WOTH)Py
+
+(voTuI4y
+
+NWN109
+
+voa
+
+ele |
+
+Bv-0V
+
+Bz
+
+77001
+
+TEXAS
+
+HOUSTON.
+
+@
+
+1443
+
+8OX
+
+OFFICE
+
+POST
+
+aly
+
+(VOHYI) ae
+
+RAMs
+
+TEXAS ¥%
+
+INSTRUMENTS
+
+4-144
+
+Hi,
+
+Wa
+
+Wa
+
+Hi,
+
+Dynamic
+
+Static column
+
+TMS440257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORY
+
+Ha
+Hla
+
+MWasOan
+
+Hta/HOA
+
+UW
+
+z
+
+{
+
+soe
+
+\
+
+(9)s1p 4
+arn WA
+
+\!
+
+\
+ino
+
+GNA
+
+j
+
+H
+1
+
+(Q)4y
+
+,
+
+'
+
+|
+
+]
+
+aneirs
+D
+
+OM
+
+ariwa
+
+bg}
+
+—~|
+
+p—enl
+
+——>}
+
+(
+
+Hj
+
+'
+
+—
+
+or)
+
+ah
+
+|
+
+(OHM)®,
+
+—_=!
+
+!
+
+{yey
+
+||
+a
+et
+
+(vole, =
+
+|
+
+Id
+
+bea
+
+|
+
+bao»
+
+KX
+
+oj
+
+i
+
+1914);
+
+-
+
+mou
++
+
+|
+
+I
+
+|
+
+!
+
+Vy
+
+1
+
+|
+
+i
+
+|
+
+vod
+: Loa
+
+ogwy
+
+svo
+
+XK av-0v
+
+|
+
+I |
+
+I
+
+1
+
+(VEINS, fol \
+i
+
+—ent
+
+1 aa
+
+|
+
+L,__
+
+\
+
+T
+
+——4—l
+
+1
+|
+
+—}—oy
+
+(P2178; —ol
+
+ay
+
+!
+
+ino »
+GWAa £
+
+—____
+
+Latains,
+
+My,
+
+(imvo1P,
+(worm,
+
+ome),
+
+NWN109
+
+|
+i
+|
+
+hee
+
+RAT
+
+(vol,
+
+p——!o1me,
+
+| tH}
+
+(HUMIns,
+NINNTOD
+
+I
+
+j=;
+
+(VOTH)4y
+
+{HOTH)P)
+=
+
+nowy
+
+HOUSTON
+
+@
+
+1443
+
+BOX
+
+OFFICE
+
+POST
+
+beee
+RRx XRAY)
+
+(HYTO)Py
+
+d(T),
+
+77001
+
+TEXAS
+
+4-145
+
+TEXAS %
+IN STRUMENTS
+
+SINVH oIweUudAg
+
+static column decode mode read-modify-write cycle timing with CAS cycling
+
+Wa
+
+Hi,
+
+Ni
+
+|
+1 |
+
+1
+
+fe
+
+|
+
+l
+
+ino
+
+dla
+
+||
+(D)51P;ey | pa
+‘
+
+Wao
+ALORA
+
+aA
+
+LK
+
+ee
+
+anya
+
+Lee
+
+HiqsHOn
+
+7
+Ny,
+
+“aw,
+
+Ni
+
+Vy
+
+BL
+
+3LON
+
+ssadcR
+
+iain
+
+-
+
+payloads
+
+CIM
+—__au
+
+i
+
+;
+
+alels
+
+e1ep
+
+a
+
+Drones
+(04)
+
+peau!
+
+ue
+
+YBIy
+
+_
+
+Oo} adUepadu
+
+Dre,
+
+5
+
+Wosy
+
+06
+
+|
+
+/
+
+|
+
+|
+|
+*,
+
+|
+
+be————-- (2 a
+|I
+Poe (OHM 8) ot
+ino
+
+{
+
+oy
+
+ABW
+
+}o
+
+j
+
+|
+
+|
+
+~—
+
+nding
+
+vod
+“LOG
+
+:gt
+
+ov
+
+sv.
+
+Moy = Kev
+
+|
+ol 1
+
+||
+
+|
+
+; ye
+vo 1
+
+ba
+
+1
+2
+
+po (OTP)
+,}
+| (VEE)
+
+\
+
+M4
+
+{P1INS,
+
+ava
+
+‘ors
+
+|
+
+—t
+
+|
+
+|
+|
+—1
+
+| =
+
+ecke | ATRSRR
+——}
+
+ns
+!
+
+——_ M18 !Py —+—_——_
+
+{v1}
+
+foe (1794)
+
+|
+
+onwa
+
+(Hors
+
+ay) 0} Joud
+
+i
+
+{
+
+~~
+poet
+
+|
+
+(
+
+Nwni09
+
+(volmy
+:1
+
+i
+
+bn
+
+|
+
+ee —$§ony
+
+ro
+
+|
+
+(omlp
+
+(HAMM,
+
+NWNT09
+
+———47-——y
+
+a!
+
+il
+
+||
+twuins, pt
+!
+
+\
+
+9S (MP9,
+
+||
+
+| |
+=}
+I
+
+Loti
+
+1
+
+rtritny —___-+|
+
+|
+fy
+dt TH) My
+
+4L0N
+
+77091
+
+TEXAS
+
+HOUSTON
+
+@
+
+1443
+
+BOX
+
+OFFICE
+
+POST
+
+Hla
+
+la
+
+|
+|
+
+||
+
+OY)
+Oy
+KORY XXX XY
+HI, elaicnet
+
+”
+|
+
+r
+
+i
+
+Oo
+
+(4
+
+Hin
+
+Alyy
+
+Hla
+
+Dynamic RAMs
+
+ia
+
+TEXAS %
+IN STRUMENTS
+
+4-146
+
+4
+in
+
+cycle timing
+read-modify-write
+mode
+decode
+static column
+
+MEMORY
+TMS44€257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS
+
+TMS44C256, TMS44C257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORIES
+
+=|
+
+feted)
+
+-—
+
+—4
+
+am
+
+= Se
+DON'T CARE
+
+—
+
+|
+
+‘sutRA) —ro—o
+
+A0-A8
+
+I
+{
+
+Ls
+
+Jeet
+
+row
+
+|
+
+tw)
+
+——>
+
+gy
+
+thir)
+
+{
+
+i
+
+I
+
+|
+
+|
+
+|
+
+RAS
+
+twiRL)
+
+RAMs
+
+refresh timing
+
+ARXPONT CARE AD
+
+VIH
+
+|
+
+ViL
+
+“
+Row
+
+.
+
+FE ONE
+O
+Dal
+
+B04
+
+.
+
+RRR
+
+xx
+
+KOON
+
+YY
+
+OL CAE RRR
+WY
+
+YWVV¥Y
+
+xXx
+
+XXX)
+
+ORO
+
+KK
+
+KKK
+
+KK
+
+KKK
+
+KX
+
+KK
+
+KX
+
+XY
+
+YY
+
+YY
+
+YY
+
+TEXAS
+
+POSF
+
+CECE
+
+Y + KKK?
+
+y
+
+BOX
+
+1443
+
+®
+
+HOUSTON
+
+TEX4S
+
+Vin/VoOH
+
+A
+
+RIND
+
+LECCECEECCECEEECECECCEECECS,
+
+INSTRUMENTS
+
+OFFICE
+
+XX
+
+RIOR RCO ICON ep
+
+i) C06 YY
+¢
+yyy
+
+XAXNBAALBIDAKK
+
+Ree
+A RNR R RATER
+KKK
+KN)
+KXXXK
+
+al
+
+eK
+
+CECCEECEEEECEECUCTECES
+
+Dynamic
+
+RAS-only
+
+/
+
+VIH
+
+4-147
+77001
+
+TMS44C0256
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORIES
+
+QO
+
+hidden refresh cycle (enhanced page mode)
+
+<
+
+3
+
+>
+
+3
+
+[ petwiRlj——
+
+3
+
+2
+
+z
+sd
+
+A0-AB
+
+CK
+t
+
+|
+
+'
+
+} |
+i!
+
+XX
+
+yn
+
+1
+
+at Leal
+
+WO
+
+vim
+
+NS
+‘GIRLCHIR be ——o
+
+twiCL)
+
+Vit
+
+1
+
+1
+
+1
+
+H
+
+=|
+
+r
+
+|
+
+!ot
+
+|
+
+||
+
+]
+
+Voy
+
+FLUC OCECOCCCUUOCUCOUECOTECENERANOCOUECOUECTCECECCOCO CMM
+
+etastastaisarsteneentenienenennicodion
+so omienenenenieienien Vi
+—el
+
+1
+
+{
+
+I
+
+t= thiRHrd)
+RK
+
+|
+
+ro
+
+XX
+
+KKK
+
+I
+
+X
+
+/
+
+XK
+
+KKK
+
+KKK
+
+VY
+
+VVVY¥Y
+
+XXX
+
+vi
+
+CEVECEEECCCEECEES
+
+KR
+RRR KRRKK KAA RARE XXX KKK KKK?
+
+re talc)
+
+|_ —eriaical
+be
+re tal)
+
+VALID DATA
+Ly
+
+disiCHI—
+
+s
+
+Bos ———_{
+—
+
+Mi
+
+!
+
+.
+
+il
+
+vin
+
+/ |
+
+s§
+
+|
+
+Be
+iy
+|
+
+KW
+
+|
+
+h-— REFRESH CYCLE ——
+
+|
+
+|
+
+Nt
+
+ie:
+mat ertsuina
+
+Y
+
+|
+
+_EFRESH CYCLE
+retwiRL)
+“| twiRH)
+
+h
+
+if
+
+'suird)
+_
+
+re twinnim|
+
+{|
+
+ms
+CaS
+
+MEMORY cycte——af
+
+f=——-
+
+|
+
+t
+
+4
+
+%
+
+4-148
+POST
+
+TEXAS
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+77001
+
+ViN'VoH
+
+1
+y WeVou
+
+4
+
+a(G)
+
+|
+
+'distg
+
+—_
+
+vin
+Vie
+
+TMS440257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORIES
+
+MEMORY
+
+| Pm tw i RL)
+
+twin
+
+1
+
+___
+
+REFRESH
+
+cycie——f
+
+I
+
++d
+
+PetwiRl)
+
+CYCLE ——»
+
+!
+
+pe —
+
+REFRESH
+
+CYCLE
+
+|
+‘
+
+{
+|
+
+{
+
+TAS
+
+|‘
+
+law.
+H
+
+|
+i}
+
+N
+14
+
+|
+
+:[
+
+|
+
+it
+1
+~
+
+{!
+
+Wot
+jt
+
+tT
+
+I
+
+|
+
+¢
+
+.\
+
+w
+
+“
+
+¥
+
+:
+
+|
+
+Tat
+
+It
+;
+
+ae
+
+[
+
+re thiRHrd}
+“2%
+TVY
+
+WY
+
+v, YY
+
+VY
+
+y
+
+y
+
+XX)
+
+FOR OCR,
+
+v,CECCECE va¥ave
+xX)
+
+y
+
+vy
+
+baVa¥a%aavavale’avavatavava'avataadlal
+() % > <) ) c) O ) ) O ‘) ‘) x) + >
+
+v
+
+YVVVYYY
+
+YY
+
+{
+t
+
+Ory
+
+VIH
+
+CVCCCECCOCECCEUUCEYE CRAEEARECEELOCECOUOUEUEOECE
+
+|
+
+il
+
+Mn
+
+|
+\
+
+CCCEECCEECEECEE
+
+!
+tsutrd) teat
+
+1
+|
+
+td{CARH)
+
+oo I CORR SoA
+CORR
+-
+
+Vid
+
+4
+
+$4
+
+I
+
+|
+
+Vin
+Vit
+
+td [RLCHIR
+
+t wiCL)
+
+|
+
+—at ber tsuiray
+
+——
+
+ro twit
+
+lealeeeaenclenreauoas edocs
+
+| to
+re taicl
+im or= taiCAl
+
+7
+
+VL
+
+tdisicH}——|
+
+j
+
+I
+ee
+
+_
+
+G
+
+ViH/VOH
+
+\
+
+1
+
+"
+
+DATA
+
+VALID
+
+‘
+
+baa
+
+Dynamic
+
+p>
+
+RAMs
+
+hidden refresh cycle (static column decode mode)
+
+4s
+
+a
+°
+
+t
+
+|
+
+AY
+
+EXAS
+
+POST
+
+wy
+
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+KOUSTON
+
+TEXAS
+
+|
+
+tdis(G)
+
+4
+
+Viu/VoL
+ViH
+Vit
+
+4-149
+77001
+
+TMS44C256, TMS440257
+262,144-WORD BY 4-BIT DYNAMIC RANDOM-ACCESS MEMORIES
+
+SINWH oluieudAg
+
+automatic (CAS-before-RAS) refresh cycle timing
+\
+
+|
+Po
+|
+
+. ||
+
+twiRl}
+
+jee.
+
+|
+
+Iry
+
+be
+
+\
+
+|
+
+=
+
+Ta{RLCHIR
+
+td CLRUR
+
+-
+
+s
+
+TAS
+
+Vv IL
+
+he
+
+<
+
+FoOeT SdIRHCLIR |
+
+Vi
+
+=x
+
+ey
+
+mRLl
+
+RAS
+
+J
+
+tetrdh
+
+twiRHI .
+
+1000 RIX
+TR Re
+
+Fi LECCEECCEECEEECECECCEEECOS
+
+ba
+
+VV
+
+VY
+
+SOR COS
+
+YECCECCCECECECEE
+
+(XX
+
+1-
+
+reCOCOECEES
+
+VIH
+
+QA
+
+VIH
+
+HI-Z
+
+pag
+
+Vit
+V
+
+o|
+
+Vv
+
+¢
+CCCTETCCETCEENOCETCECCERDADAEOUOUOUCTECEN
+ONE ES CN UNH
+
+RR
+
+a
+
+OOO
+
+RR
+
+RR ON. CARER
+
+EXAS
+
+4-150
+POST
+
+RROKOKKRRO
+
+we
+
+INSTRUMENTS
+
+OFFICE
+
+BOX
+
+1443
+
+@
+
+HOUSTON
+
+TEXAS
+
+77¢0°
+
+SAR PRO
+ROR
+
+ViH
+Vit
+
+

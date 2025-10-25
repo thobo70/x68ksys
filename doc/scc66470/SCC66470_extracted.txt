@@ -1,0 +1,12518 @@
+oct 29
+
+(a
+
+TS \
+
+3SCC66470/03
+
+VIDEO AND SYSTEM CONTROLLER
+
+GENERAL DESCRIPTION
+
+FEATURES
+Direct interface for 680XX bus compatible devices
+
+The SCC66470 is a CMOS Video and System Controller (VSC),
+integrating a high resolution bit mapped colour display and a
+
+Screen resolution: up to 768 x 560 pixels
+4 or 8 bits per pixel
+
+680XX
+
+reduces system costs.
+
+Capability to display run-length code files
+
+The SCC66470 can directly drive up to 2 Mbytes of memory
+and provides chip-select signals for both system ROM and
+
+Full bit-map organization
+
+Mosaic effect
+Shift register for up to 15 MHz pixel rate
+On-chip oscillator circuitry
+
+controller. The SCC66470
+
+drastically
+
+peripherals. The on-chip DRAM controller can support up to
+1.5 MByte DRAM and controls access to the combined system/video DRAM. The CPU can access any memory location
+
+Synchro generator for 50 and 60 Hz scan
+Double frequency scan
+Synchronization with external video
+1.5 MByte DRAM direct drive
+1 MBit device support
+
+INTEGRATED CIRCUITS
+C21
+
+family system
+
+even during active video display lines, thus improving system
+performance.
+The
+and
+
+0.5 MByte ROM control
+1 KByte I/O control
+
+display timing is compatible with European, Japanese
+USA standards for TV and VIDEOTEX applications. The
+
+resolution is programmabie up to 768 x 560 and the number of
+bits per pixel may be 4 or 8 corresponding to an 8 or 256 colour
+display. The number of colours can be increased further by an
+additional slave SCC66470 to achieve studio quality pictures.
+
+Reset sequencer, including ROM shadowing
+Watch-dog timer
+Fast 16-bit PIXEL test-and-modify logic (PIXBLT)
+
+A real time file decoder permits the display of run-length and
+
+CMOS technology
+
+mosaic compressed files. High-speed pixel manipulation logic
+(PIXAC) is provided on-chip to accelerate image manipulation
+and the memory organization is such that a full pixel blitter is
+implemented.
+
+120-pin quad flat-pack plastic package
+
+APPLICATIONS
+CD-I video controller
+Home computers
+Personal computers
+Home entertainment
+
+A coprocessor interface is provided to allow very high speed
+memory access and manipulation. This allows a huge mailbox
+for a host computer and the use of specialized processors.
+PIXAC is usable from this interface.
+
+Intelligent colour terminals
+Graphics, text, I/O systems
+Frame grabbing
+Industrial man machine interface
+
+PACKAGE OUTLINE
+120-lead quad flat-pack (QFP); plastic (SOT220B)
+
+i)
+
+3
+m
+ap)
+P
+2
+
+ORDERING INFORMATION
+EXTENDED
+TYPE NUMBER
+
+TEMPERATURE
+RANGE (°C)
+
+CLOCK FREQUENCY | PACKAGE
+(MHz)
+CODE
+
+SCC66470 CAB/03
+$CC66470 AAB/03
+
+Oto 70
+-40 to +85
+
+30.3
+30.3
+
+PHILIPS
+
+SOT220B
+SOT220B
+
+PH
+
+I Li DS
+
+September 1991
+
+1
+
+;
+
+XTAL1
+
+'
+
+————_>
+
+XTAL2 4
+xT/2 «+
+XT/4 qq
+
+PIXEL
+ACCELERATOR
+
+OSCILLATOR
+
+CSN
+CSROMN
+csSION
+IPA
+
+———>|
+4————J
+4——
+————>
+
+RSTOUTN, BERRN,
+HALTN, INTN, UDSN,
+LDSN, R/WN, DTACK
+SN.
+RY
+DTACKN
+
+| hd
+
+SYSTEM
+INTERFACE
+
+_
+>
+—
+
+to A20
+
+2]
+
+°
+
+&
+
+s
+
+sljal
+
+?]
+
+3s
+
+=|
+
+£
+
+=)
+
+2
+
+El]
+
+DATA
+
+RSTINN —>
+
+3]
+
+2]
+
+<2]
+
+£/|s|
+
+MSN
+HSYNCN
+
+i<+—»
++—»
+H—P
+-—————»
+
+VSYNCN
+CSYNCN
+BLANKN
+DA
+
+SHIFT
+
+8
+
+3
+
+INTERFACE
+r
++——_—»
+
+|
+
+>
+>
+
+<
+¥
+
+v
+
+ARBITRATION
+
+Tq
+
+CYREQN
+
+Memory data bus
+MDO to MD15
+
+BUS
+
+4
+
+BUS
+
+~WRPN
+PCLK
+
+MEMORY
+
+INTERFACE
+
+ADDRESS
+MULTIPLEXER
+
+|
+}—____»
+
+vas
+
+&
+
+DATA
+
+\/
+
+VIDEO output
+V0 to V7
+
+VIDEO
+
+x
+
+BUS
+
+REFRESH, DISPLAY,
+& ICA/DCA ADDRESS
+GENERATOR
+
+TEST —>
+
+i]
+
+81/3]
+
+SYSTEM
+
+DO to D15
+
+>
+
+o|
+
+w
+
+SYSTEM data bus
+
+<+———
+p>
+
++—
+
+SYSTEM address bus —
+A1
+
+A
+
+TAN
+
+|
+
+TIMING
+CHAIN
+
+CYACKN
+
+Vv
+
+$CC66470/03
+
+DRAM
+CONTROL
+
+RASN
+
+>
+
+|
+}—___»
++———
++——
+
+CASN1
+
+to CASN4
+
+WRN
+LWAN
+DTN
+CSCGN
+
+7281572
+
+MEMORY adddress bus
+MAO to MA8
+
+Fig.1 Block diagram.
+
+2
+
+September 1991 |
+
+(
+
+DH
+
+| Li DS
+
+PHILIPS
+
+SGN
+LOW
+gan
+60N
+SSA
+
+aga
+
+OLGW
+LLOW
+ZLOW
+CLOW
+vLaN
+SLOW
+NOSYAD
+SSA
+
+N99DS9
+NHADVAS
+NLd
+N¢vsvo
+Nesvd
+NZSVO
+NLSVO
+
+NSva
+NaYM1
+NYMn
+8VW
+
++/1X
+Z/1X
+
+ada
+
+LTWLX
+
+\
+
+16
+c6
+c6
+76
+S6
+96
+26
+86
+66
+OOol
+LOL
+ZOOL
+
+aNWNTMON-
+
+OO
+
+Z2Z2zzZ
+
+zz
+
+x
+
+ann
+
+z
+
+NOFTMN-
+
+CO
+
+88333585 G a on un BS Be won bet eeroan
+
+28g
+
+Oe BOA Ee
+
+EAA
+
+A AEF
+
+TOoORODr
+AH
+MNTMNNTOMDQDNRoONnNTM
+
+S985 NRSRRhARs
+
+OOMOODNONT
+MONK
+ODMAMDMDRONMTMNK
+OCODDMDNRONITNNHK
+ADDDDADDNDAMOnRhRRRRRRARRRDOOWWOWOHDOWOOOo
+
+i
+o
+Pas
+
+o
+
+vOl
+SOL
+901
+
+(Ss)
+Yn
+
+€0l
+
+LOL
+801
+601
+OLL
+LLL
+SLL
+SLL
+iL
+SLL
+SLL
+Zbb
+SLL
+6LL
+OZ1L
+
+nmounwtny
+
+canswon aol hl Pt OO
+wn
+
+O23 229228
+
+09
+6S
+8s
+ZS
+9S
+gs
+¥S
+eG
+cs
+LS
+OS
+67
+
+ar
+
+LY
+OF
+Sr
+vr
+cr
+Cr
+ty
+Or
+6¢
+ec
+Ze
+9¢
+ge
+ve
+ee
+As
+be
+
+3
+
+1991
+
+(some
+
+|
+
+I LI DS
+
+PH
+
+rs
+
+$CC66470/03
+| '
+Video and system controller
+
+MCA607
+
+Fig.2 Pinning diagram.
+
+S$CC66470/03
+
+SIGNAL DESCRIPTION
+Signals ending in’N’ are active low, all other signals are active
+high. The terms active, inactive, asserted and negated
+used in the signal description independent of whether
+
+are
+the
+
+signal is active in the HIGH state (logic 1) or in the LOW state
+(logic 0). The definition of the active level! of each signal may be
+found in the individual signal descriptions.
+
+MNEMONIC | TYPE
+
+PINNO
+
+FUNCTION
+
+At-A20
+
+33, 32, 30-18, | System address bus. A1 to A20 provide the system address during system
+
+System bus
+16, 14-11
+
+bus accesses. The address bus must be stable when UDSN and/or LDSN are
+asserted.
+
+DO-D15
+
+V/O
+
+UDSN
+
+|
+
+61-68, 50-48,
+
+46, 44-41
+
+40
+
+| Data bus (bidirectional, 3-state). Used to transfer data between the system
+
+bus and the SCC66470. The SCC66470
+
+drives the data bus during read
+
+cycles. The data bus must be stable when
+for a write cycle.
+
+UDSN
+
+and/or LDSN
+
+are asserted
+
+Upper Data Strobe (active LOW). When asserted, UDSN indicates that data is
+being addressed on D8 to D15.
+
+LDSN
+
+|
+
+39
+
+R/WN
+
+|
+
+38
+
+Lower Data Strobe (active LOW). When asserted, LDSN indicates that data is
+being addressed on DO to D7.
+
+Read/Write. This input indicates the transfer direction on the system
+When LOW, data
+internal registers.
+
+CSN
+
+51
+
+is being
+
+written
+
+into SCC66470
+
+controlled
+
+bus.
+
+resources
+
+or
+
+Chip Select (active LOW). When asserted, data transfer between System bus
+
+and SCC66470 controlled resources, is enabled. Validates address decode
+for system access.
+
+DTACKN
+
+1/0
+
+37
+
+Data Transfer Acknowledge
+SCC66470 when the system
+pulled up.
+
+(active LOW, open drain). Asserted by the
+bus cycle can be continued. This pin must be
+
+RSTOUTN
+
+oO
+
+34
+
+RESET Output (active LOW, 3-state). Asserted by the SCC66470
+Sequencer during the reset procedure. Internally pulled up.
+
+HALTN
+
+.@)
+
+35
+
+HALT (active LOW, 3-state). Asserted by the SCC66470
+during the reset procedure. Internally pulled up.
+
+BERRN
+
+O
+
+36
+
+BUS ERROR
+
+Reset
+
+Reset
+
+Sequencer
+
+(active LOW, 3-state). Asserted by the SCC66470
+
+if UDSN or
+
+LDSN are still asserted at the end of the time-out period. Internally pulled up.
+CSROMN
+
+O
+
+53
+
+Chip Select ROM (active LOW). The SCC66470 asserts CSROM during a
+system bus access in the ROM address area when UDSN and/or LDSN are
+asserted.
+
+CSION
+
+oO
+
+52
+
+Chip Select I/O (active LOW). Asserted by the SCC66470 during a system bus
+access in the external !/O area when UDSN and/or LDSN are asserted.
+
+INTN
+
+16)
+
+54
+
+Interrupt request (active LOW, open drain). This output is used to generate
+interrupt requests to the CPU. Internally pulled up.
+
+—<—
+
+September )
+
+(
+
+DH
+
+| Li DS
+
+“
+
+‘
+
+4
+
+S$CC66470/03
+
+Video and system controller
+
+MNEMONIC
+
+TYPE
+
+IPA
+
+PINNO
+
+FUNCTION
+
+55
+
+Implicit Pixel accelerator addressing (active HIGH). Used by the CPU to
+implicitly address the SCC66470 pixel accelerator to increase manipulation
+speed.
+Dynamic RAM interface
+
+MAO-MA8&
+
+1/0
+
+10-3, 116
+
+Memory Address lines (3-state). Multiplexed ROW/COLUMN address line
+outputs for DRAM control. Only MAO to MA? are significant when 64K DRAMs
+are used. MAO - MA8 are the least significant bits for address input bits (A1 to
+AQ) from a coprocessor when CYACKN output is asserted.
+
+MDO-MD15
+
+V/O
+
+84-89, 91-94
+97-102
+
+Memory Data bus (bidirectional, 3-state). Used to transfer data between
+DRAM bus and the SCC66470. MDO - MD15 are stable when UWRN and
+LWRN are asserted. MDO - MD15 also function as address and control inputs
+during coprocessor cycle.
+
+113
+
+RASN
+
+Row Address Strobe (active LOW). RASN
+
+is also used for coprocessor hand-
+
+shaking.
+
+112-109
+
+Column Address Strobes (active LOW). Column address strobes for memory
+banks 1 to 4. On the falling edge of CASnN the column address of memory |
+bank n becomes valid. In the 256K mode, CAS4N HIGH indicates a display,
+ICA/DCA or refresh window. CASAN in the high impedance state indicates a
+CPU or coprocessor window. CAS1N to CAS4N are inputs during reset
+sequence to select/deselect corresponding memory bank.
+
+CSCGN
+
+105
+
+Chip Select Character ROM
+interface.
+
+UWRN
+
+115
+
+Upper Write signal (active LOW). UWRN
+
+LWRN
+
+114
+
+Lower Write signal (active LOW). LWRN
+
+DTN
+
+108
+
+Data Transfer
+
+CAS1NCAS4N
+
+VO
+
+(active LOW).
+
+Used
+
+only with the coprocessor
+
+is asserted when the most significant
+
+DRAM byte is being written.
+is asserted when the least significant
+
+DRAM byte is being written.
+(active LOW). Used to initialize the serial port of dual portVRAMs.
+
+|
+
+CRT controller interface
+VO-V7
+
+80-77, 73-70,
+
+Video output (3-state). VO - V7 are used to output pixels or control words.
+
+PCLK
+
+75
+
+Pixel Ciock (3-state). On the rising edge of PCLK the video output lines (VO V7) are valid.
+
+WRPN
+
+69
+
+Write Palette (active LOW, 3-state). When WRPN is active the data available on
+V0-V7 is control information. Used with an external palette ora back-end chip. |
+
+aD
+
+PHILIPS
+
+DH
+
+| Li DS
+
+|
+
+(
+
+sr
+
+1991
+
+SCC66470/03
+MNEMONIC | TYPE
+
+PINNO
+
+FUNCTION
+
+VSYNCN
+
+82
+
+Vertical Synchronization (active LOW, 3-state). In Master mode, this output is
+
+1/0
+
+used as aVertical synchronization signal for the monitor. In SlaveTV mode or in
+
+Slave Dual mode it becomes a vertical synchronization Input.
+HSYNCN
+
+/O
+
+83
+
+CSYNCN
+
+0
+
+56
+
+|
+
+Horizontal Synchronization (active LOW, 3-state). In the Master mode or Slave |
+
+TV mode, HSYNSN is used as a horizontal synchronization output signal. In
+Slave dual mode it becomes a horizontal synchronization input.
+Composite Synchronization (active LOW, 3-state). Internally pulled-up. In the
+Master mode, CSYNSN generates the composite synchronization output
+
+signal. In the Slave TV mode, CSYNCN generates a symmetrical signal which
+
+generates a horizontal frequency. In the Slave Dual mode it generates the ;
+phase error between the master SCC66470 and the slave SCC66470. When |
+the display is disabled this input is used to initialize the synchronization mode.
+BLANKN
+
+oO
+
+81
+
+DA
+
+oO
+
+57
+
+Blanking output (active LOW, 3-state). BLANKN is asserted during vertical and
+horizontal blanking periods. At ail other times, it is HIGH.
+Display Active
+
+(active
+
+HIGH,
+
+3-state).
+
+DA is low during the vertical retrace
+
+period. DA is in the high impedance state during the horizontal retrace period
+and HIGH at all other times.
+M/SN
+
+l
+
+59
+
+Master/Slave input. The Master mode is selected when M/SN is HIGH.
+Coprocessor handshake
+
+|
+
+CYREQN
+
+|
+
+103
+
+Cycle Request (active LOW). When CYREQN
+transfer cycle for the coprocessor is provoked.
+
+CYACKN
+
+0
+
+107
+
+Cycle Acknowledge (active LOW). CYACKN
+king.
+
+is asserted,
+
+an
+
+information
+
+is used for coprocessor handsha-
+
+Miscellaneous signals
+XTAL1
+
+i
+
+119
+
+Crystal Oscillator Input. XTAL1
+signal.
+
+may also be used to input an external clock !
+
+XTAL2
+
+e)
+
+2
+
+Crystal Oscillator Output.
+
+RSTINN
+
+l
+
+58
+
+Reset Input (active LOW). Schmitt trigger input. RSTINN is used to initiate a
+reset sequence and is pulled HIGH by an internal pull-up resistor.
+
+XT/2
+
+O
+
+118
+
+Xtal/2 clock output. Output frequency = fog,/2.
+
+XT/4
+
+O
+
+117
+
+Xtal/4 clock output. Output frequency = fog¢/4.
+
+TST
+
+l
+
+60
+
+Test (active HIGH). Tied to Vs, for normal operation.
+
+Vop
+
+|
+
+15,47, 76,90,
+
+| Power supply pins.
+
+95, 104, 120
+Veg
+
+|
+
+1, 17, 31, 45,
+74,96, 106
+
+Ground pins.
+
+Note
+All pins are TTL compatible, except for XTAL1
+
+6
+
+September 1991
+
+(
+
+and XTAL2, which are CMOS compatible.
+
+PH
+
+I Li PS
+
+PHILIPS
+
+NE
+
+Video and system controller
+
+SCC66470/
+
+03
+
+FUNCTIONAL DESCRIPTION
+The SCC66470 performs the following functions:
+System control:
+Dynamic RAM
+
+Integrates the necessary functions
+for a minimal system.
+Control:
+
+Direct
+
+drive
+
+for
+
+several
+
+types
+
+of
+
+DRAM.
+Display Control:
+
+On-chip timing chain, video address
+
+generator and shift register.
+
+A spe-
+
+cial reload mechanism permits the
+use
+of dynamic
+control
+words
+during the display.
+Display file decoder:
+
+Permits the display of either bit-map
+files, run-length files or mosaic files.
+
+Pixel Accelerator:
+
+On-chip logic optimized
+manipulation.
+
+Coprocessor Interface:
+
+For use with a graphic coprocessor
+or CPU.
+
+for image
+
+SYSTEM CONTROL
+The SCC66470
+
+performs several 680XX system control func-
+
+tions:
+Reset and Halt Generation
+The SCC66470 is reset when the RSTINN pin is released. The
+timing chain counts 8 video frames before RSTOUTN is released. The HALTN pin is released one video line after.
+Memory Swapping
+
+After RSTINN is released, the SCC66470 routes the first four
+680XX accesses to the ROM (CSN must be asserted). After
+swapping, the ROM, is decoded normally (180000).
+Address Decoding
+
+The SCC66470 is connected to the system bus via 20 Address
+lines, therefore 2 Mbytes may be accessed via the SCC66470.
+The memory mapping depends on the type of DRAM used
+(256K or 64K) and on the synchronization mode (see Table 1).
+
+PH
+
+I LI PS
+
+)
+
+[rm
+
+1991
+
+7
+
+SCC66470/03
+
+Table 1 Address Map
+256K
+ADDRESS
+
+64K
+
+MASTER OR
+SLAVETV
+
+SLAVE DUAL
+
+MASTER OR
+SLAVE TV
+
+000000
+
+SLAVE DUAL
+
+BANK 1
+
+01FFFF
+BANK 2
+
+020000
+O3FFFF
+
+unaccessable
+
+BANK3
+
+BANK 1
+
+BANK 1
+
+040000
+
+O5FFFF
+
+|
+
+060000
+
+!
+
+BANK 4
+
+O7FFFF
+080000
+
+BANK 1
+
+OOFFFF
+OA0000
+
+BANK 2
+
+OBFFFF
+0CO0000
+
+BANK 2
+
+BANK2
+
+unaccessable
+
+BANK3
+
+ODFFFF
+OE0000
+
+BANK4
+
+|
+
+OFFFFF
+
+100000
+
+BANK3
+
+BANK3
+
+unaccessable
+
+unaccessable
+
+SYSTEM ROM
+
+SYSTEM ROM
+
+SYSTEM ROM
+
+SYSTEM ROM
+
+SYSTEM I/O
+
+SYSTEM I/O
+
+SYSTEM
+
+SYSTEM
+
+DRAM I/O
+
+DRAM I/O
+
+DRAM
+
+unaccessable
+
+INT REGISTERS
+
+unaccessable
+
+INTREGISTERS
+
+INTREGISTERS
+
+unaccessable
+
+INTREGISTERS
+
+unaccessable
+
+17FFFF
+180000
+1FFBFF
+1FFCOO
+
+I/O
+
+I/O
+
+1FFF7F
+1FFF80
+
+I/O
+
+DRAM I/O
+
+1FFFBF
+1FFFCO
+1FFFDF
+1FFFEO
+1FFFFF
+Notes to Table 1.
+1. Each bank corresponds to a DRAM
+
+area and is associated
+
+to a CASN pin (CAS1N to CAS4N).
+2. The system ROM decoding asserts
+
+the
+
+CSROMN
+
+pin
+
+which is not sensitive to the RWN signal.
+3. The system I/O or DRAM 1/O decoding asserts the CSION
+pin.
+4. The internal registers have different mapping in SLAVE and
+MASTER modes thus allowing for independent accesses
+when
+
+the SLAVE
+
+SCC66470
+
+has the same chip select as
+
+the MASTER.
+
+8
+
+September ~)
+
+(
+
+DH
+
+| LI PS
+
+a
+
+SCC66470/03
+
+Video and system controller
+
+DTACK Generation
+The SCC66470
+
+Interrupt Generation
+
+generates the Data Acknowledge
+
+depending on the addressed device:
+
+(DTACKN)
+
+@ Access to DRAM is acknowledged as soon as it is certain
+that data is available for the CPU. DIACKN can be advanced
+by two clock periods using the ED bit in the CSR register.
+
+For a Write cycle DTACKN
+
+can be advanced
+
+by 2 clock
+
+periods (4 if ED is set), using the EW bit of the CSR register.
+
+See Figures 3 and 4.
+
+e Access to the System ROM is acknowledged after approximately 16 clock periods. When the DD bit in the CSR register
+is set, DIACKN may be advanced by 4 to 14 clock periods
+
+depending on the levels of the DD1 and DD2 bits inthe CSR
+register. This gives a maximum DTACKN delay of 140 ns to
+
+The SCC66470 generates interrupt requests to the CPU by
+asserting its INTN pin. The following conditions can generate
+an interrupt:
+@ The Dynamic Control Mechanism (DCA) fetches an interrupt
+
+instruction. Then the IT1 bit of the CSR register is set.
+@ The pixel accelerator (PIXAC) code is reset by the coprocessor. Then, the iT2 bit of the CSR register is set.
+The INTN pin and IT1 are reset after the CPU
+
+reads the CSR
+
+register. When the DI1 and the Dl2 bits of the CSR register are
+set, it is possible to avoid propagation to the INTN pin for the
+respective IT1 and IT2 bits.
+
+600 ns using a 30 MHz crystal.
+e
+
+Access to the SYSTEM
+
+1/O device (CSION
+
+pin) is acknow-
+
+ledged by the addressed device and not by the SCC66470.
+@
+
+Access to the DRAM
+
+I/O (CSION)
+
+is acknowledged
+
+in the
+
+same way as access to DRAM. The device is considered
+synchronous with the accesses on the memory data bus.
+®@ Access to the internal registers is acknowledged immediately after arbitration against a potential access from the
+
+coprocessor.
+
+Bus Error Generation
+
+The BERRN signal is asserted when the BE bit of the Control
+register CSR
+
+is set and
+
+when
+
+the selection
+
+is not acknow-
+
+ledged for at least one complete video line (approximately
+64 us). The BE FLAG bit is then set in the CSR. The BERRN pin
+is released as soon as the CPU releases UDSN and LDSN. The
+BE flag is reset after the CPU has read the Status register.
+
+MCA619—1
+
+|
+
+RASN
+
+|
+|
+—=
+
+XTAL period
+
+|
+
+-
+
+CASN
+early DTACK
+WRITE only
+EW=1
+ED=1
+
+early DTACK
+READ ED=1
+WRITE
+
+or
+
+normal
+
+DTACK
+
+ED=0, EW=1
+
+Fig.3 DTACK.assertion in FAST mode timing.
+
+<
+
+ow
+
+DH
+
+| LI
+
+DS
+
+}
+
+(some
+
+1991
+
+$CC66470/03
+
+;
+
+'
+
+MCA618—-1
+
+|
+
+RASN
+
+XTAL period
+
+|
+
+|
+
+|
+
+|
+|
+co
+-
+
+CASN
+
+|
+
+early DTACK
+READ ED=1
+or
+WRITE ED=0,EW=1
+
+early DTACK
+WRITE only
+ED=1
+EW=1
+
+normal
+
+DTACK
+
+Fig.4 DTACK assertion in SLOW mode timing.
+
+DRAM INTERFACE
+The SCC66470 has an on-chip Dynamic RAM controller which
+may be programmed for normal, page, nibble, and video RAM
+devices.
+
+dow is available fora DRAM access from the system bus (CPU
+
+Driving Modes
+The SCC66470 can directly drive up to 16 memory devices.
+These may be arranged in one bank of 16 (using 64K x 1 or
+256K x 1 devices) or several banks of four (using 64K x 4 or
+256K x 4 devices). The TD bit in the CSR register selects either
+
+256K or 64K DRAM’s.
+
+access can occur at anytime.
+Fig.5 shows the number of timing windows related to the time
+
+The SCC66470 allows the DRAM to be used simultaneously
+as both video memory and system memory. Therefore the
+CPU or coprocessor can access any portion of the entire
+memory space during active video display time. The DRAM
+bus can be accessed by several masters and on-chip bus
+arbitration logic is implemented to provide each master with a
+guaranteed access time (or timing window). The various masters are:
+
+(
+
+Notes to Fig.5.
+1.
+
+RFis the refresh area.
+
+2. ICAand DCA only exist if enabled.
+3. If the display is not enabled, the entire area is FREE-RUN
+except the refresh areas.
+4. In Dual-port Video DRAM mode, all display windows are
+available to the system bus, except the first display cycle of
+each line.
+5. The horizontal resolution is 8 bits/pixel, FAST DRAM.
+
+The system bus (CPU or DMA cycles)
+The display
+iICA/DCA controller
+The DRAM refresh controller
+The coprocessor bus
+
+September ~)
+
+or DMA cycles) or from the coprocessor bus. When no video or
+refresh functions are required, the access to DRAM is free-running with no windows, so that a system or coprocessor bus
+
+domain of a video frame, the following should be noted:
+
+DRAM Access and Arbitration
+
+10
+
+The DRAM access consists of consecutive timing windows of
+16 XTAL periods, divided by 2 sub-windows. The 1st sub-window is used by a video related function (Display or ICA/DCA
+controller) or by the DRAM refresh controller. The 2nd sub-win-
+
+DH
+
+| Li DS
+
+PHILIPS
+
+Le
+
+$CC66470/03
+
+FREE-RUN
+
+~«<«—
+
+~~
+
+vertical
+
+DCA
+
+VIDEO
+
+DISPLAY
+
+resolution ——»
+
+ICA
+
+FRAME ———____»
+
+Video and system controller
+
++
+
+4-»|<—
+
+horizontal
+
+resolution
+
+VIDEO
+
+~
+
++ 1——»|*-0
+
+to 16»
+
+7224873
+
+>
+
+LINE
+
+Fig.6 DRAM Timing Windows.
+
+DRAM
+
+DRAM Timing
+The SCC66470 can use normal, nibble, page or dual-port
+video DRAM types. Two bits of the CSR Register (DM1 and
+DM2) are used to select the DRAM type (see Table 2).
+
+Deselect
+
+During the RESET period, a bank can be devalidated if its
+corresponding CASN pin is grounded, then DTACKN will not
+be generated for this bank. To select the memory bank, a
+pull-up resistor is required.
+
+Table 2 Selection of Dram type.
+
+DM1 | DM2 | DRAM MODE
+
+TIMING SPEED MODE
+
+0
+0
+1
+1
+
+SLOW
+FAST
+FAST
+SLOW
+
+0
+1
+0
+1
+
+NORMAL
+PAGE
+NIBBLE
+DUAL PORT
+
+In FAST mode, two display fetches are performed in the same
+cycle. In NIBBLE mode, the LSB and MSB memory address
+must be switched externally.
+In Dual port video RAM mode, the CPU has twice as much
+access time available during the display window. The DTN pin
+is asserted at the beginning of each video line. It permits the
+use of dual port VRAM serial port in Logical Screen mode (see
+DISPLAY chapter).
+Fig.6 shows cycle windows in the display area in SLOW and
+FAST modes.
+The memory address bus MAis multiplexed in orderto present
+the row address on the RASN falling edge and the column
+address on the CASN falling edge. The correspondence
+between memory address bus MA(8:0) and CPU or coprocessor address A(18:1) is indicated in Table 3.
+
+<
+
+on
+
+DH
+
+| Li DS
+
+|
+
+[
+
+se
+
+1991
+
+11
+
+S$CC66470/03
+
+;
+
+'
+
+SLOW
+\~—
+
+xT/2
+
+Telos
+
+MODE
+
+FAST
+
+DISPLAY na
+
+CPU
+
+aE
+
+afo]cfo
+
+fs] s]7
+
+af
+
+or COP
+
+>|
+
+<—
+
+clr
+
+|
+
+MODE
+
+DISPLAY —|+
+
+[e]ofs]e]>|e[s]=|>]s
+
+CPU
+
+or COP >|
+
+aafelc[o}e|s
+
+|
+
+XT/4
+
+RASN
+
+| |
+
+CASN
+
+UWRN
+LWRN
+7Z81575.1
+
+DTN
+
+|
+1st display access
+
+Fig.6 DRAM timing
+
+Table 3 Memory address distribution.
+
+MAO
+
+MA1
+
+MA2
+
+MA3
+
+MA4
+
+MAS
+
+MA6
+
+MA7
+
+MA8
+
+RASN
+
+a
+
+A2
+
+A3
+
+A4
+
+AS
+
+AG
+
+A?
+
+A8
+
+AQ
+
+CASN
+
+B
+
+Alt
+
+Al2
+
+Ai3
+
+A14
+
+Ald
+
+A16
+
+Y
+
+Ai8
+
+Notes to Table 3.
+
+1.a=A1 NORMAL or NIBBLE mode; A10 PAGE MODE
+2.B =A10 NORMAL or NIBBLE mode; A1 PAGE MODE
+3. Y = AQ - 64K; A17 - 256K
+
+September 1991
+
+(
+
+DH
+
+| Li DS
+
+PHILIDS
+
+<y
+
+12
+
+SCC66470/03
+
+Video and system controller
+
+DISPLAY CONTROL
+The
+
+SCC66470
+
+is
+
+programmable
+
+for
+
+several
+
+pre-defined
+
+modes of display. It contains a Video Start address register
+(VSR) which locates the video display within the first 1 Mbyte
+of the DRAM address space. The display logic reads words
+from the video display area and sends them to the display file
+
+decoder.
+Resolution
+Horizontal resolution
+Table 4 shows the horizontal resolution as set by bits CF1, CF2,
+SS and CM in the DCR register, and the mask bit STin the CSR
+register. If the SLOW mode is selected or the Double Frequency
+
+mode is active, then the horizontal resolution shown in Table 4
+is halved.
+Table 4 Horizontal resolution.
+
+CF1
+0
+0
+0
+0
+1
+1
+1
+1
+1
+
+CF2
+0
+0
+1
+1
+0
+0
+1
+1
+1
+
+ss
+
+ST
+
+0
+1
+0
+1
+0
+1
+0
+1
+1
+
+X
+Xx
+X
+X
+X
+Xx
+xX
+0
+1
+
+FREQUENCY
+
+PIXELS/LINE
+
+MHz
+
+CM=1
+
+CM=
+
+ACTIVE LINE
+ys
+
+20
+20
+24
+24
+28
+28
+30
+30
+30
+
+448
+512
+512
+640
+640
+720
+640
+768
+720
+
+224
+256
+256
+320
+320
+360
+320
+384
+360
+
+44.8
+51.2
+42.6
+53.3
+45.7
+51.4
+42.6
+51.2
+48
+
+X = don’t care states.
+Vertical Resolution
+Table 5 shows the vertical resolution as set by bits FD and SS
+in the DCR register and also by the ST bit in the CSR register.
+Table 5 corresponds to the non-interlace scan mode.
+
+Table 5 Vertical Resolution.
+FD
+
+ss
+
+ST
+
+DISPLAY LINES
+
+0
+
+0
+
+0
+
+0
+
+0
+
+|
+
+QO.
+0
+1
+1
+
+1
+1
+0
+1
+
+0
+1
+xX
+X
+
+FRAME DURATION
+
+IMAGE FREQUENCY
+
+(ms)
+
+(Hz)
+
+250
+
+16
+
+50
+
+210
+
+13.4
+
+50
+
+280
+240
+210
+240
+
+18
+15.3
+13.4
+15.3
+
+50
+50
+60
+60
+
+X = don’t care states.
+The vertical resolution is also dependent on the scan mode.
+
+The SCC66470 has four different scan modes which are selected by the SM and DF bits in the DCR register.
+
+ra
+
+PHILIPS
+
+September 1991
+
+13
+
+$CC66470/03
+
+Table 6 Scan mode selection.
+
+SM
+
+DF
+
+SCAN MODE DESCRIPTION
+
+0
+
+0
+
+Non-interlace mode. An image is composed of one frame. The line duration is 64 us.
+
+0
+
+1
+
+Double frequency mode. Same as non-interlace mode except that the line duration is 32 us. Therefore,
+
+1
+
+0
+
+interlace mode. One image is composed of 2 frames. The odd frame has the odd memory lines and the
+even frame, the even memory lines. The SCC66470 displays alternatively the odd frame and then the
+even frame. During a frame display the SCC66470 displays memory line n and then memory line n + 2.
+The vertical resolution and the image duration are doubled.
+Interleaved field repeat mode. Same as interlace mode but the 2 frames are identical. The horizontal
+
+in this mode, the vertical resolution is doubled and the horizontal resolution is halved.
+
+and vertical resolutions are the same as non-interlace mode.
+
+physical
+
+display
+
+physical
+
+line 1
+line 2
+line 3
+line 4
+
+line
+
+line
+line
+line
+line
+
+1
+2
+3
+4
+
+line
+
+2n
+
+20 ms
+
+n
+L___
+
+64
+
+rs
+
+NON-INTERLACE
+
+20 ms
+
+DOUBLE
+
+MODE
+
+line
+line
+line
+line
+
+Tine
+_—
+
+2
+4
+6
+8
+
+MT
+
+64 ys _,|
+
+odd
+
+20 ms
+
+____
+
+—_——
+
+32
+
+peereesccreecreeecerenes
+
+line
+
+even
+
+20 ms
+
+line
+line
+line
+line
+
+frame
+
+ys
+
+7
+2
+3
+4
+
+—l
+
+physical
+
+display
+
+64
+total
+
+ps —l
+image
+
+physical
+
+display
+
+MODE
+
+“
+“1 20 ms
+
++| 40 ms
+
+line
+frame
+
++l
+FREQUENCY
+
+n+1
+
+L_— 64 us _
+INTERLACE
+
+odd
+
+ws
+
+HORIZONTAL
+
+feececeessesceeccneneeees
+fe
+fe
+“4
+fe
+«1 20 ms
+
+frame
+
+k—64
+
+display
+
+k—64
+even
+
+INTERLACE
+
+FIELD
+
+ys —l
+
+64
+total
+
+frame
+
+REPEAT
+
+n{
+us —#l
+image
+
+MODE
+MCA610
+
+Fig.7 Scan modes.
+
+September =)
+
+(
+
+DH
+
+| Li DS
+
+PHILIPS
+
+aD
+
+14
+
+SCC66470/03
+
+Video and system controller
+
+Reduced and full screens
+
+Physical and logical screen
+
+In Full Screen mode (SS = 1), the picture covers the entireTV
+screen. In Reduced Screen mode (SS = 0), a border of programmable colour is displayed on the top, bottom, left and
+right parts of the visible screen. The Border Colour register
+(BCR) is 8 bits wide. In the 8 bits per pixel mode, 256 colours
+are possible. In the 4 bits per pixel mode, 16 colours are
+possible.
+
+The SCC66470 can organize the display memory in either of
+two ways: logical screen mode or physical screen mode. The
+
+full
+
+logical screen mode is selected when the LS bit of the DCR
+
+register is set and the physical screen is selected when the LS
+bit is reset. The Video Start Register (VSR) points to the start of
+the physical display.
+
+BMW = Bit-Map Width.
+
+reduced
+
+screen
+
+HRES = Horizontal Resolution.
+
+screen
+
+a
+
+border
+
+RR QQ
+MCA6Q9
+
+Fig.8 Full screen and Reduced screen modes.
+
+physical
+
+screen
+
+mode
+
+VSR
+
+logical
+
+screen
+
+mode
+
+VSR
+
+PHYSICAL
+DISPLAY
+
+L_
+
+PHYSICAL
+DISPLAY
+
+BMW = HRES _,|
+
+—_
+
+HRES __
+
+le——— BMW = 512
+
+J
+
+BYTES —»
+MCA608
+
+Fig.9 Physical and logical screen
+
+PHILIPS
+
+) (
+
+son 1991
+
+15
+
+S$CC66470/03
+
+In logical screen mode, the bit map width is 512 bytes. The 9
+
+DCA Mechanism
+
+LSB’s of the Video Start Register are reloaded at the beginning
+of each display line. If the VSR points too far to the right of a
+memory line, a horizontal wrap-around occurs.
+In physical screen mode, the bit-map width is the same as the
+display line width, except in the following two cases:
+
+In this case, the instruction fetch takes place during the horizontal retrace period. The DCA size is either 64 bytes/line or 16
+bytes/line (reduced DCA). The memory allocation for the DCA
+depends on which mode is set by the ID bit in the DCR2
+register.
+
+1.
+
+In interleaved DCA, the bit-map width is equal to the display
+line width plus the DCA allocated width in memory.
+
+2. In physical screen 28 MHz, full screen mode, the bit map
+width is not always equal to the horizontal resolution when
+
+the ST bit is set, or when the interlace mode selected.
+
+7
+
+Bit map
+28 MHz.
+
+width
+
+in Physical
+
+screen,
+
+full screen
+
+f =
+
+HORIZONTAL
+RESOLUTION
+
+no
+no
+yes
+
+360
+360
+360
+
+0
+1
+x
+
+| BIT-MAP
+| WIDTH
+360
+384
+384
+
+increased by the DCA allocated width in memory.
+
+Mechanisms
+
+contro!
+
+be used
+
+as a DCA
+
+pointer to perform
+
+independent DCA (ID = 1)
+
+DCA. The
+
+Image Control Area (ICA) and Dynamic Control Area (DCA)
+
+permits
+
+register can
+
+indirect DCA addressing as for the ICA.
+
+The DCA is completely independent of the bit-map or display
+file area therefore the bit map shape is not modified by the
+
+X = don’t care state.
+
+SCC66470
+
+1C0 or 1F0 for
+
+reduced DCA, in order to jump to the DCA at the end of the
+display line. If the VSR is close to the DCA, an automatic
+horizontal wrap around is performed. In Physical screen mode,
+the DCA is adjacent to the bit map. The bit map width is thus
+The VSR
+
+INTERLACE MODE | ST
+
+The
+
+The DCA is located in the memory display area, the bit map
+shape being modified accordingly. In Logical screen mode,
+
+the 9 LSB’s of the address counter are forced to
+
+The first pixel of a line immediately follows the last pixel of the
+of the previous line. The use of the Dual Port VRAM serial port
+is not allowed in this mode.
+Table
+
+Interleaved DCA (ID = 0)
+
+information to be fetched
+
+DCA
+
+pointer DCP,
+
+points to the first line of the
+
+independent DCA. The second DCAline is pointed to automatically by DCP+64 bytes, or DCP+16 bytes for reduced DCA.
+The DCP can be changed on the fly in orderto perform indirect
+DCA addressing.
+
+during vertical and horizontal retrace periods. This feature is
+
+enabled by using the IC and DC bits in the DCR register.
+ICA Mechanism
+
+This mechanism consists of fetching Long Word instructions
+during the vertical phase period. The !CA pointer is either
+AOOH or 80400H at the beginning of the vertical retrace period
+(see Table 8). The possible number of ICA fetches is equal to:
+Lines during vert. retrace x display line width (in longwords).
+This permits at least 500 instructions to be fetched in the worst
+
+case. The Video Start Register is also used as an ICA pointerto
+perform
+
+indirect ICA addressing
+
+during ICA instructions fet-
+
+ches.
+Table 8 ICA pointer.
+
+256K
+
+ICA POINTER
+
+64K
+
+BANK 1
+ENABLED
+
+BANK 1
+DISABLED
+
+MASTER/
+SLAVE TV
+
+SLAVE DUAL
+
+400H
+
+80400H
+
+400H
+
+80400H
+
+In interlace and interleaved field repeat mode, the !CA pointer
+is 404H or 80404H at the end of the even frame (parity bit of
+status register is low, the next displayed will be the odd one).
+
+16
+
+September =)
+
+(
+
+DH
+
+| LI DS
+
+tm
+
+SCC66470/03
+
+Video and system controller
+
+Physical screen mode and
+ICA/interleaved DCA
+400H
+400H —»
+
+ICA
+
+Logical screen mode and ICA/ interleaved DCA
+with ICA indirect addressing
+
+[
+
+|
+
+iZJ
+
+VSR
+
+J
+
+Uda
+
+VSR —
+
+G
+PHYSICAL
+
+D
+
+DISPLAY
+
+c
+A
+—el
+
+~~
+
+ICA
+
+on
+
+PHYSICAL
+DISPLAY
+|<
+~<——
+
+BMW = HRES + n—-»
+
+BMW
+
+D
+.
+
+>| n |<
+= 512 BYTES ——~>
+
+Wl reload VSR instruction
+reload VSR and STOP
+
+instruction
+
+7224874.2
+
+Fig.10 ICA/interleaved DCA and Physical display.
+
+Fig.10.
+1. BMW: Bit Map Width.
+
+Notes to
+
+2. HRES: Horizontal Resolution.
+3. n= 64 bytes or 16 bytes for reduced DCA.
+
+Physical screen mode and
+IC A/independent DCA
+
+400H
+
+—»>
+
+ICA
+
+400H
+
+[ea
+
+|
+
+YZ
+
+VSR
+
+L
+
+Logical screen mode and ICA/independent DCA
+with ICA indirect addressing
+
+V SR a
+
+G
+
+PHYSICAL
+
+PHYSICAL
+DISPLAY
+
+~<«——
+
+WH
+
+BMW
+
+= HRES
+
+DCP
+
+D
+
+DISPLAY
+
+—»
+
+[nie
+
+~——
+
+c
+A
+
+BMW = 512 BYTES
+
+—>
+
+—>|n |e
+
+reload VSR instruction
+reload VSR and STOP
+
+instruction
+
+7224875
+
+Fig.11 ICA/independent DCA and Physical display.
+
+Notes to Fig.11.
+
+1. BMW : Bit Map Width.
+2. HRES: Horizontal Resolution.
+3. n= 64 bytes or 16 bytes for reduced DCA.
+
+aD
+
+PHILIPS
+
+PHILIPS
+
+2
+
+(sem
+
+1991
+
+17
+
+SCC66470/03
+
+ICA/DCA initialization
+The IC and DC bits in the DCR register select the four possible
+
+ICA/DCA modes as shown in Table 9.
+Table 9 ICA/DCA modes.
+I¢
+
+|DC
+
+|ICA
+
+| DCA
+
+0
+0
+1
+1
+
+0
+1
+0
+1
+
+no
+yes
+yes
+yes
+
+no
+| yesReduced DCAmode, DCA = 16 bytes
+| no
+| yesDCA=64 bytes
+
+When IC = DC = 1, the number of possible DCA fetches can be
+limited by the line retrace duration as is shown in Table 10.
+Table 10 DCA possible fetches.
+IC
+
+bc
+
+DOUBLE FREQUENCY
+
+ss
+
+CF1
+
+CF2
+
+DCA (BYTES)
+
+X
+xX
+Xx
+0
+1
+1
+1
+
+x
+xX
+Xx
+x
+0
+|
+1
+
+xX
+x
+xX
+x
+xX
+0
+1
+
+0
+16 (Reduced DCA mode)
+16
+64
+32
+32
+64
+
+SM=0;DF=1
+X
+0
+1
+1
+1
+1
+1
+
+0
+1
+1
+1
+1
+1
+1
+
+Xx
+x
+yes
+no
+no
+no
+no
+
+Notes to Tabie 10.
+1. X =don’t care states.
+2. An automatic stop instruction is performed at the end of the
+available area.
+
+3. The allocated memory size is always 64 bytes or 16 bytes
+
+even if the possible number of fetches is lower.
+4. In SLOW mode, the number of fetches is halved and the
+
+DCA allocated memory size is also halved in the physical
+screen mode.
+
+18
+
+September «)
+
+(
+
+DH
+
+| Li
+
+DS
+
+PHILIPS
+
+SCC66470/03
+
+Video and system controller
+
+ICA/DCA instructions
+
+ICA/DCA instructions are Long Word Aligned and Long Word
+Wide.
+Table 11 ICA/DCA instruction list.
+
+INSTRUCTION
+
+ACRONYM
+
+ACTION
+
+0000
+were
+
+---rere
+
+-------tee eee
+
+STOP
+
+Stop the control sequence. The instruction fetches are then
+stopped.
+
+0001
+
+------------
+
+NOP
+
+No operation.
+
+0010--------
+
+PPPP|
+
+PPPP
+
+PP- -
+
+PPPP
+
+PPPP
+
+RELOAD DCP
+
+Reload the DCP and its associated address counter with the
+specified pointer. The following fetches will use the new value.
+This permits indirect addressing for the independent DCA
+mechanism.
+
+0011--------
+
+PPPP
+
+PPPP
+
+PPPP
+
+PPPP|
+
+RELOAD DCP andSTOP | Reload the DCP with the specified pointer then stop the control
+
+0100
+PPPP
+
+---PPPP
+
+---PPPP
+
+PPPP|
+PPPP
+
+RELOAD VSR
+
+0101
+
+--------
+
+PPPP|
+
+RELOADVSRandSTOP
+
+PPPP
+
+PPPP
+
+PPP
+
+PP- -
+
+PPPP
+
+0110------------ ee
+
+te ee
+
+cere
+
+eee
+
+0111
+
+0---
+
+CCCC
+
+CCCC}
+
+----
+
+rere
+
+ee ee
+
+eee
+
+0111
+
+1---
+
+CCCC
+
+CCCC|
+
+fetches as for
+a STOP
+
+INTERRUPT
+
+instruction.
+
+Reload the VSR and the video address counter with the specified pointer. The following fetches will use the new value. The
+VSR is considered as an ICA or interleaved DCA pointer.
+| Reload
+
+the VSR
+
+with the specified pointer and then stop the
+
+control fetches. This instruction permits the display of vertical
+subscreens.
+|
+Generate an interrupt to the CPU and set the IT1 bit in the CSR
+register.
+
+RELOAD BORDER
+
+Reload the Border Colour Register with specified colour immediately.
+
+RELOAD BORDER
+
+Retoad the Border Colour Register and relevant bits in the DCR
+
+-----a-b-cd-efgh
+
+and DISPLAY parameters
+
+and DCR2 registers.
+
+1XXX XXXX XXXXK XXXX
+XXXX XXXX XXXX XXKK
+
+BEP CONTROL
+
+Control of the Back-End processor. WRPN signal active. The 32
+bits are passed via the video output port V(7:0) to the BEP
+without alteration. The information is always output by a group
+of 8 bits (8-bits/pixel mode).
+
+a= SS; b=CM; c = OM1; d= OM2; e = MF1; f = MF2; g =FT1;
+h=FT2.
+
+Notes to Table 11.
+1.’ -’ denotes not used.
+2.’ X’ denotes output via the video output port.
+
+@
+
+PHILIPS
+
+PHILIPS
+
+Ga
+
+,
+
+SCC66470/03
+
+PIXEL OUTPUT
+There are six video output modes (A to F). The mode selected
+
+depends on the CM bit in the DCR register, and also on OM1
+and OM2 bits in the DCR2 register. The Output modes are
+shown in Table 12 below.
+Table 12 Output modes.
+
+MODE
+
+| CM
+
+OM1
+
+OM2
+
+MODE DESCRIPTION
+
+A
+
+0
+
+0
+
+Xx
+
+8 bits/pixel mode. The video port VO to V7 corresponds exactly to the pixel to
+
+B
+
+0
+
+1
+
+0
+
+Cc
+
+X
+
+1
+
+1
+
+The video port is in the high impedance state.
+
+D
+
+1
+
+0
+
+0
+
+4 bits/pixel. Only V4 toV7 are used.
+
+E
+F
+
+1
+1
+
+0
+1
+
+1
+0
+
+4 bits/pixel. Only VO toV3 are used.
+4 bits/pixel. Only V7, V6, V4, V3, V1, and VO are used.
+
+output.
+
+Same as modeA.
+
+MCA627
+
+pixel
+
+CEE
+
+6
+
+5
+
+4
+
+3
+
+V(7:4)
+
+to
+
+output
+
+2
+
+1
+
+mode
+
+E
+
+2
+
+1
+
+0)
+
+mode
+
+0
+
+7
+
+F
+
+6
+
+V(3:0)
+
+5
+
+4
+
+3
+
+1
+
+0
+
+V(7:0)
+
+Fig.12 Output modes in 4 bits/pixel.
+
+The Pixel Clock frequency (PCLK) depends on the value of the
+CM bit in the DCR register (number of bits/pixel) and also on
+the DRAM speed.
+Table 13 Pixel clock frequency.
+
+BITS/PIXEL
+
+TIMINGSPEED
+
+4
+8
+4
+8
+
+FAST
+FAST
+SLOW
+SLOW
+
+| PCLK FREQUENCY
+XTAL/2
+XTAL/4
+XTAL/4
+XTAL/8
+
+If the ICA/DCA instruction BEP CONTROL is active, the WRPN
+signal is asserted and the video output port is in 8 bits/pixel,
+even if CM = 0 (4 bits/pixel). If BLANKN pin is reset (retrace
+period) and if WRPN is inactive, the pixel port is forced to 0.
+
+20
+
+September «)
+
+(
+
+DH
+
+| Li
+
+DS
+
+PHILIPS
+
+NE
+
+SCC66470/03
+
+Video and system controller
+
+VIDEO SYNCHRONIZATION
+
+Table 14 Synchronization.
+
+The SCC66470 can operate in the following modes:
+
+MSN _ | CSYNCN (DE =0)
+
+SYNCHRO MODE
+
+1
+0
+0
+
+xX
+1 (no pull-down)
+0 (pull-down)
+
+Master
+SlaveTV
+Slave DUAL
+
+Figs.13,
+
+14,
+
+HSYNCN
+
+Master mode:
+
+and VSYNCN
+
+are both outputs.
+
+HSYNCN is an output and
+
+Slave TV mode:
+
+VSYNCN
+
+Slave dual mode:
+
+is an input.
+
+HSYNCN and VSYNCN are both inputs.
+
+The SCC66470 is initialized when the DE bit in the DCR register
+is set, taking into account the state of the signals CSYNCN
+
+BLANKN,
+
+mode.
+
+DA
+
+15,
+
+16
+
+show
+
+HSYNCN,
+
+VSYNCN,
+
+timing
+
+in the
+
+MASTER
+
+and
+
+CSYNCN,
+
+reduced
+
+screen
+
+and MSN (see Table 14).
+
+| ag.
+
+A
+
+|
+
+HSYNCN
+
+alee
+
+|~«.
+
+B
+
+|~<_—_ D—|«
+
+Cc
+
+~~
+
+>
+
+E>
+
+BLANKN
+
+DA
+reducedscreens—“‘;SOO!!O!!U!U!UdOUOOU
+
+>|«
+
+Dp —r]
+
+.
+High 2
+
+CSYNCN
+in SLAVETV
+|
+
+A/2
+
+—»|
+
+7Z81577.1
+
+Fig.13 Horizontal synchronization timing.
+
+Table 15 Horizontal synchronization timing.
+20 MHz
+A
+B
+Cc
+D
+E
+F
+G
+H
+
+24 MHz
+
+28 MHz
+
+30 MHz
+
+CYCLES
+
+ys
+
+CYCLES
+
+us
+
+CYCLES
+
+Us
+
+Cycles
+
+us
+
+80
+64
+56
+4
+2
+6
+3
+6
+
+64
+51.2
+44.8
+3.2
+1.44
+4.8
+2.4
+4.8
+
+96
+80
+64
+8
+1
+7
+3
+7
+
+64
+53.33
+42.67
+5.33
+0.52
+4.67
+2
+4.67
+
+112
+90
+80
+5
+3
+8
+4
+8
+
+64
+51.43
+45.71
+2.86
+1.59
+4.57
+2.29
+4.57
+
+120
+96
+80
+8
+3
+9
+4
+9
+
+64
+51.2
+42.67
+4.27
+1.49
+4.8
+2.13
+4.8
+
+Note.
+One cycle is equivalent to a timing window (16 slots) or to a 32
+bits display fetch in FAST mode.
+
+aes
+
+DH
+
+I LI DS
+
+|
+
+[
+
+com
+
+1991
+
+21
+
+SCC66470/03
+
+\*
+
+J
+
+VSYNCN
+
+le
+
+|
+|
+
+BLANKN
+
+<—
+
+nn
+
+K
+
+PTT TTT TY/ATTTT
+TTT
+a
+
+M
+
+— |<
+
+PETE
+
+DA with pull-down
+reduced screen
+
+4
+
+Z
+
+L
+
+>|<—_M—>
+
+ATT TT
+
+72Z81578.1
+
+Fig.14 Vertical synchronization timing.
+
+Table 16 Vertical synchronization timing.
+50HzZNON-INTERLACE
+
+22
+
+| 50HzINTERLACE
+
+60HzNON-INTERLACE
+
+| 60HZINTERLACE
+
+LINES
+
+ms
+
+LINES
+
+ms
+
+LINES
+
+ms
+
+LINES
+
+ms
+
+J
+K
+L
+M
+
+312
+280
+250
+15
+
+19.97
+17.92
+16
+0.96
+
+312.5
+280
+250
+15
+
+20
+17.92
+16
+0.96
+
+262
+240
+210
+15
+
+N
+P
+
+6
+2.5
+
+0.385
+0.16
+
+6o0r6.5
+2.5
+
+0.417
+0.16
+
+4
+3
+
+16.77
+15.36
+13.44
+0.96
+0.257
+0.192
+
+262.5
+240
+210
+1
+40r4.5
+3
+
+16.8
+15.36
+13.44
+0.96
+0.290
+0.192
+
+September 1991
+
+(
+
+DH
+
+| Li DS
+
+PHILIPS
+
+NE
+
+SCC66470/03
+
+Video and system controller |
+
+VSYNCN
+
+|
+
+|
+
+more LO
+were
+
+622
+
+=H
+
+|
+
+623
+
+|
+
+62a
+
+|
+
+310
+
+|
+
+311
+
+|
+
+312
+
+ULTPE
+
+|
+
+UTE
+
+|
+
+|
+
+Y WWW
+
+Yt
+
+|
+
+313
+
+|
+
+314
+
+|
+
+315
+
+|
+
+«
+
+|
+
+5s
+
+|
+
+6
+
+|
+
+317
+
+|
+
+318
+
+|
+
+add
+
+316
+
+UUUUL
+
+a
+
+ov
+
+7Z81579.1
+
+abana
+
+A/2
+
+vane
+
+«
+
+A
+
+-
+
+Fig.15 CSYNCN timing in the 50 Hz, interlace or interlace field
+repeat
+
+mode.
+
+|<
+
+VSYNCN
+
+>|
+
+|
+
+|
+
+se2
+
+sem LO
+
+mere
+
+P
+
+|
+
+UT
+
+|
+
+ses
+
+|
+
+sa
+
+|
+
+sa
+
+|
+
+260
+
+|
+
+261
+
+|
+
+262
+
+|
+
+263
+
+LT EYP)
+
+LEE
+
+PY
+
+|
+
+1
+
+|
+
+2
+
+|
+
+3
+
+|
+
+|
+
+264
+
+|
+
+265
+
+|
+
+266
+
+WWW
+
+ULUUWUULU
+
+4
+
+|
+
+[|
+
+5
+
+267
+
+|
+
+|
+
+6
+
+|
+
+268
+
+|
+
+269
+
+edu
+
+Pro
+
+7
+
+|
+
+7Z81580
+
+Fig.16 CSYNCN timing in the 60 Hz, interlace or interlace field
+repeat mode.
+
+PH
+
+I Li DS
+
+)
+
+(
+
+1991
+
+23
+
+$CC66470/03
+
+Frame grabbing
+When the Frame-Grabbing bit (FG) in the DCR register is set,
+the SCC66470 completes the current frame before the grabbing period starts. The grabbing period consists of either one,
+or two frames in interlace mode. During the grabbing period,
+UWRN and LWRN are asserted during the display window.
+DRAM accesses are allowed during the CPU window. The
+CPU polls the FG bit in the CSR to detect the end of the
+grabbing period.
+
+FG
+
+dt
+
+—
+
+VSYNCN
+
+L
+
+Active grabbing
+
+|
+
+wu
+
+—
+MCA612-1
+
+Fig.17 Frame Grabbing in the non-interlace, double frequency and interlace field repeat modes.
+
+FG
+
+_____]
+
+VSYNCN
+Active
+
+odd
+
+Lt
+
+frame
+
+ai]
+
+even
+
+frame
+
+grabbing
+
+i
+
+odd
+
+frame
+
+uP
+
+even
+
+frame
+
+|
+
+i
+
+odd
+
+frame
+
+|
+MCA613-1
+
+Fig.18 Frame Grabbing in the interlace mode.
+
+DISPLAY FILE DECODER
+
+Table 17 Selection of display file type.
+
+The SCC66470 handles three types of files:-
+
+FT1
+
+FT2
+
+FILETYPE
+
+1. NORMAL or BIT MAP file: each pixel has its own address.
+2. RUN-LENGTH file: consecutive pixels with the same colour
+
+0
+1
+
+X
+0
+
+BIT MAP
+RUN-LENGTH
+
+are grouped in the same block of information.
+3. MOSAIC file: as for the NORMAL file but with the resolution
+divided by a MOSAIC factor. The SCC66470 duplicates
+
+1
+
+1
+
+MOSAIC
+
+each pixel fo llowing the MOSAIC factor (2, 4, 8 or 16).
+The initialization of the file type is achieved using the FT1 and
+
+FT2 bits of the DCR2 register as shown in Table 17.
+
+24
+
+September *)
+
+(
+
+PHILIPS
+
+PHILIPS
+
+NE
+
+SCC66470/03
+
+Video and system controller
+
+Bit map file
+The pixels are packed in memory. Each word that the
+SCC66470 fetches for display is serialized in one of two ways,
+as shown in Figs. 19 and 20.
+
+15
+
+| 14
+
+13
+
+12
+
+11
+
+memory
+
+data
+
+bus
+
+MD(15:0)
+
+9
+
+8
+
+7
+
+6
+
+10
+
+MCA629
+5
+
+4
+
+3
+
+2
+
+1
+
+Pitt
+tt it ld
+
+LQ
+
++
+
+QM
+
+1st a
+
+|
+
+|
+
+7
+
+6
+
+0
+
+—_/
+
+a
+
+4
+
+5
+video
+
+3
+
+2
+
+1
+
+0
+
+port V(7:0)
+
+Fig.19 Bit map serialization in 8 bits/pixel.
+
+15
+
+14
+
+13
+
+12
+
+ee
+
+11
+
+memory
+
+data
+
+bus
+
+MD(15:0)
+
+9
+
+8
+
+7
+
+6
+
+10
+
+.
+
+\
+
+:
+
+MCA628
+5
+
+.
+
+4
+
+3
+
+2
+
+1
+
+0
+
+. a
+
+Ae |
+video
+
+port
+
+depending
+
+on
+
+output
+
+mode
+
+Fig.20 Bit map serialization in 4 bits/pixel.
+
+eS
+
+PH
+
+[ Li DS
+
+)
+
+[se
+
+1991
+
+25
+
+S$CC66470/03
+
+Run length file
+
+The Run-length decoder always works at the byte level. In 4
+bits/pixel mode, the Run-length format is the same as 8 bits/
+
+The Run-length coding technique permits file compression by
+grouping in one block, consecutive pixels which have the
+same colour. The run-length compression is applied to each
+
+pixel except that each colour byte contains two colour nibbles.
+
+Each pixel is limited to 8 colours, the pixel MSB is forced to 0
+
+video line independently of the others.
+The Run-length file is organized as a list of information about
+pixels without notion of width and height as in bit map files.
+
+when the pixel is output to the video port.
+
+The information indicates either the pixel colour followed by
+the number of consecutive pixels having the same colour, or
+the simple pixel. Thus, two formats are possible; Type A and
+Type B (see Fig.21).
+
+The flag indicates if the information is of Type A (pixel alone) or
+of Type B (consecutive pixels having the same colour). The
+number of colours in 8 bits/pixel mode is therefore limited to
+128 and the pixel MSB is forced to 0 when the pixel is output to
+the video port. The number of consecutive pixels, N, is
+
+between 2 and 255. When N = 0, the display controller of the
+
+SCC66470
+colour.
+
+display
+
+finishes the
+
+line with
+
+the
+
+last indicated
+
+MCA622
+TYPE
+
+A
+
+0
+
+colour
+
+flag
+
+TYPE
+
+¢—_______- 7 bits
+
+8 bits
+
+number
+
+colour
+
+1
+
+B
+
+J.
+
+of duplication
+
+N
+
+Fig.21 Run-length format in 8 bits/pixel
+
+MCA617—1
+RUN-LENGTH
+
+NI
+
+file
+le
+
+line
+
+3
+
+YUYA_ ©
+
+1
+
+line
+DISPLAY
+
+=
+
+line
+
+1:
+
+line
+
+2:
+
+end
+
+WMA
+
+Fig.22 Run-length file display, 8 bits/pixel.
+
+26
+
+September 1991
+
+(
+
+PHILIPS
+
+PHILIPS
+
+Le
+
+Video and system controller
+
+SCC66470/
+
+03
+
+MCA621
+
+TYPE
+
+A
+
+0
+
+colour
+
+1
+
+flag
+
+TYPE
+
+B
+
+X
+
+colour
+
+2
+
+7 bits
+
+1
+
+colour
+
+1
+
+X
+
+8 bits
+
+colour
+
+2
+
+number
+
+of duplication
+
+N
+
+Fig.23 Run-length format in 4 bits/pixel.
+
+byte
+
+RUN-LENGTH file =
+
+~
+
+|
+
+3
+
+INNES
+
+Wer
+
+oi
+
+line
+
+TYPE
+
+B
+
+1
+
+A
+
+B
+
+line end
+
+pixel
+
+DISPLAY =
+
+WE:
+Fig.24 Run-length file display, 4 bits/pixel.
+
+Mosaic file
+
+Table 18 Mosaic factor bits of the DCR2 register.
+
+The Mosaic technique consists of changing the resolution of
+the screen by duplicating pixels and lines using a Mosaic
+
+MF1
+0
+
+factor. The Mosaic file is then compressed by a factor n x m,
+where n is the horizontal Mosaic factor and m the vertical
+Mosaic factor. The effect on the screen is a granulation. Depen-
+
+0
+{
+1
+
+MF2
+0
+
+MOSAIC FACTOR
+2
+
+4
+8
+16
+
+{
+0
+{
+
+ding on the horizontal Mosaic factor, the SCC66470 automatically duplicates the pixel on the line (horizontal Mosaic). The
+
+Mosaic factor is held in the DCR2 register as shown in Table 18.
+
+MCA615
+
+MOSAIC
+
+file =
+
+: WSs
+pixel
+
+DISPLAY =
+
+a!
+
+SG. FE
+
+Fig.25 Mosaic file display, 8 bits/pixel (Mosiac factor = 2).
+
+is
+
+PH
+
+| LI PS
+
+|
+
+[
+
+sme
+
+1991
+
+27
+
+SCC66470/03
+
+byte
+
+MOSAIC file =
+
+MCA614
+
+==
+
+Wi
+
+pixel
+
+DISPLAY =
+
+EEN
+
+GEG
+Fig.26 Mosaic file display, 4 bits/pixel (Mosaic factor = 2).
+
+The vertical mosaic is not supported
+
+independent
+
+DCA
+
+by the SCC66470. The
+
+can be used to duplicate the lines. The
+
+vertical Mosaic can therefore be independent of the horizontal
+Mosaic factor.
+The Mosaic file works at byte level. In 4 bits/pixel mode, the
+pixels are duplicated by group of 2.
+The following points on the use of the three types of display file
+
+should be noted:
+Physical/Logical screen:
+
+This
+
+arrangement
+
+used for Run-length
+
+cannot
+
+be
+
+or Mosaic
+
+files. The LS bit of the DCR register must be zero to display them.
+Dual port VRAM
+
+mode:
+
+DCA:
+
+This cannot be used with
+length or Mosaic files.
+
+Run-
+
+Only the independent DCA can
+be used with a Run-length or
+Mosaic files.
+
+Interlace mode:
+
+Cannot be used with Run-length
+or Mosaic files. The interleaved
+field repeat mode can be used to
+get the interlace effect.
+
+Horizontal rolling:
+
+The VSR
+
+being a byte address,
+
+the byte incrementation between
+2 images gives the following
+effects in 8 bits/pixel mode:
+For a Bit map file, horizontal rolling of one pixel is performed.
+For a Mosaic file, horizontal rolling of N pixels is performed, N
+
+PIXEL ACCELERATOR (PIXAC)
+The SCC66470 has on-chip pixel accelerator logic to speed
+up the manipulation of pixel contents in memory. The PIXAC
+
+may be used with either the CPU or Coprocessor. The PIXAC
+logic consists
+below:-
+
+of three
+
+main
+
+blocks.
+
+These
+
+are
+
+described
+
+@ The pixel path receives source and destination words and
+operates on them depending on the selected functions. It
+consists of a source register, colour register, two carry registers, a multiplexor, a logic unit and a destination register.
+@ The sequencer takes into account the PIXAC commands
+
+and controls the Pixel Path.
+@ The logic unit controls masking, shifting, colour selection
+and transparency colour testing.
+Pixac operations
+
+A software PIXAC driver is required to write pixels, trigger an
+operation and read the resulting pixels. PIXAC operations process words via the pixel path. Words are organized in four
+pixels of 4 bits or two pixels of 8 bits. The pixel path is determined by registerA, which holds the source pixels, and register
+B which holds the destination pixels. The PIXAC sequencer
+generates signals to execute operations. According to the
+operation type, the sequencer is triggered either by writing
+into the source Register A (operation Type A) or by writing into
+the destination Register B (operation Type B). The multiplexor
+of the pixel path shifts the contents of the two carry registers (if
+there is no mask) into register B. The shift operation is always
+to the right (see Fig.28).
+The result of the operation is always in the destination register
+
+B.
+
+being the Mosaic factor.
+For a Run-length file, the decoder
+starts with the new byte. Horizontal rolling occurs only if the previous byte was in the TYPE A for-
+
+mat.
+
+28
+
+September 1991
+
+PHILIPS
+
+PHILIPS
+
+NE,
+
+SCC66470/03
+
+Video and system controller
+
+| |
+
+DATA
+
+BUS
+
+J
+
+Vv
+
+SOURCE A
+
+COLOURS
+
+L
+
+J |
+
+CARRY 1
+
+CARRY 2
+
+VY
+
+COMMANDS
+SEQUENCER
+
+CONTROL
+BUSES
+
+io
+
+VY
+
+MULTIPLEXER
+
+-
+
+|
+
+aL
+
+COMPARATOR
+COLOUR SELECTOR
+MASK SHIFT
+INDEX
+
+Vv
+
+7Z81581.2
+
+LU
+
+DESTINATION
+REGISTER B
+
+Fig.27 PIXAC block diagram.
+
+MCA623
+Cc
+
+CARRY
+
+1
+
+CARRY
+
+2
+
+~
+
+NS
+
+eD\
+
+CY11/CY12/CY13
+
+result
+
+cy14
+
+CY21
+
+CY22
+
+CY23
+
+CY24
+
+=
+
+CY14
+
+cyY21
+
+CY22
+
+CY23
+
+\\
+
+XY
+
+Fig.28 Shift operation.
+
+aD
+
+PHILIPS
+
+PH
+
+| Li DS
+
+)
+
+(smn
+
+1991
+
+29
+
+$CC66470/03
+
+Four main types of operations are performed:
+
+Operations to colour patterns
+
+1.
+2.
+3.
+4.
+
+Patterns may be coloured using two different colours. The
+foreground colour is held in register FC and the background
+
+Operations
+Operations
+Operations
+Operations
+
+to copy patterns.
+to exchange patterns.
+to colour patterns.
+to compress patterns.
+
+colour held in register BC.
+COLOUR1
+
+For non-transparent source pixels, the destination pixels are changed to the current foreground colour. For transparent source pixels,
+destination pixels are not overwritten.
+
+COLOUR2
+
+Same as COLOUR( except that for transparent
+source pixels, the destination pixels are changed to the current background colour.
+
+BCOLOUR1
+
+The source word contains bits and they are
+extended into pixels via the pixel path.
+For source bits = 1, the destination pixels are
+
+Operations to copy patterns.
+
+COPY
+
+Source pixels are copied into destination pixels.
+
+PATCH
+
+Same as COPY except that the transparent
+source pixels do not overwrite the respective
+destination pixels.
+
+Apixel is transparent when its value is the same as the transparent colour in Register TC. For clearing patterns, software can
+create a WRITE operation which consists of repeatedly
+copying a sourceword into the destination pattern.
+
+changed to the current foreground colour. For
+
+Operations to exchange patterns.
+
+source bits = 0, the destination pixels are not
+overwritten. An index is used to point to the
+source nibble to be processed, it is automatically incremented .
+
+EXCHANGE
+
+Source
+
+pixels are exchanged
+
+with destination
+
+pixels.
+
+SWAP
+
+Same as EXCHANGE except that the transparent source pixels are not exchanged.
+
+As the shift operation is from left to right, if the nibbles in the
+destination word are misaligned to the left of the source word
+nibbles, then ana apparent ; right-to-left shift operation
+must be
+ee
+performed. This inverted sequence operation is enabled by
+setting bit 2 in the Pixac command register.
+
+BCOLOUR2
+
+Same as BCOLOUR1 except that for source
+bits = 0, the destination pixels are changed to
+the current background colour.
+
+Operations to compress patterns
+COMPARE _
+
+The source pixels are tested with the transparent colour. The result is in the most significant
+nibble of the Register B.
+
+COMPACT
+
+Same as COMPARE except that for each test,
+the result is placed in the nibble indicated by an
+index. The index is automatically incremented.
+
+MCA624
+1st
+
+source
+
+word
+
+Xx
+
+$1
+
+$2
+
+$3
+
+xX
+
+a
+
+1st
+
+destination
+
+sequence
+
+word
+
+X
+
+type
+
+xX
+
+X
+
+$1
+
+$2
+
+xX
+
+x
+
+$1
+
+/
+
+D1
+
+D1
+
+normal
+
+$2
+
+|
+
+D2
+
+D3
+
+inverted
+
+X
+
+x
+
+D1
+
+D2
+
+normal
+
+Fig.29 Inverted exchange sequence.
+
+September =)
+
+(
+
+DH
+
+| Li
+
+PHILIPS
+
+DS
+
+aD
+
+30
+
+SCC66470/03
+
+Video and system controller
+
+source
+
+word
+
+destination
+
+word
+
+before
+
+| 1010 | 0110 | 0101 [ 1100 |
+
+|
+
+A
+
+B
+
+c
+
+register
+
+|
+
+A
+
+operation
+
+INDEX
+
+destination
+
+after
+
+operation
+
+in 4 bits/pixel
+
+|
+
+|
+
+Db
+
+|
+
+D
+
+|
+
+MCA630
+
+Fig.30 BCOLOUR1
+
+example.
+
+1st triggering
+source
+
+| A
+
+|
+
+To
+
+word
+
+|
+
+Tc
+
+destination
+
+{
+
+Df
+
+operation
+
+4
+
+woex
+
+=
+
+0
+
+triggering
+source
+
+} wT
+
+after
+
+| 1001 | 0000 | 0000 | 0000 |
+
+|
+
+2nd
+
+word
+
+|
+
+tc
+
+word
+
+|
+
+G
+
+destination
+
+|]
+
+D
+
+|
+
+word
+
+after
+
+operation
+
+| 1001 | 0011 | 0000 | 0000 |
+
+[|
+
+1T
+
+woex
+
+=
+
+1
+MCA631
+
+Fig.31 COMPACT example in 4 bits/pixel.
+
+Note to Fig.31.
+The previous nibble has been masked
+index has been incremented.
+
+is
+
+automatically and the
+
+PHILI PS
+
+}
+
+[sem
+
+31
+
+SCC66470/03
+
+1st triggering
+source
+
+A
+
+destination
+
+word
+
+|
+
+T
+
+word
+
+after
+
+operation
+
+[ xxxx | 1010 | 0000 | 0000|
+
+|
+
+INDEX
+
+=
+
+4
+
+2nd _ triggering
+source
+
+destination
+
+word
+
+word
+
+[ xxxx [1001
+
+[
+
+after operation
+
+| 0000 | 0000 |
+INDEX
+
+=
+
+1
+MCA632
+
+Fig.32 COMPACT example in 8 bits/pixel.
+
+Note for Fig.32.
+
+The loop itself consists of:
+
+In 8 bits/pixel mode the 2 bits resulting from the first trigger are
+duplicated and a second trigger is required for a complete
+resulting nibble. This is also true for COMPARE.
+
+1,
+
+Loading
+
+the PIXAC
+
+source and destination registers with
+
+the source and destination data thus triggering the PIXAC
+sequencer.
+2. Saving the results of the manipulation.
+3. Counting the number of words to manipulate in the line.
+
+Pixac driver loops
+The PIXAC logic must be used with a software routine in order
+to perform manipulations on patterns of pixels. Using a rectangular pattern of ’m’ lines and ’n’ words, the general flowchart
+
+would be as shown in Fig.33.
+
+Loop description
+The loops described below are only concerned with pixel
+transfers via the source and destination registers. The following should be noted:
+
+MCA6 1 4
+
+OVERHEAD
+
+The notation used to describe the operations is as follows:
+
+LINE LOOP
+n cycles
+|
+
+line
+
+=
+
+line+1
+
+no
+
+1. The pixel count and mask change are not considered.
+2. The loop entry point is not necessarily, at the top.
+3. The loop exit point is not necessarily, at the bottom.
+
+yes
+
+S
+D
+
+=
+=
+
+sourceword
+destination word
+
+A
+B
+
+=
+=
+
+RegisterA
+RegisterB
+
+Writing to registers:
+
+Fig.33 PIXAC software loop.
+
+or
+
+D->A
+D->B
+
+or
+
+S->A
+
+Reading registers:
+B->D
+
+The overhead consists of:
+
+1, The calculation of the shift necessary for the alignment of
+source and destination pixels.
+2. The determination of the mask template which will be
+placed at the beginning and at the end of the lines, in order
+to protect destination pixels which are not involved in the
+manipulation.
+
+or
+
+B->S
+
+The PIXAC sequencer is triggered by writing to Register A for
+
+Type A operations,
+
+or by writing to Register B for Type B
+
+operations (see below).
+TypeAoperation:
+Type B operation:
+
+S->A_
+D->B_
+
+Trigger
+Trigger
+
+3. Initialization of the operation, mask, shift and colour registers in PIXAC.
+
+32
+
+September 1991
+
+PHILIPS
+
+PHILIPS
+
+SCC66470/03
+
+Video and system controller
+
+COPY and PATCH type B
+1.
+
+S
+
+Basic operation
+
+->A
+
+D->B
+2.
+
+B->D
+
+Trigger
+
+->A
+
+D
+
+->B
+
+D
+
+->B
+
+Trigger
+
+nibble
+1 and2
+
+D
+
+->B
+
+Trigger
+
+nibble
+3 and 4
+
+Note. The INDEX must be 1 or 3.
+2.
+
+Trigger
+
+B->D
+Trigger
+
+B->D
+
+Basic operation
+
+S
+
+->A
+
+D
+
+->B
+
+Trigger
+
+nibble 2
+
+D
+
+B->D
+->B
+B->D
+
+Trigger
+
+nibbie 3
+
+->B
+
+Trigger
+
+nibble 4
+
+(optional if COPY)
+
+S$
+
+->A
+B->D
+
+Trigger
+
+D
+
+Operation with shrink factor 2
+
+3.
+
+D->B
+
+(optional if COPY)
+
+S
+
+->A
+
+Trigger
+
+S
+
+->A
+B->D
+
+Trigger
+
+B->D
+
+S$
+D
+D
+
+EXCHANGE and SWAP
+
+S
+
+->A
+B->D
+
+->A
+->B
+B->D
+->B
+B->D
+
+Trigger
+
+D->B.
+B->D
+
+Trigger
+
+4,
+
+B->$
+2.
+
+S
+
+Operation with zoom factor 2 in 4 bits/pixel or basic
+operation in 8 bits/pixel.
+
+Operation with inverted sequence
+
+Trigger
+
+2 LSB's of nibble 1
+
+Trigger
+
+2 LSB's of nibble 4
+
+->A
+B->S$
+->A
+
+Operation with zoom factor 2 in 8 bits/pixel
+
+S
+
+->A
+
+D
+
+->B
+
+D
+
+Trigger
+
+->B
+
+D
+
+Trigger
+
+MSB of nibble 1
+
+Trigger
+
+2nd MSB of nibble 1
+
+->B
+
+Trigger
+
+3rd MSB of nibble 4
+
+Trigger
+
+LSB of nibble 1
+
+Trigger
+
+LSB of nibbie 4
+
+B->D
+D
+
+->B
+
+B->D
+
+Prior to the first loop a (D -> A) operation
+
+is required,
+
+if an
+
+inverted sequence then a (S -> A) operation is required.
+
+COLOUR1
+
+and COLOUR2
+
+B->D
+
+BCOLOUR1
+
+D
+
+->B
+
+B->D
+COMPARE
+
+->A
+
+D->B
+
+Trigger
+
+B->D
+
+Note.
+
+The feature of COMPARE is to read the results of the transparency test. In this case the concept of destination is not neces-
+
+Trigger
+
+sary.
+
+and BCOLOUR2
+
+S
+
+The source nibbles are processed from left to right. At each
+triggering, the processed nibbles are specified.
+Source word = | nibble 1 | nibble2 | nibble 3 | nibble4 |.
+
+->A
+
+Trigger
+
+B=result
+
+Operation with shrink factor 2 in 4 bits/pixel
+
+PHILIPS
+
+WD
+
+1.
+
+2 MSB's of nibble 1
+
+B->D
+
+B->D
+
+S
+
+Trigger
+
+Operation with normal sequence
+
+D->A
+
+D
+
+nibble 1
+
+->B
+
+->B
+
+1.
+
+Trigger
+
+D
+
+D
+
+2
+
+Basic operation in 4 bits/pixel or operation with shrink
+factor 2 in 8 bits/pixel
+
+B->D
+
+COPY and PATCH type A
+1.
+
+->A
+->B
+B->D
+B->D
+
+Operation with zoom factor2
+
+S
+
+S
+D
+
+PHILIPS
+
+September 1991
+
+33
+
+$CC66470/03
+
+COMPACT
+1.
+
+Operation in 4 bits/pixel
+
+D
+S$
+
+->B
+->A
+
+(optional)
+Trigger
+
+S
+S
+S
+
+->A
+->A
+->A
+B->D
+
+Trigger
+Trigger
+Trigger
+
+2.
+
+e
+e
+
+->B
+->A
+
+Optional
+Trigger
+
+S$
+S
+
+->A
+->A
+
+Trigger
+Trigger
+
+S
+S
+S
+
+->A
+->A
+->A
+
+Trigger
+Trigger
+Trigger
+
+S$
+
+->A
+
+Trigger
+
+->A
+B->D
+
+Loop description using IPA
+The syntax is the same as in normal mode but also when IPA is
+set, the bold font is used. "d” means any CPU data register
+(preferable) or any other register.
+COPY and PATCH type B
+1.
+
+Trigger
+
+This mode reduces the CPU load and allows faster pixel manipulation by allowing in fewer instructions to:
+1. Read memory
+2. Trigger PIXAC sequence
+3. Read PIXAC register B
+
+S
+
+->A
+
+D
+
+---->D
+
+S
+
+->A
+---->D
+---->D
+
+D
+Ss
+
+When the CPU accesses the PIXAC, the implicit PIXAC addres-
+
+2.
+
+In normal mode (without implicit addressing mode), a minimum number of instructions are required in the software loops
+typically:e
+
+Read memory and write to register
+A or B in order to trigger
+the PIXAC sequence (one instruction).
+@ Write the contents of register B into memory (one instruction).
+mode, this can be achieved using one
+
+CPU instruction.
+Example using COPY type A loop and 68000 assembly code:
+Normal mode
+(a0),PIXAC-A
+PIXAC-B,(at)
+
+Where:-
+
+aQis the Source memory address
+
+Trigger
+Trigger
+
+COPY and PATCH type A
+
+1.
+
+sing mode is validated by using the IPA pin.
+
+Trigger
+
+Operation with zoom factor 2
+
+D
+D
+
+4. Store the result into memory
+
+move.w_
+move.w
+
+Basic operation
+
+2.
+
+PIXAC implicit addressing
+
+In implicit addressing
+
+Register A: Memory is read for a PIXAC operation type A.
+Register B: Memory is read for a PIXAC operation type B or
+
+when memory is written to.
+
+Operation in 8 bits/pixel
+
+D
+S$
+
+S
+
+Therefore a ghost memory space must be made available and
+reserved for implicit addressing of the PIXAC.
+When the IPA pin is set to 1, the PIXAC register implicitly
+addressed is either:
+
+D
+Ss
+§
+
+Basic operation
+->B
+---->D
+
+(optional if COPY)
+Trigger
+
+Operation with shrink factor 2
+->B
+
+->d
+---->D
+
+(optional if COPY)
+
+Trigger
+Trigger
+
+EXCHANGE and SWAP
+Operation with normal sequence
+
+1.
+
+Ss
+D
+
+---->D
+---->S
+
+2.
+
+D
+§
+
+Trigger
+Trigger
+
+Operation with inverted sequence
+---->S
+---->D
+
+Trigger
+Trigger
+
+Note.
+Prior to the first loop a (D -> A) operation is required,
+inverted sequence then a (S -> A) operation is required.
+
+al is the Destination address
+
+COLOUR1
+
+IPA mode
+move.w
+
+(a0),(a1)
+
+Where:-
+
+a0isthe Source memory address with IPA high
+a1 is the Destination address with IPA high
+
+S
+
+->A
+
+D
+
+---->D
+
+if an
+
+and COLOUR2
+Trigger
+
+Setting the IPA is achieved if any of the address bits A21 to A23
+are HIGH. Before addressing data in memory, the actual
+address should be OR-ed with the correct address MSB’s.
+
+34
+
+September 1991
+
+PHILIPS
+
+ea
+
+SCC66470/03
+
+Video and system controller
+
+BCOLOUR!1 and BCOLOUR2
+
+COPROCESSOR INTERFACE
+
+1.
+
+The SCC66470 interface permits an additional CPU or coprocessor to access the DRAM, PIXAC and registers. The copro-
+
+Operation with shrink factor 2 in 4 bits/pixel mode
+
+S
+
+->A
+
+D
+D
+
+---->D
+---->D
+
+Trigger
+Trigger
+
+Note:
+
+The first INDEX value must be 1 or 3.
+
+2.
+
+Basic operation in 4bits/pixel mode
+shrink factor 2 in 8bits/pixel mode
+
+S
+D
+D
+D
+D
+
+->A
+---->D
+---->D
+---->D
+---->D
+
+3.
+
+Trigger
+Trigger
+Trigger
+Trigger
+
+cessor is connected to the SCC66470 via the Memory Data
+
+Nibble 1 and 2
+Nibble
+3 and 4
+
+or operation with
+
+S
+
+->A
+
+---->D
+
+Trigger
+
+2 MSB’s of nibble1
+
+D
+
+---->D
+
+Trigger
+
+2 LSB’s of nibble 1
+
+D
+
+---->D
+
+Trigger
+
+2 LSB’s of nibble 4
+
+D
+
+4.
+
+Interface
+Three types of exchange are possible:
+Type A: Exchange between the coprocessor and the memory.
+Type B: Exchange between the coprocessor and the internal
+or
+
+->A
+---->D
+
+Trigger
+
+1st MSB of nibble 1
+
+D
+
+---->D
+
+Trigger
+
+2nd MSB of nibble 1
+
+D
+
+---->D
+
+Trigger
+
+4th MSB of nibble 4
+
+---->D
+
+Trigger
+
+1. The coprocessor asserts CYREQN.
+2. On the rising edge of CYACKN, the coprocessor supplies
+address and control information to the MA and MD buses.
+3. On the falling edge of RASN; CYREQN and the Memory
+Address bus must be released. The Memory Data bus must
+be released for a Type C exchange and for a read cycle. For
+a write cycle and for Type A or B exchanges, the data bus
+must contain the written data.
+4. For a Type A or B exchange, the rising edge of a second
+CYACKN indicates that the exchange is completed and that
+the MD bus must be released for a write cycle.
+
+3rd MSB of nibbie 1
+
+COMPACT
+1.
+
+registers.
+Type C: Exchange between the memory and PIXAC registers
+(driven by the coprocessor).
+An exchange takes place as follows:
+
+Operation with zoom factor 2 in 8 bits/pixel mode
+
+S
+D
+D
+
+speed up the manipulation.
+
+nibble 1
+nibble 2
+nibble 3
+nibble 4
+
+Operation with zoom factor 2 in 4 bits/pixel mode
+basic operation in 8 bits/pixel mode
+
+bus (MD), the Memory Address bus (MA), and the Control
+lines. Handshake pins CYREQN, CYACKN and RASN are provided to request and acknowledge the information exchange
+between the SCC66470 and the coprocessor. The coprocessor (or CPU) can use the pixel accelerator of the SCC66470 to
+
+Operation in 4 bits/pixel mode
+
+D
+S
+
+->B
+->d
+
+(optional)
+Trigger
+
+S$
+S$
+S$
+
+->d
+->d
+---->D
+
+Trigger
+Trigger
+Trigger
+
+2.
+
+The information the coprocessor sends to the SCC66470
+after the rising edge of CYACKN must contain the following:
+@
+
+The address information, 20 bits for 256K DRAMs or 18 bits
+
+for 64K DRAMs.
+e The Read/Write information, 2 bits to work at byte level.
+
+Operation in 8bits/pixel mode
+
+®
+
+The direct PIXAC register selection SELA or SELB. If one of
+these signals is active then an exchange Type C is performed (pixac registers are implicitly addressed), otherwise
+it is a Type A or B exchange (pixac registers are addressed
+
+D
+
+->B
+
+(optional)
+
+S$
+S
+
+->d
+->d
+
+Trigger
+Trigger
+
+S$
+
+->d
+
+Trigger
+
+S
+S$
+
+->d
+->d
+
+Trigger
+Trigger
+
+The correspondence between the coprocessor control information and the Memory Address and Memory Data buses is
+
+S$
+S$
+
+->d
+->d
+
+Trigger
+Trigger
+
+shown in Table 19.
+
+§
+
+---->D
+
+Trigger
+
+ea
+
+as memory locations).
+
+PH
+
+| LI DS
+
+|
+
+[seme
+
+1991
+
+35
+
+SCC66470/03
+
+I
+XT/2
+
+|
+
+Fy]
+
+DISPLAY
+oj]
+
+41
+
+2]
+
+3
+
+4]
+
+I«
+5]
+
+6
+
+7 ),
+
+COPROCESSOR
+
+e8;]o9j;7aA}]Bic]
+
+DoD]
+
+————>
+eE}]
+
+FY
+
+High
+
+2 —
+
+o
+
+1
+
+XT/4
+
+RASN
+
+type B
+
+CASN
+
+\
+
+type A or C
+
+CYREQN
+
+|
+type C
+
+CYACKN
+{
+MA from COP
+
+High Z
+
+iN
+
+type
+
+AorB
+
+information P
+if write
+
+MD from COP
+
+———————_
+
+High Z XK
+
+intormation
+
+data
+
+>
+
+High
+
+Z +
+7Z81582.2
+
+Fig.34 Coprocessor interface in FAST mode.
+
+September 1991
+
+DH
+
+| Li DS
+
+PHILIPS|
+
+<y
+
+36
+
+SCC66470/03
+
+Video and system controller
+
+Table 19 Coprocessor information.
+
+256K
+COPROCESSOR’_
+INFORMATION
+Al
+A2
+A3
+A4
+A5
+A6
+A7
+A8
+AQ
+A10
+Att
+Al2
+A13
+Al4
+A15
+A16
+A1i7
+A18
+A19
+A20
+SELA
+SELB
+R/WNL
+R/WNH
+
+| NORMAL
+ANDNIBBLE | PAGE
+MAO R
+MA1R
+MA2R
+MA3R
+MA4R
+MAS R
+MA6R
+MA7R
+MA8R
+MDOC
+MD1C
+MD2C
+MD3 C
+MD4C
+MD5C
+MD6C
+MD7C
+MD8C
+MD9 CAS
+MD10 CAS
+MD12
+MD13
+MD14
+MD15
+
+MDOC
+MA1R
+MA2R
+MA3R
+MA4R
+MA5R
+MA6R
+MA7R
+MA8R
+MAO R
+MD1C
+MD2C
+MD3 C
+MD4C
+MD5C
+MD6C
+MD7C
+MD8C
+MD9 CAS
+MD10 CAS
+MD12
+MD13
+MD14
+MD15
+
+64K
+VRAM
+
+NORMAL
+ANDNIBBLE
+
+MDOC
+MD1C
+MD2 C
+MD3 C
+MD4C
+MD5C
+MD6C
+MD7C
+MD8 C
+MAO R
+MA1R
+MA2 R
+MA3 R
+MA4R
+MA5R
+MA6R
+MA7R
+MA8R
+MD9 CAS
+MD10 CAS
+MD12
+MD1i3
+MD14
+MD15
+
+MAOR
+MA1R
+MA2R
+MA3R
+MA4R
+MA5R
+MA6R
+MA7R
+MA8R
+MDOC
+MD1C
+MD2C
+MD3 C
+MD4C
+MD5C
+MD6C
+MD7 CAS
+MD8 CAS
+----MD12
+MD13
+MD14
+MD15
+
+| PAGE
+
+VRAM
+
+MDOC
+MA1R
+MA2 R
+MA3R
+MA4R
+MA5R
+MA6R
+MA7R
+MA8R
+MAOR
+MD1C
+MD2C
+MD3C
+MD4C
+MD5C
+MD6 C
+MD7 CAS
+MD8 CAS
+----MD12
+MD13
+MD14
+MD15
+
+MDOC
+MD1C
+MD2C
+MD3 C
+MD4C
+MD5C
+MD6C
+MD7C
+MA7R
+MAOR
+MA1R
+MA2R
+MA3 R
+MA4R
+MA5R
+MA6R
+MA8 CAS
+MD8 CAS
+----MD12
+MD13
+MD14
+MD15
+
+Notes to Table 19.
+
+Example of SELA or SELB use:
+
+1. A1 toA20 are the coprocessor address bits (word address).
+2. R/WHN and R/WLN are the write signals, i.e. the HIGH and
+
+PIXAC registers can be addressed without implicit addressing
+mode using exchange Type A or Type B. Registers A and B can
+be implicitly addressed, using SELA or SELB.
+
+LOW bytes of the DRAM bus.
+3. SELA or (exclusive) SELB are asserted for the EXCHANGE
+Type C and correspond to implicit addressing of the PIXAC.
+
+If SELA is asserted, only register A of pixac is implicitly
+
+The
+
+COPY Type B basic operation is represented as:
+
+S)
+
+-> A
+
+Read memory and write
+
+addressed, whatever pixac operation type used.
+lf SELB is asserted, only register B of pixac is implicitly
+addressed, whatever pixac operation is type A or type B.
+4. RorC means that the coprocessor information will be valid
+
+pixac
+Read memory and write
+pixac
+
+Trigger
+
+Read
+
+memory
+
+either on RASN or CASN assertion.
+5. CAS means that the coprocessor information bit is used to
+
+select
+
+a DRAM bank.
+
+6. ”- - -” means that the coprocessor address bit is not useful.
+
+pixac
+
+and
+
+write
+
+This operation can be driven using SELA, SELB. In such acase
+the sequence then becomes:
+
+S)
+
+usingSELA
+
+->d
+
+Read memory. Pixac is
+implicitly addressed. ’d’
+represents any internal
+data
+
+->D
+
+Trigger
+
+using SELB
+
+register
+
+coprocessor.
+Read
+and
+
+of
+
+the
+
+write
+
+to
+
+memory. Pixac is implicitly written then read.
+
+aD
+
+PHILIPS
+
+PH
+
+i LI DS
+
+)
+
+[see
+
+1991
+
+37
+
+SCC66470/03
+
+Character generator ROM access
+Setting the CG bit in the CSR register enables a TypeA or Type
+C exchange with ROM. The ROM must be placed on the
+DRAM bus instead of the system bus. The ROM can then
+directly be used by the coprocessor. An interesting application
+
+is a character ROM which can be used with PIXAC in order to
+perform character insertion.
+
+The ROM
+
+must reside in the BANK 3 area. As ROM access
+
+times are relatively slow the SCC66470 postpones the data
+transfer to the next available window. ROM addresses must be
+
+latched after the first CAS3N assertion. ROM
+
+data output is
+
+enabled
+
+is completed
+
+by the CSCGN
+
+signal; the exchange
+
+when CSCGN becomes inactive. Character ROM may not be
+accessed through the CPU port.
+
+MCA620
+xT/2
+
+O}1/2]3)/4)/5)/6)
+7
+
+display
+
+1
+
+7)
+
+cycle
+
+__ coprocessor
+
+CAS3N
+
+|
+t
+!
+
+LeTLJ
+
+|
+
+|
+|
+
+|
+|
+
+I
+
+I
+
+1
+
+col
+
+DATA
+
+—_—_{
+
+out -
+
+out
+
+||
+
+1
+
+word
+
+word
+
+x
+
+col
+
+X
+
+|
+
+CYACKN
+
+I
+
+R/W land h
+
+!
+
+CSCGN
+
+|
+
+row
+|
+
+x
+
+high
+
+|
+T
+
+38
+
+September 1991
+
+2
+
+(
+
+coprocessor
+
+|
+
+|
+
+|
+
+|
+
+t|
+
+col
+
+4
+
+col
+
+out
+1
+
+|
+
+|
+
+row
+
+T
+I
+
+4
+
+3
+
+word
+
+|
+col ————_——_
+
+out
+
+2
+
+word
+
+cP
+
+|
+type ol
+
+|
+
+type A
+
+t
+
+|
+
+|
+
+T
+
+a
+
+!
+T
+
+f
+latches
+
+xX
+
+out
+
+T
+
+7
+
+|
+
+|
+|
+
+l
+
+|
+
+T
+
+cycle
+
+I
++
+
+r
+
+word
+
+I
+T
+
+1
+
+|
+
+1
+
+T
+
+|
+
+|
+
+|
+|
+
+2
+
+ROM
+PHASE
+
+col
+
+1 |.
+|
+
+_.
+
+-
+
+1
+
+'
+
+I
+|
+|
+
+X cont >
+
+1
+
+cycle
+
+1
+
+1
+
+« row x
+|
+|
+
+2,3/4/5)6]7/8};9]/A;BIC]DJEIFIO)
+display
+
+|
+T
+!
+
+|
+
+17
+
+-
+
+1
+
+|
+TT
+
+MA
+
+CYREQN
+
+JO]
+
+cycle
+
+tr
+
+i}
+
+CAS1N
+or CAS2N
+
+8/9}A/B/CIDJE]F
+
+I
+
+T|
+!
+
+|
+t——_
+
+addresses |
+
+|
+
+3
+
+ROM
+
+|
+
+places
+
+DATA
+
+|
+
+4
+
+Fig.35 Timing
+
+COP
+
+<->
+
+CHAR.
+
+ROM
+
+<-> PIXAC (type C).
+
+DH
+
+| Li DS
+
+CHAR.
+
+ROM
+
+(type A)
+
+PHILIPS
+
+EZ,
+
+SCC66470/03
+
+Video and system controller
+
+REGISTER DESCRIPTION
+The SCC66470 registers are described in Table 20.
+Table 20 SCC66470 registers.
+
+«113°
+
+114
+
+15
+
+ACRONYM!
+
+ADDRESS|R/W
+(HEX)
+
+CSR
+CSR
+DCR
+
+1FFFEO
+1FFFE1
+1FFFE2
+
+|W,
+|R
+|W
+
+D111
+|x
+| DE
+
+VSR
+
+1FFFE4
+
+W
+
+*
+
+*
+
+*~
+
+|x
+
+x
+
+DCR2
+
+|x
+
+x
+
+|W
+
+DCP
+
+1FFFEA
+
+W
+
+*
+
+*
+
+*
+
+1FFFE7
+
+|W
+
+Xx
+x
+|SM
+
+EW
+x
+|SS
+
+|DD1/DD2!DM1/DM2/TD
+|PA
+|FG
+DA
+Xx
+x
+|IC
+|DF
+|CM |FG
+|LS
+
+*
+
+*
+
+*
+
+*
+
+*
+
+x
+
+x
+
+x
+
+x
+
+x
+
+*
+
+*
+
+x
+|/D12 |x
+Xx
+Xx
+1x
+|CF1/CF2/FD
+
+1FFFE8
+
+BCR
+
+5
+
+6
+
+7
+
+8
+
+109
+
+«12.41
+
+jOM1/OM2IID
+*
+
+|MF1/MF2|FT1
+*
+
+*
+
+*
+
+*
+
+4
+
+3
+
+2
+
+1
+
+0
+
+|CG
+|x
+|DC
+
+|DD
+x
+|*
+
+|ED
+IT2
+*
+
+|ST
+|IT2
+*
+
+|BE
+|BE
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+|FT2
+
+|x
+
+x
+
+x
+
+x
+
+.
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*~
+
+*
+
+*
+
+*
+
+*
+
+x
+
+x
+
+x
+
+*
+
+*
+
+*
+
+*
+
+SWM
+
+1FFFEC
+
+|W
+
+|*
+
+*
+
+*
+
+.
+
+*
+
+*
+
+*
+
+*
+
+x
+
+Xx
+
+Xx
+
+Xx
+
+x
+
+Xx
+
+x
+
+STM
+
+1FFFEF
+
+|W
+
+|x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+A
+
+FFFFO
+
+W
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*”
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+B
+
+1
+
+RAW
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+PCR
+
+1FFFF4
+
+|W
+
+| 4N
+
+*
+
+*
+
+.
+
+INV
+
+|BIT
+
+|TT
+
+[NI
+
+MASK
+SHIFT
+INDEX
+FC
+BC
+
+1FFFF7
+1FFFF8
+1FFFFB
+1FFFFC
+1FFFFD
+
+|W
+|W
+|W
+|W
+|W
+
+|x
+|x
+|x
+|*
+{|x
+
+x
+x
+x
+x
+*
+
+x
+x
+x
+x
+*
+
+x
+x
+x
+x
+*
+
+*
+x
+x
+x
+*
+
+*
+x
+x
+x
+*
+
+.
+x
+*
+x
+*
+
+*
+x
+*
+x
+*
+
+FFFF2
+
+x
+x
+x
+*
+x
+
+x
+x
+x
+*
+x
+
+x
+x
+x
+*
+x
+
+*
+
+*
+
+*
+
+|W
+
+1FFFFE
+
+TC
+
+|COLIEXC}CPY|CMP/RTL | SHK,ZOM*
+x
+*
+x
+*
+x
+
+x
+x
+x
+*
+x
+
+xX
+x
+x
+*
+x
+
+.
+
+*
+
+*
+
+*
+
+x
+*
+x
+*
+x
+
+x
+Xx
+x
+x
+*
+
+x
+
+Xx
+
+Xx
+
+Xx
+
+Xx
+
+X
+
+x
+
+Xx
+
+Notes to Table 20.
+1.
+
+™ denotes data, the LSB is on the right.
+
+2. ’x’ denotes don’t care states.
+
+.
+
+3. Specified addresses in this table are valid for master and slaveTV mode only.
+
+SYSTEM AND DISPLAY ORIENTED REGISTERS
+Control and Status register (CSR)
+The CSR register controls the system related functions of the
+device. When
+
+written to, it functions as
+
+a CONTROL
+
+register
+
+and when read acts as a STATUS register. The Control register
+is reset to zero during the initialization sequence.
+Control register (write operations).
+
+7
+
+15
+
+14
+
+13
+
+12
+
+11
+
+10
+
+9
+
+8
+
+DI
+
+Di2
+
+| -
+
+-
+
+-
+
+Ew
+
+| DD1
+
+| DD2
+
+Di1-DI2_
+
+6
+
+|; DM1 | DM2|
+
+5
+
+4
+
+3
+
+2
+
+1
+
+0
+
+TD
+
+CG
+
+DD
+
+ED
+
+ST
+
+BE
+
+(me
+
+1991
+
+When set to 1, disables the propagation to the
+INTN pin for the respective IT1 and IT2 bits (see
+STATUS register). These bits do not disable the IT1
+
+and IT2 bits.
+EW
+
+When set to 1, the DTACKN for a write cycle is
+generated 2 slots (66 ns at 30 MHZ) before the
+
+DTACKN for the read cycle.
+DD1-DD2
+
+Enabled when DD = 1. These 2 bits permit 4 diffe-
+
+rent delays for the DTACKN generation when the
+CPU accesses the system ROM. The theoretical
+delay between the CPU
+
+request and the DIACKN
+
+generation is as following:
+
+rs
+
+PH
+
+I Li PS
+
+|
+
+39
+
+SCC66470/03
+DD
+
+DD1
+
+DD2
+
+| SLOTS
+
+0
+
+xX
+
+X
+
+16-18
+
+1
+1
+1
+
+0
+1
+{
+
+1
+0
+{
+
+1
+
+0
+
+0
+
+DM1-DM2 DRAM
+
+8-10
+
+mode
+
+Status register (read operations).
+
+533 - 600
+
+7
+
+133 - 200
+200
+- 266
+400 - 466
+
+DA
+
+266 - 333
+
+4-6
+6-8
+12-14
+
+access
+
+nS AT30MHz
+
+control
+
+;
+
+bits. The
+
+pA
+
+0
+
+| DM2
+
+1
+
+1
+0
+
+NORMAL
+
+TIMING SPEED
+
+0
+1
+
+[0
+
+| DRAMMODE
+
+{
+
+DUAL PORT
+
+SLOW mode
+
+FG
+
+CG
+
+When set to 1, enables the character generator
+.
+mode. In this case the timing of the CAS3N and the
+
+[iT1
+
+0
+
+| BE
+
+It is not affected by a horizontal
+
+This bit is set when frame grabbing is enabled.
+(Frame grabbing is selected by setting the FG bit in
+
+™
+
+ITT can be set by the DCA mechanism to generate
+an interrupt to the CPU. At the same time, the INTN
+;
+
+pins changeto be ROM compatible.
+
+EARLY DTACK. If ED bit = 0, DTACKN will be asser-
+
+pin goes LOW. When the CPU reads the status
+register, the IT1 bit is reset and the INTN output is
+
+deactivated.
+
+IT2
+
+an EARLY DTACK will be generated two slots (66
+ns at 30 MHz) before data is valid.
+
+IT2 can be set by clearing bits 11 to 14 in the Pixac
+
+Command Register (PCR). This action informs the
+
+CPU that the PIXAC is free and generates an interrupt request by asserting the INTN pin. The pin is
+
+STANDARD bit. When set to 1, this bit permits a
+resolution modification in order to display images
+
+which have not the resolution indicated by the DCR
+register. The effect as follows:
+Vertical resolution: In 50 Hz mode (FD = 0), the
+
+‘
+
+This bit indicates the frame parity when the scan
+mode is in the interlace or interlace field repeat
+mode. It is a logic 1 for the odd frame, and logic 0
+for the even frame.
+
+°1” for 256K
+
+ted when data is available on system bus. If ED = 1,
+
+ST
+
+T2
+
+1
+
+PA
+
+DTACK DELAY enable for the ROM. See DD1-DD2.
+
+ED
+
+-
+
+when in interlace mode
+
+DRAM type. ’0' for 64K devices and
+.
+devices.
+
+CSCGN
+
+2
+
+Tee ah ce
+oe tore rae
+
+FAST mode
+FAST mode
+
+TD
+
+DD
+
+3
+
+Vertical display active. The DA bit is set when the
+retrace.
+
+SLOW nod
+
+PAGE
+NIBBLE
+
+|-
+
+video memory.
+
+following
+
+DM1
+
+[PA
+
+4
+
+display controller is fetching information from the
+
+;
+
+configurations may be selected:
+
+|FG
+
+5
+
+reset when the CPU reads the status register or
+when a logic 1 is present in any of the bits 11 to 14 of
+
+BE
+
+resolution is shortened by 20 lines at the top and
+20 lines at the bottom. Images created in a 60 Hz
+
+the PCR register.
+This bit is set when a BUS ERROR condition is
+generated by the Watch-Dog timer. BE is reset
+when the CPU reads the Status register.
+
+system are then directly usable in a 50 Hz system.
+Horizontal resolution: The effect is active in full
+screen and physical screen mode.
+@
+
+In 28 MHz, the bit-map file is 384 pixels wide
+instead of 360 pixels. The horizontal resolution is
+unchanged but it is possible to display bit-map,
+run-length or mosaic coded images created witha
+
+30 MHz system.
+@ In 30 MHz, the horizontal resolution is decreased
+from 384 pixels to 360 pixels. 24 pixels are masked
+at the right hand side of the screen.
+BE
+
+40
+
+Bus error enable. When BE is set, the watchdog
+timer and BERR generation are both enabled.
+
+September ~)
+
+(
+
+DH
+
+| LI DS
+
+PHILIPS
+
+Le
+
+Video and system controller
+
+Display Command
+The
+
+SCC66470/
+
+03
+
+Register (DCR)
+
+Display Command
+
+Register (DCR)
+
+contains the display
+
+control bits and the four MSB’s of the Video start address. Bits
+4 to 15 are reset to zero during the RESET sequence.
+
+15
+
+14
+
+DE
+
+CF1
+
+13
+
+12
+
+am}
+
+10
+
+9
+
+8
+
+7
+
+| CF2
+
+| FD
+
+SM
+
+|SS
+
+LS
+
+CM
+
+/|FG
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+0
+
+DF
+
+IC
+
+DC
+
+|Ai9
+
+|A18
+
+|A17
+
+|A16
+
+DE
+
+Display enable. When set, the display controller is
+enabled.
+
+CF1-CF2
+
+The state of these bits are to be set as determined
+
+iC
+
+| DC)
+
+by
+
+0
+
+|0
+
+the
+
+frequency
+
+below:
+
+CF1
+0
+
+of the
+
+crystal
+
+oscillator.
+
+CF2
+0
+
+FREQUENCY (MHz)
+20
+
+0
+
+1
+
+24
+
+1
+1
+
+0
+1
+
+28
+30
+
+FD
+
+See
+
+IC, DC
+
+0
+1
+1
+
+These two bits enable the ICA and DCA mechanisms.
+MECHANISM
+| ICAandDCAinactive
+
+j1 | ICAactive, Reduced DCA mode, (DCA = 16 bytes)
+
+;0
+|1
+
+A19-A16
+
+| ICAactive, DCA inactive
+| ICAactive, DCA active (DCA size = 64 bytes)
+
+Most Significant Bits of the Video Start Address.
+These four bits are used in conjunction with the
+VSR register.
+
+Frame duration control. When FD = 0, a 50 Hz scan
+is generated. When FD = 1, a 60 Hz scan frequency
+is generated.
+
+SM-DF
+
+_ These two bits are used to select the scan mode,
+as shown below:
+
+SM
+
+|DF_
+
+| SCANMODE
+
+0
+
+0
+
+non interlace
+
+1
+1
+
+0
+1
+
+mode is progammed)
+interlace
+interlace field repeat
+
+0
+
+1
+
+Ss
+
+double frequency (not allowed when 20 MHz
+
+Screen
+
+size control. When
+
+SS is set to 1, a full
+
+screen display is generated. When
+display with borders is generated.
+
+LS
+
+SS
+
+is reset, a
+
+Logical screen select. LS selects either a Logical
+screen (LS = 1) or a physical screen (LS = 0). A
+Logical screen takes 512 Bytes per video line
+regardless of the status of CF1 and CF2.
+
+CM
+
+Colour mode select. When CM is set, the 4 bits per
+pixel mode is selected. When CM is reset, the 8 bits
+per pixel mode is selected.
+
+FG
+
+Frame grabbing enable. When the FG bit is set to 1,
+frame grabbing is active during the next frame (or
+the next two frames for the interlace mode). It is
+
+automatically reset after the grabbing operation.
+FG may be read from the CSR register.
+
+i
+
+PH
+
+| LI PS
+
+|
+
+[se
+
+1991
+
+41
+
+SCC66470/03
+
+Display Command
+
+Register 2 (DCR2)
+
+This second DCR register contains the display control bits and
+the four MSB bits of the DCA pointer. Only the display control
+bits are reset to zero during the reset sequence.
+
+15
+-
+
+14
+
+13
+
+OM1
+
+12
+
+11
+
+10
+
+9
+
+8
+
+| OM2 | ID
+
+MF1
+
+|MF2
+
+| FT1
+
+|FT2
+
+OM1-OM2The OM1
+
+7
+
+6
+
+| -
+
+-
+
+5
+-
+
+4
+
+3
+
+2
+
+1
+
+0
+
+-
+
+A19
+
+|A18
+
+|A17
+
+| A16
+
+and ON2 bits, in conjunction with the CM
+
+bit in the DCR register select one of the six video
+
+output modes.
+
+ID
+
+Independent DCA bit. If the IC or DC bits in the DCR
+register are set, this bit is also set and the independent DCA is enabled. When ID is reset to zero, the
+interleaved DCA mode is enabled.
+
+MF1-MF2
+
+The MF1
+
+and MF2 bits select the horizontal Mosaic
+
+Factor as shown in the table below:
+
+MF1
+
+MF2
+
+MOSAIC FACTOR
+
+0
+0
+1
+1
+
+0
+1
+0
+1
+
+2
+4
+8
+16
+
+FT1-FT2
+
+These bits select the type of file to be displayed.
+
+FT1
+
+FT2
+
+FILETYPE
+
+0
+1
+1
+
+X
+0
+1
+
+BITMAP
+RUN-LENGTH
+MOSAIC
+
+A19-A16_
+
+Bits A16 to A19 are the MSB’s of the DCA pointer.
+
+a
+
+42
+
+September 1991
+
+DH
+
+| Li DS
+
+PHILIPS
+AY
+ye
+
+Video and system controller
+
+SCC66470/
+
+03
+
+Video Start Register (VSR)
+This 16 bit register, plus bits 0 to 3 in the DCR register form the
+20 bit Video Start Register. The contents of the VSR register
+point to the first byte of the display area which can be located
+
+anywhere in the first DRAM
+
+Megabyte. Horizontal or vertical
+
+rolling and subscreens can be implemented on the fly by the
+
+"reload VSR and STOP” ICA/DCA instruction. The VSR register
+may also be used as an ICA/interleaved DCA pointer with the
+"reload VSR” instruction. This allows indirect addressing inside
+
+ICA or DCA.
+15
+
+14
+
+13
+
+12
+
+11
+
+10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+0
+
+A1l5
+
+| A14
+
+| A138
+
+| A12
+
+| Att
+
+| A10
+
+| AQ
+
+A8
+
+A?
+
+AG
+
+AS
+
+A4
+
+A3
+
+A2
+
+| Al
+
+AO
+
+DCA Pointer (DCP)
+This 14 bit register plus bits 0 to 3 in the DCR2 register, form
+the 18 bit DCA pointer. The DCA pointer, which must be long
+word aligned, points to the first long word of the independent
+DCA. The independent DCA can thus be located anywhere in
+
+1
+
+10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+A15
+
+| A14
+
+| A13
+
+| A12
+
+| Att
+
+| Al0
+
+| AQ
+
+A8
+
+A?
+
+AG
+
+AS
+
+A4
+
+A3
+
+6
+
+5
+
+4
+
+3
+
+Oo
+
+12
+
+A2
+
+-
+
+-
+
+2
+
+can)
+
+13
+
+=
+
+14
+
+_
+
+15
+
+No
+
+the first DRAM Mbyte.
+
+| BIT
+
+| TT
+
+Nl
+
+Border Colour Register (BCR)
+
+This 8 bit register contains the BORDER colour. In the 4 bits
+per pixel mode, only bits 4 to 7 are significant.
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+0
+
+B7
+
+B6
+
+BS
+
+B4
+
+B3
+
+B2
+
+Bi
+
+BO
+
+PIXAC REGISTERS
+The PIXAC logic contains registers necessary for data manipu-
+
+lation between source and destination registers. Only the destination register may be read.
+Pixac command
+
+register (PCR)
+
+This 16 bit register specifies the required operation and must
+be loaded prior to any data manipulation. Table 21 describes
+the PCR register.
+
+15
+
+14
+
+4N
+
+COL | EXC
+
+ex
+
+13
+
+12
+| CPY
+
+11
+
+10
+
+| CMP | RTL
+
+9
+} SHK
+
+8
+
+7
+
+| ZOM|LGF
+
+| LGF | LGF
+
+PHILIPS
+
+| LGF | INV
+
+\(om
+
+,
+
+SCC66470/03
+
+Table 21 The Pixac Command
+
+Register.
+
+Bit
+
+Name | Function
+
+15
+
+4N
+
+COL
+
+|} Whensetto’1’ the COLOUR and BCOLOUR functions are enabled.
+
+13
+12
+
+EXC
+CPY
+
+When set, the EXCHANGE and SWAP functions are enabled.
+| The COPY and PATCH functions are enabled when this bitis a logic ’1’.
+
+7
+
+CMP _ | Alogic’1’ enablesthe COMPARE and
+
+10
+
+RTL
+
+9
+
+SHK
+
+8
+
+ZOM_|
+
+14
+
+7-4
+
+LGF
+
+3
+
+INV
+
+2
+
+BIT
+
+1
+
+TT
+
+0
+
+NI
+
+When set to 0’ the 4 bits/pixel mode is selected. When set to 1’ the 8 bits/pixel mode is selected.
+
+COMPACT functions.
+
+RTL defines the data manipulation direction in order to avoid problems when the source and destination
+overlap. Depending on the state of RTL, the effective carry register is either carry1 (CY1) or carry 2 (CY2).
+When RTL is set, manipulation is from right to left and when RTL is reset manipulation from left to right.
+| When set, the source size is shrunk by a factor of 2. For COPY and PATCH, one source pixel (selected by
+Nl) out of 2 is used for the manipulation. For BCOLOUR, one source bit out of 2 is used. SHK may not be.
+used for the other functions.
+
+When set the source size is zoomed by a factor of 2. For COPY and PATCH operations, each source pixel
+
+is duplicated. For BCOLOUR, each source bit is duplicated. ZOM may not be used for other functions.
+These fours bits select one of the possible 16 logical functions which can be performed between the
+destination register and the expected result from the pixel path (see Logical Functions).
+When set, the transparency state of source pixels or source bits is inverted. Used for functions needing
+the transparency test. For BCOLOUR1 and COLOURY1, the destination pixels which are overwritten,
+change to the current background colour instead of foreground colour.
+BIT affects the COPY, COLOUR, EXCHANGE and COMPARE operations as follows:
+OPERATION | BIT=0
+
+BIT=1
+
+COPY
+enables COPY Type B
+COLOUR
+enables COLOUR
+EXCHANGE | normal exchange sequence; Ais loaded
+first with the source word and then the
+destination word
+COMPARE
+enables COMPARE
+
+enables COPY typeA
+enables BCOLOUR
+inverted exchange; Ais first loaded with
+the destination word and then the source
+word.
+enables COMPACT
+
+When TT is set, the PIXAC logic performs a transparency test between the source pixels and the
+transparent colour TC. When the test is positive, the respective destination pixels are not overwritten. TT
+is used for enabling PATCH, SWAP, Colour1 and BColour1 functions.
+Used for COPY with SHRINK. The bits selects 2 out for 4 source nibbles to be used in the manipulation
+as indicated in this table:
+NI
+
+4N
+
+SOURCE NIBBLES
+
+0
+0
+1
+1
+
+0
+1
+0
+1
+
+Qand2
+Oand 1
+jand3
+2and3
+
+—
+
+44
+
+| September «|
+
+(
+
+DH
+
+| Li
+
+DS
+
+S$CC66470/03
+
+Video and system controller
+
+The PCR register offers many possible combinations.
+Table 22
+gives an overview of all the possibilities:
+
+©
+
+| SHK | ZOM | LGF
+
+3
+
+053
+03
+33,0000
+
+037 030
+3000
+
+ocoos73;
+
+o[o037
+
+°
+
+z
+O35
+0C0C— 0C0O3
+eo00qa0q0
+
+-_
+4
+ooor-ro+f,+;0+
+
+=o-37+r0037
+
+be
+
++00
+
+NO
+
+i
+a= i
+>
+
+=
+
+>
+
+a=
+
+=
+
+>
+
+300-4
+
+(7)
+
+z
+<
+
+BIT
+
+a>
+
+bh
+
+©
+
+A
+
+5935353
+35535355353
+>a
+
+33
+3; 3,003
+oooo
+
+0co0
+ooo
+
+|
+
+—_
+°o
+
+RTL
+
+00
+
+11
+| CMP
+
+-s-ner
+
+-—+A
+oooo0cococoo
+
+000
+0ocoo,+0
+
+0
+oo-,-+
+
+ooo
+
+oOo
+oBb
+BD
+BD
+DBD
+TD
+
+PATCH type B
+EXCHANGE
+SWAP
+COLOUR1
+COLOUR2
+BCOLOUR1
+BCOLOUR2
+COMPARE
+COMPACT
+
+12
+COL | EXC | CPY
++40qe0nt:p0c00cag0
+
+lS
+
+Q
+
+Ps
+
+PATCH typeA
+
+3.35
+
+type B
+
+BSB
+
+typeA
+
+COPY
+
+rPrwnowndworrowror
+
+COPY
+
+-{
+
+OPERATION
+
+ph
+2
+
+15
+
+000
+
+Table 22 Possible PIXAC functions.
+
+Notes to Table 22.
+
+Source Register A
+
+1. TRIG operations can be triggered by writing to either register Aor register B. The name of the relevant register (A or B)
+is indicated.
+2. n=Oortl.
+3. X= Don’t care states.
+
+the source word to be processed. During an EXCHANGE operation register A contains the source and destination word
+alternatively. Certain PIXAC operations (TYPE A) are triggered
+by writing into A.
+
+Logical functions
+
+Destination Register B
+
+The PIXAC logic can perform operations between the result (R)
+of the pixel data path and the contents (D) of register B. The
+result (D’) is stored in register B. The Logical Function bits (7 to
+
+the destination word before the pixels are processed. At the
+
+4 inthe PCR register) are used to define the logical function as
+
+Register A is a 16-bit data register which must be loaded with
+
+Register B is a 16-bit data register which must be loaded with
+end of the process, register B hoids the result. Certain PIXAC
+operations (TYPE B) are triggered by writing to B.
+
+indicated in Table 23.
+Mask Register (MASK)
+Table 23 Logical functions.
+
+LGF BITNUMBER
+7
+6
+5
+
+4
+
+FUNCTION
+
+0
+0
+0
+0
+0
+0
+0
+0
+1
+1
+1
+1
+1
+1
+1
+1
+
+0
+1
+0
+1
+0
+1
+0
+1
+0
+1
+0
+1
+0
+1
+0
+1
+
+D’=R
+D’'=NOTR
+D’=0
+D’=1
+D’= NOT (D XORR)
+D’=DXORR
+D’=DANDR
+D’ =NOTDANDR
+D’=NOTDANDNOTR
+D’=DANDNOTR
+D’=NOTDORR
+D’'=DORR
+D’=DORNOTR
+D’=NOTDORNOTR
+D’=D
+D’=NOTD
+
+0
+0
+0
+0
+1
+1
+1
+1
+0
+0
+0
+0
+1
+1
+1
+1
+
+PHILIPS
+
+AY
+
+INEZ
+
+0
+0
+1
+1
+0
+0
+1
+1
+0
+0
+1
+1
+0
+0
+1
+1
+
+This 4 bit register is used during the manipulation to mask the
+nibbles within the destination word. When reset to zero, the
+corresponding nibble is not changed by the PIXAC logic. A
+Mask example is shown in Fig.36.
+Shift Register (SHIFT)
+This 2-bit register specifies the shift to be performed during
+source alignment. The shift operation is always performed
+from left to right. The inverted shift operation can be performed
+by starting the PIXAC sequence with a dummy destination
+word associated with the 1st source word, and then the 1st
+destination word associated with the 2nd source word.
+Index Register (INDEX)
+This is a 2-bit pointer is used for BCOLOUR operations and
+determines which nibble in the source is to be used. For
+
+COMPACT operations the Index register indicates which nibbie holds the result. In all cases (4 or 8 bits/pixel, ZOOM,
+SHRINK etc), it is automatically incremented after the PIXAC
+operation.
+
+PH
+
+I LI PS
+
+|
+
+[some
+
+1991
+
+45
+
+S$CC66470/03
+
+Foreground colour register (FC)
+
+This 8-bit register contains the foreground colour which is
+used for COLOUR or BCOLOUR operations. In the 4 bits/pixel
+mode both nibbles are displayed alternately.
+Background colour register (BC)
+This 8-bit register contains the background colour which is
+used for COLOUR or BCOLOUR operations. In the 4 bits/pixel
+mode both nibbles are displayed alternately.
+Transparent colour register (TC)
+This 8-bit register contains the transparent colour. In 4 bits/
+pixel mode both nibbles are tested alternately.
+Selective write mask register (SWM)
+This 8-bit register contains the "Selective Write Mask”. This
+feature enables each byte of the B register to be masked by
+
+the contents
+
+of SWM
+
+register, simultaneously. This allows
+
+manipulation on groups of bits of any length up to 8 bits.
+Example:
+
+In 8 bits/pixel mode, 1 screen can use 5 bits/pixel
+and another screen can use 3 bits/pixel. The screen
+
+manipulation id made completely
+using the SWM register.
+SWM =
+
+11111000
+
+independently
+
+for the first screen
+
+using
+
+the 5
+
+MSBs.
+SWM
+
+= 00000111 for the second screen using the 3
+
+LBSs.
+Selective test mask register (STM)
+This 8-bit register contains the selective test mask. The "selective test mask” feature permits the disabling of the transpa-
+
+rency test on bits indicated by the STM register. This allows
+many transparent colours for the same operation and manipulation on groups of bits of any length up to 8 bits.
+example:
+
+TC
+
+STM
+
+implies effective transparent colour
+
+0100 1001
+11111100
+0100 10nn
+->0100 1000
+->0100 1001
+->0100 1010
+->0100 1011
+
+September «|
+
+(
+
+DH
+
+| LI PS
+
+mans
+
+‘
+
+46
+
+;
+
+Video and system controller
+
+¢—__-
+
+'
+
+S$CC66470/03
+
+word —__—_»
+
+nibble
+
+destination before manipulation
+
+c>
+
+D1 | D2 | D3 | D4
+
+with
+
+mask
+
+1114
+
+Cc
+
+wi}
+
+result
+
+with
+
+mask
+
+1001
+
+L->
+
+w {| d2 | D3 | Zz
+
+ql
+
+result
+
+xi]
+
+vy 4
+
+z
+
+MCA625
+
+Fig.36 Mask example.
+
+kt.
+word —————-»
+
+1st
+
+source
+
+word
+
+nibbles
+
+0
+
+1
+
+2
+
+3
+
+-
+
+$1
+
+$2
+
+$3
+
+MCA626
+-
+
+-
+
+-
+
+$1
+
+\
+
+-
+
+-
+
+ry
+
+-
+
+$1
+
+/
+
+il
+1st
+
+destination
+
+word
+
+-
+
+-
+
+D1
+
+SHIFT
+
+=
+
+D2
+
+-
+
+1
+
+-
+
+-
+
+SHIFT
+
+=
+
+D1
+
+0
+
+-
+
+SHIFT
+The
+the
+
+-
+
+D1
+
+=
+
+4 -1
+
+D2
+
+=
+
+3
+
+sequence must start with
+ist destination word —1
+
+Fig.37 Shift example.
+
+Note:
+In the PIXAC 8 bits/pixel mode (4N =
+
+1), the shift values to be
+
+used are 0 and 2.
+
+a
+
+PHILIPS
+
+PH
+
+| Li DS
+
+|
+
+[some
+
+1991
+
+47
+
+SCC66470/03
+
+RATINGS
+Limiting values in accordance
+System (IEC 134).
+
+with the Absolute
+
+Maximum
+
+PARAMETER
+
+SYMBOL
+
+MIN.
+
+Supply voltage
+
+Vop
+
+Input voltage
+
+Vi
+
+Output voltage
+Power dissipation
+Operating temperature range”
+Storage temperature range
+
+Output current
+
+MAX.
+
+UNIT
+
+-0.3
+
++6.5
+
+V
+
+-0.3
+
+Vpp + 0.3
+
+Vv
+
+Vo
+
+-0.3
+
+Vpop + 0.3
+
+Vv
+
+Prot
+Tamb
+Tag
+
+-40
+-55
+
+500
++85
++150
+
+mw
+°C
+°C
+
+lo
+
+-
+
++20
+
+mA
+
+* Operating temperature is dependent on type number.
+
+DC CHARACTERISTICS
+Vop = 5 V(+10%); Veg = OV; Tamp = —40 to + 85 °C; all voltages
+with respect to Vs, unless otherwise stated.
+PARAMETER
+
+SYMBOL
+
+Supply voltage
+Operating supply current
+Input voltage
+
+All pins except RSTINN, XTAL1
+and HSYNCN
+Input voltage
+
+RSTINN and HSYCN
+XTAL1
+Input leakage
+Output voltage
+All pins except RASN, CASxN,
+
+UWRN, LWRN and PCLK
+
+CONDITIONS
+
+MIN.
+
+TYP.
+
+MAX.
+
+UNIT
+
+Vop
+
+-
+
+lopo
+
+XTAL = 30 MHz
+
+4.5
+
+5
+
+5.5
+
+Vv
+
+-
+
+-
+
+100
+
+mA
+
+Vie
+Vib
+
+Vop=5V
+Vop=5V
+
+2.0
+-
+
+-
+
+0.8
+
+Vv
+V
+
+Vin
+Vi
+Vin
+Vib
+
+Vop =5V
+Vop=5V
+Vop=5V
+Vop=5V
+
+2.4
+0.8V ap
+-
+
+-
+
+0.8
+0.2Vpn,
+
+Vv
+Vv
+Vv
+| V
+
+la
+
+-
+
+-10
+
+-
+
+10
+
+HA
+
+Vou
+VoL
+
+Ilp=—-4mA
+lo=+4mA
+
+Vop ~ 0.8
+-
+
+-
+
+0.4
+
+Vv
+Vv
+
+Von
+Vo.
+lo
+C,
+Co
+Cryo
+Roup
+
+lgb=-8mA
+lpb=+8mA
+
+Vop — 0.8
+-10
+20
+
+-
+
+0.4
+10
+10
+15
+15
+-
+
+V
+V
+LA
+pF
+pF
+pF
+KQ
+
+Output voltage
+
+RASN, CASxN, UWRN, LWRN and
+PLCK
+Output leakage current
+Input capacity
+Output capacity
+Input/output capacity
+Pull-up resistance
+
+Vpp =V, = 0
+Vop =V,/=0
+Vop=V,=0
+-
+
+Note.
+
+1. lbp9 Measurement conditions are to be defined.
+
+PHILIPS
+
+PHILIPS
+
+“yy
+
+September 1991
+
+SCC66470/03
+
+Video and system controller
+
+AC CHARACTERISTICS
+
+Vop = 5V(£10%); Veg = OV; Tamp = 40 to + 85 °C: V,, = 0.8V, Vy, = 2.2 V; Vo, = Voy = 1.3 V. C, (MAO-MA8, UWRN, LWRN) =
+80 pF; C, (CAS1N-CASA4N, RASN) = 160 pF; C, (MD01-MD15, HSYNCN, CSYCN) = 75pF; C, (system signals) = 130 pF: C,
+(XT/2, PCLK, VO-V7, WRPN, BLANK, DA) = 75 pF; C, (DTN, CSCGN) = 40 pF.
+Frequency range (XTAL1, XTAL2) = 15 to 30.3 MHz.
+
+NO. | CHARACTERISTIC
+
+20 MHz
+MIN.
+
+24 MHz
+
+28 MHZ
+
+30 MHz
+
+| MAX.
+
+| MIN.
+
+| MAX.
+
+| MIN.
+
+| MAX.
+
+| MIN.
+
+| MAX.
+
+UNIT
+
+1
+
+XTAL2 high to XT/2 high
+
+5
+
+33
+
+5
+
+33
+
+5
+
+33
+
+5
+
+| 33
+
+{ns
+
+2
+3
+4
+
+U/LDSN Low to slot set-up time
+Address to slot set-up time (read)
+CASNto Data valid (read)
+
+50
+40
+-
+
+160
+110
+—20
+-20
+-20
+-10
+
+50+A
+
+15
+50
+45
+15
+290
+240
+5
+5
+5
+30
+
+50
+40
+| -
+
+135
+95
+—20
+-20
+-20
+-10
+
+50+A
+
+15
+50
+45
+15
+250
+205
+5
+5
+5
+30
+
+50
+40
+|-
+
+50+A
+
+50
+| 40
+-
+
+~
+110
+75
+-20
+—20
+-20
+-10
+
+50+A
+
+15
+50
+45
+15
+210
+180
+5
+5
+5
+30
+
+ns
+ns
+jns
+
+ns
+ns
+ns
+ns
+ns
+ns
+ns
+ns
+ns
+ns
+
+0
+15
+0
+
+35
+
+ns
+ns
+ns
+
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+
+XT/2 to DTACK Low
+U/LDSN high to Data 3-state
+U/LDSN High to DTACKN high
+XT/2 to DTACK 3-state
+U/LDSN to RASN low in free-run
+| U/LDSN to RASN low in free-run
+| XT/2 to RASN low
+| XT/2to CASN low
+| XT/2 to U/LWRN low
+| XT/2 to MAO-MA8 valid
+
+15
+16
+17
+
+| Datato CASN high set-up time
+| Datato CASN high hold time
+| XT/2 highto PLCK low
+
+0
+15
+re)
+
+40
+
+0
+15
+0
+
+40
+
+0
+15
+0)
+
+40
+
+18
+
+| XT/2 highto PLCK high
+
+0
+
+40
+
+0
+
+40
+
+0
+
+40
+
+0
+
+35
+
+ns
+
+19
+
+| RASN high precharge time
+
+155
+
+-
+
+130
+
+-
+
+110
+
+-
+
+95
+
+-
+
+ns
+
+20
+21
+
+| CASNhigh precharge time
+| CASN high toggle precharge time
+
+190
+40
+
+-
+
+160
+30
+
+-
+
+135
+25
+
+125
+25
+
+-
+
+ins
+ns
+
+22
+23
+24
+25
+
+| XT/2 to RASN high
+-20
+| XT/2 to CASN high
+-20
+| PCLKlowto pixels/BLANKN/DA valid | -5
+| Pixels/BLANKN/DAto PLCK valid
+35
+
+10
+15
+10
+-
+
+-20
+—20
+-5
+25
+
+10
+15
+10
+-
+
+-20
+—-20
+-5
+20
+
+10
+15
+10
+-
+
+-20
+-20
+-§
+15
+
+10
+15
+10
+-
+
+ns
+ns
+ns
+ns
+
+-
+
+50
+
+26
+
+| CYREQN low to slot 3 set-up time
+
+27
+28
+
+| CASNhigh to CYACKN high*
+| CYACKN high to MA/MD valid”
+
+29
+
+| MA/MDto RASN low set-up
+
+30
+31
+32
+33
+34
+35
+
+| MA/MDto RASN low hold time”
+| CYREQN high to MA valid*
+| MD to CYACKN high hold time*
+| XT/2 to CSION
+| U/LDSN to CSROMN or CSION
+| U/LDSN to DTACKN low
+
+time”
+
+50
+
+5
+0
+
+-
+
+25
+20
+
+50
+
+5
+0
+
+-
+
+115
+80
+-20
+-20
+-20
+-10
+
+50
+
+25
+20
+
+5
+0
+
+10
+
+10
+
+-
+
+10
+
+-
+
+10
+0
+-
+
+40
+40
+45
+70+s!I |
+
+10
+0
+-
+
+10
+40
+0
+40
+45
+70+s! | -
+
+15
+50
+45
+15
+=| 220
+185
+| 5
+{5
+§
+30
+
+25
+20
+
+5
+0
+
+-
+
+25
+20
+
+ns
+
+ns
+ns
+
+-
+
+10
+
+-
+
+40
+40
+45
+70+s!i |
+
+10
+0
+-
+
+40
+40
+45
+70+sl
+
+ns
+ns
+ns
+ns
+ns
+| ns
+
+ns
+
+September
+
+1991
+
+Notes.
+1.
+
+A=DRAM access time from CASN.
+
+2. sl =number of slots.
+3. *=C, (CASN, RASN) = 40 pF; C, (CYACKN) = 30 pF; C, (MAOQ-MA8) = 40 pF.
+
+a
+
+PHILIPS
+
+PHILIPS
+
+49
+
+SCC66470/03
+
+AC CHARACTERISTICS (continued)
+NO.)
+
+CHARACTERISTIC
+
+20 MHz
+MIN.
+
+36 | CASN pulse width during display
+80
+37 | CASN pulse width during CPU access| 140
+38 | RASN pulse width during display
+290
+39 | RASN pulse width during CPU access] 190
+40 | RASN hold time during display
+35
+41 | RASNholdtimeduringCPU access | 85
+42
+
+| CASN to RASN precharge
+
+time during
+
+24 MHz
+
+28 MHZ
+
+30 MHz
+
+| MAX.
+
+| MIN.
+
+| MAX.
+
+| MIN.
+
+| MAX.
+
+| MIN.
+
+| MAX.
+
+| UNIT
+
+110
+160
+310
+210
+55
+105
+
+65
+115
+240
+155
+30
+60
+
+95
+135
+260
+175
+50
+90
+
+55
+100
+205
+130
+25
+55
+
+80
+120
+255
+150
+45
+80
+
+50
+80
+190
+125
+20
+50
+
+75
+100
+210
+145
+40
+75
+
+ns
+ns
+ns
+ns
+ns
+ns
+
+110
+
+70
+
+90
+
+60
+
+80
+
+55
+
+75
+
+ns
+
+44
+45
+46
+
+display
+90
+| CASN to RASN precharge time during
+CPU access
+90
+| Write command pulse width
+80
+| CASN hold time during display
+190
+| CASNholdtimeduringCPU access | 240
+
+110
+105
+215
+270
+
+70
+60
+155
+195
+
+90
+85
+185
+225
+
+60
+50
+130
+165
+
+80
+75
+165
+195
+
+55
+45
+120
+155
+
+75
+75
+150
+185
+
+ns
+ns
+ns
+ns
+
+47
+48
+
+| Write command set-up time
+| Column address set-up time
+
+10
+-
+
+0
+20
+
+10
+-
+
+0
+15
+
+10
+-
+
+0
+10
+
+10
+-
+
+ns
+ns
+
+43
+
+0
+30
+
+49
+
+| Row address hold time
+
+50
+
+-
+
+40
+
+-
+
+35
+
+-
+
+35
+
+-
+
+ns
+
+50
+
+| CPU address set-up time
+
+0
+
+-
+
+0
+
+-
+
+0
+
+-
+
+0
+
+-
+
+ns
+
+51
+
+| Requestto DTACKN
+
+120
+
+265
+
+105
+
+230
+
+90
+
+210
+
+80
+
+200
+
+ns
+
+52
+
+| DTACKN to data valid (read)
+
+-
+
+30
+
+-
+
+30
+
+-
+
+30
+
+-
+
+30
+
+ns
+
+53
+
+| XT/2 to XT/4 delay
+
+-5
+
+30
+
+-§
+
+30
+
+-5
+
+30
+
+-5
+
+30
+
+ns
+
+54
+
+| RWN/IPA valid to U/LDSN low set-up
+
+0
+-5
+0
+-20
+-20
+5
+
+20
+45
+0
+0
+-
+
+0
+-5
+0
+-20
+-20
+5
+
+20
+45
+0
+0
+-
+
+0
+-5
+0
+-20
+-20
+5
+
+20
+45
+0
+0
+-
+
+0
+-5
+0
+-20
+-20
+5
+
+20
+45
+0
+0
+-
+
+ns
+ns
+ns
+ns
+ns
+ns
+
+12
+8
+
+34
+37
+
+12
+
+34
+37
+
+12
+
+34
+37
+
+12
+
+34
+37
+
+ns
+ns
+ns
+
+6
+
+36
+
+6
+
+36
+
+6
+
+36
+
+6
+
+36
+
+ns
+
+2
+
+39
+
+2
+
+39
+
+2
+
+39
+
+2
+
+39
+
+ns
+
+delay
+
+time
+| XT/2 low to HSYNCN
+| XT/2 low to CSYNCN
+| XT/2 to DTN
+| XT/2 low to CSCGN
+| IPAto UDSN/LDSN holdtime
+| RWN to UDSN/LDSN hold time for
+IPA accesses
+61a | XTAL2 highto PCLK high
+61b | XTAL2 high to PCLK high
+62a | XTAL2 highto VO-V7, WPRN,
+BLANKN valid
+62b | XTAL2 high to VO-V7, WPRN,
+BLANKN valid
+
+55
+56
+57
+58
+59
+60
+
+j
+
+|
+
+Notes.
+1. The above timings are valid in FAST MODE only.
+2. For timings 61a and 62a, temperature range 0 to +70 °C, C,
+50 pF.
+3. For timings 61b and 62b, temperature range —40 to +85 °C,
+
+C, = 50 pF.
+
+50
+
+September 1991
+
+PHILIPS
+
+PHILIPS
+
+LV
+
+Video and system controller
+
+|
+
+'
+
+SCC66470/
+
+03
+
+46
+39
+
+@——
+
+43
+
+j¢#— 49 —pe— 48 —>
+RASN
+
+\
+
+44
+CASN
+
+<7
+
+\
+
+MA
+
+#
+
+x
+
+U/LWRN
+
+x
+
+“4
+
+47
+
+y
+
+e—
+
+MCA633
+
+Fig.38 Signals in CPU window.
+
+45
+38
+K+— 49 —re—
+RASN
+
+kt
+
+42
+
+48 —>
+
+XY
+
+vi
+
+40
+CASN
+
+\
+
+36
+
+L
+
+MA
+
+I
+
+/
+
+x
+MCA634
+
+Fig.39 Signals in display window.
+
+is
+Ye
+PHILIPS
+
+PHILIPS
+
+September 1991
+
+51
+
+SCC66470/03
+
+rt?
+
+U/LDSN
+
+———
+
+Be
+
+/
+
+DTACKN
+
+high Z
+
+.
+
+/
+
+DATA
+
+(read)
+
+vou
+
+s1
+
+tid‘i
+
+YX
+
+}——____——
+
+52
+
+MCAB35
+
+Fig.40 Internal register access.
+
+59
+
+U/LDSN
+\munaanind
+
+CPU
+
+ADDRESS
+
+RWN
+
+Y
+
+Xx
+54—
+
+IPA
+
+X
+
+a
+'¢+-——— 60
+
+MCA636—1
+
+Fig.41 CPU access.
+
+September 1991
+
+PHILIPS
+
+PHILIPS
+
+<y
+
+52
+
+Video and system controller
+
+SLOTS
+
+SCC66470/03
+
+DISPLAY
+5
+6
+
+4
+
+A
+
+7
+
+8
+
+9
+
+10
+
+11
+
+CPU
+#12
+
+13
+
+«14
+
+«15%
+
+0
+
+NN
+
+xT/2
+
+J
+
+a
+
+\/
+
+DISPLAY
+1
+2
+
+3
+
+NNN
+
+88
+
+/
+
+f
+
+\_/
+
+/
+
+0
+
+t—
+2 —m
+
+UDSN/LDSN
+
+A1~—20
+
+naa
+
+—__<
+
+4—
+
+DO-15
+
+<
+
+RWN
+
+¢——9
+
+super
+
+early
+
+early
+
+normal
+
+L
+
+t
+
+le-5—+)
+
+le-5-w
+
+H
+11
+
+RASN
+
+I
+
+— 7
+
+~~
+
+\
+
+ke-8
+
+TAL
+|
+
+fi
+
+\\
+
+12
+
+Sf
+
+/
+
+13
+
+UWRN/LWRN
+
+DTN
+
+6
+
+x
+
+DTACKN
+
+CASN
+
++
+
+\
+
+\___
+
+/
+
+if WRITE
+
+\
+
+57,
+
+87
+
+MCA637
+
+Fig.42 CPU <—> memory access in FAST mode.
+
+<
+
+mae
+
+DH
+
+| LI PS
+
+|
+
+[se
+
+1991
+
+53
+
+SCC66470/03
+
+| '
+
+DISPLAY
+SLOTS
+
+4
+
+5
+
+xT/4
+
+i,
+
+xT/2
+
+J
+
+CPU
+6
+
+7
+
+10
+
+11
+
+#12
+
+#13
+
+«14 =
+
+«15
+
+1
+
+2
+
+3
+
+53
+
+\_/
+
+al
+
+A1—20
+
+9
+
+CY
+ny
+
+ieee
+
+UDSN
+LDSN
+
+8
+
+DISPLAY
+
+/
+
+2
+
+/
+
+/
+
+/
+
+/
+
+JX
+
+3
+
+—
+
+»
+47
+
+——
+
+DO-15
+
+<
+
+RWN
+
+xX
+10
+
+super
+
+DTACKN
+
+early
+
+early
+
+|
+
+N
+11
+
+RASN
+
+a
+
+le-5-»|
+
+normal
+
+SN
+
+ie 8
+
+AL
+
+N
+
+le_5
+
+/
+
+t— 7
+
+LL 5p
+
+fT
+
+\
+
+12
+CASN
+
+/
+
+\
+13
+
+UWRN/LWRN
+
+\
+
+/
+
+if WRITE
+DTN
+57
+Note.
+
+In DUAL
+
+PORT VRAM
+
+mode,
+
+the CPU
+
+57
+
+access can be done during the display window.
+
+Fig.43 CPU <-> memory access in SLOW mode.
+
+54
+
+September 1991
+
+PHILIPS
+
+MCA638
+
+Video and system controller
+
+|
+
+CPU
+SLOTS
+
+12
+
+'
+
+DISPLAY
+
+13
+
+14
+
+x1/2
+
+15
+
+Vv 0
+
+1
+
+2
+
+aa,
+
+3
+
+5
+
+/
+
+6
+
+7
+
+8
+
+9
+
+LS
+
+22—»
+
+RASN
+12
+
+21
+
+11
+
+YX
+
+\
+
+ol
+
+J
+
+10
+
+VS
+
+)
+19
+
+03
+
+CPU
+
+4
+
+fo
+
+1
+
+CASN
+
+SCC66470/
+
+23
+
+/ ae
+
+UWRN/LWRN
+
+bea——__—_2.)
+1»
+
+high
+14—9———
+
+15
+
+14—#——
+
+MAO-8
+
+14
+
+15
+
+x
+4-16
+
+MDO-— 16
+
+Vt
+
+4 bits / pixel
+
+__/
+
+\__/
+
+3 “bits / pixel
+
+——_—___/
+
+ee
+
+DTN
+
+rs
+first
+
+fetch
+
+of
+
+ern
+
+57 ol
+
+te
+
+each
+
+display
+
+/ 57»
+
+YK
+
+>—
+
+|
+
+\_/
+
+\_/
+
+ee
+
+ee
+
+ro}
+le
+
+\_/
+
+\__/
+ee
+
+Gy
+
+\
+Ae
+
+7
+ol
+
+57
+
+oe
+
+57
+
+line
+
+MCA639—~1
+
+Fig.44 Display cycle in FAST mode.
+
+aD
+
+PHILIPS
+
+DH
+
+| LI DS
+
+|
+
+( September 1991
+
+55
+
+$CC66470/03
+
+CPU
+SLOTS
+
+X1/2
+
+J
+
+DISPLAY
+14
+
+13
+
+12
+
+\
+
+0
+
+11
+
+?—
+
+F
+
+CPU
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+15
+
+[
+
+ee
+
+a
+
+a
+
+22—>
+
+RASN
+
+/
+19
+
+CASN
+
+11
+
+10
+
+9
+
+8
+
+\
+
+12
+
+23
+
+/
+?$—_—__————
+2() —______»
+
+UWRN/LWRN
+
+high
+14———
+
+14
+
+MAO—8
+
+—
+15 +>
+
+_X
+
+X
+“ere
+
+MDO—16
+
+Stier
+
+4 bits/pixel
+
+esee >» a
+
+YC
+YC
+SUNCOM
+
+PCLK
+
+DTN
+
+YO
+first fetch
+
+57»
+
+le
+
+/
+
+of each
+
+display
+
+line
+
+\
+
+/
+
+\
+
+8 bits /pixel __/
+
+—\
+57»
+
+If
+
+le
+
+TERR
+
+me
+xT2
+
+—f
+
+PCLK
+
+/
+
+OW BLANEN
+
+WRPN
+
+vy
+
+57
+
+57
+
+MCA641
+
+Fig.45 Display cycle in NORMAL
+
+V(7:0)
+
+16
+
+mode.
+
+RARANRNARYN
+61
+
+|
+
+|
+
+Wf
+
+iee—17
+
+VSf
+
+oe
+
+|
+
+18
+
+62 —
+
+a— 1
+
+VS
+
+VS
+
+24
+
+t
+
+le
+
+a— |
+
+fF
+
+\
+
+7
+
+—
+
+\__f
+25
+
+x
+
+\J
+
+[
+
+x
+MCA640-1
+
+Fig.46 Pixel output timing.
+
+56
+
+September 1991
+
+DH
+
+| Li DS
+
+Za
+
+Video and system controller
+
+S CC66470/
+
+DISPLAY
+SLOTS
+
+0
+
+xT/2
+RASN
+
+1
+
+/
+
+2
+
+3
+
+\
+
+COPROCESSOR
+
+4
+
+5
+
+L/S
+
+6
+
+7
+
+\/
+
+AN
+
+8
+
+9
+
+10
+
+\
+
+LS
+
+12
+
+13
+
+VS
+
+\
+
+J
+
+\
+«—79—/
+
+/
+
+30
+
+2
+28
+
+\
+
+i
+
+. \
+
+\
+
+/
+
+\
+*
+
+MAO-8
+
+26
+
+15
+
+UY
+
+\
+
+28
+
+MDO~15
+
+14
+
+/
+
+UWRN/LWRN
+
+CYREQN
+
+11
+
+/
+
+CASN
+
+03
+
+>
+
+29
+
+<
+
+#7
+
+a
+
+31
+
+30
+
+8
+
+32»
+
+a
+
+le
+
+/
+
+27
+
+CYACKN
+
+CSCGN
+
+\
+58»
+
+/
+
+_le—
+
+58—>
+MCA642
+
+Fig.47 Coprocessor <->
+
+‘
+
+pa
+
+memory or register access in FAST
+
+PH
+
+| LI PS
+
+mode.
+
+|
+
+[sone
+
+1991
+
+57
+
+SCC66470/03
+
+DISPLAY
+
+SLOTS
+
+15%
+
+0
+
+1
+
+x1/2
+
+\/
+
+RASN
+
+\
+
+2
+
+3
+
+\
+
+COPROCESSOR
+
+4
+
+5
+
+6
+
+VS
+
+7
+
+VS
+
+8
+
+9
+
+10
+
+VY
+
+11
+
+#12
+
+YS
+
+«14
+
+«15%
+
+VS
+
+/
+
+CASN
+
+#13
+
+0
+
+\__
+
+/
+
+\
+
+\
+
+UWRN/LWRN
+
+29-9
+
+/
+
+\
+
+28
+
+/
+
+30
+
+MAO-8
+
+aN
+
+"4
+
+?
+
+e— 29—»
+
+28
+
+*
+
+MDO-15
+
+<
+
+St
+
+a
+
+CYREQN
+
+30
+
+ork.
+
+>
+32»
+
+27
+CYACKN
+
+CSCGN
+
+\
+
+58»
+
+/
+
+58
+
+MCA643
+
+Fig.48 Coprocessor <—> memory or register access in SLOW
+
+DISPLAY
+SLOTS
+
+4
+
+XxI/2
+
+5
+
+CPU
+
+6
+
+7
+
+IN
+
+mode.
+
+8
+
+9
+
+SRS
+
+10
+
+11
+
+1
+
+NIN
+
+DISPLAY
+
+12
+
+13
+
+14
+
+15
+
+ie)
+
+\
+
+|
+super
+
+DTACKN
+CSION
+
+early
+
+x
+33-440
+
+for
+
+DRAM 1/0
+
+\
+
+2
+
+INININV
+
+2
+
+UDSN/LDSN
+
+1
+
+early
+
+normal
+
+a
+
+t
+
+le-5
+
+le-5-vl
+
+33
+
+3
+
+IN
+
+yl
+
+7
+
+le-8
+
+A
+
+4e-
+
+/
+MCA644
+
+Fig.49 CSION timing in fast mode for a DRAM I/O access.
+
+September ~)
+
+(
+
+PHILIPS
+
+PHILIPS
+
+y
+
+58
+
+$CC66470/03
+
+Video and system controller
+
+DISPLAY
+SLOTS
+
+4
+
+5
+
+xI/2
+
+/
+
+CPU
+
+6
+
+7
+
+[
+
+9
+
+1
+
+\_/
+
+2
+
+UDSN/LDSN
+
+8
+
+10
+
+11
+
+13
+
+14
+
+15
+
+1
+
+early
+
+early
+
+L
+
+sal
+
+33
+
+sal
+
+le—7
+
+Ss
+
+_
+
+:
+
+33
+
+/
+
+MCA645
+I/O access.
+
+UDSN/LDSN
+for
+
+DTACKN
+
+for
+
+he 8
+
+koe
+
+Fig.50 CSION timing in SLOW mode for a DRAM
+
+CSION
+
+te 34
+SYSTEM
+
+3
+
+IAP"
+
+normal
+
+1/0
+
+CSROMN or
+
+2
+
+/|
+aa
+
+for
+
+0
+
+INIA
+
+\
+
+DTACKN
+
+DRAM
+
+12
+
+PAV
+super
+
+CSION
+
+DISPLAY
+
+1/0
+
+/
+34 —»
+
+.\
+
+~-—
+
+7
+
+35
+
+ROM
+
+-
+
+MCAG646
+Fig.51 CSROMN and SYSTEM I/O timing.
+
+x1/2
+HSYNCN
+CSYNCN
+
+A
+
+/
+
+J
+
+i\
+t55—s_l—
+\
+
+\/s
+
+\_/
+
+/
+
+i
+
+t55
+
+t56—»-——
+
+(56
+
+aa
+
+f
+
+te
+
+MCA647
+
+Fig.52 Synchronisation Timing.
+
+aD
+
+PHILIPS
+
+PHILIPS
+
+September 1991
+
+59
+
+S$CC66470/03
+120-LEAD QUAD
+
+FLAT-PACK; PLASTIC
+
+al
+
+30.6 max
+
+|
+
+357
+
+>
+
+;
+
+7
+
+Y
+
+(SOT220B)
+
+——\_|
+
+peer a HN
+
+4
+
+mice
+
+oa
+
+32.18
+
+Lf
+
+720 TORR RPA RARER
+
+|
+
+023
+
+j
+
+4
+
+jeo}
+
+|
+
+=o
+
+==
+
+||
+
+==
+
+==
+
+|
+
+=
+
+pin 1 index
+
+=
+
+|
+
+=
+
+!
+
+me
+
+pose es
+
+=
+
+- ea
+
+(0.8)
+
+°°
+
+7s
+
+o
+=
+
+a=s
+
+|
+
+cae
+
+|
+
+ons
+
+oT HHHRAHHHHHBHUHUHHERUEBGGUBUEUE
+>
+
+28
+
+~
+30.6
+
+i
+
+eo
+
+:
+
+(=/0.3 |B]
+MBC177
+
+max —____
+
+Ce
+
+—— 0 to 7°
+
+| be
+
+08
+
+60
+
+September «|
+
+0.65
+
+(
+
+DH
+
+DETAIL
+
+| LI DS
+
+es
+
+Video and system controller
+
+S CC66470/
+
+0 3
+
+120-LEAD QUAD FLAT-PACK; PLASTIC (SOT220B)
+SOLDERING
+1. By hand-held soldering iron or pulse-heated solder tool
+Fix the component by first soldering two, diagonally opposite
+end leads. Apply the heating tooi to the flat end of the lead only.
+Contact time must be limited to 10 seconds at up to 300°C.
+When using proper tools, all other leads can be soldered in
+one operation within 2 to 5 seconds at between 270 and 320
+
+°C. (Pulse-heated soldering is not recommended for SO packages).
+2. By wave
+During placement and before soldering, the component must
+be fixed with a droplet of adhesive. After curing the adhesive,
+the component can be soldered. The adhesive can be applied
+by screen printing, pin transfer or syringe dispensing.
+Maximum permissible solder temperature is 260 °C, and maxi-
+
+mum duration of package immersion in solder bath is 10
+seconds, if allowed to cool to less than 150 °C within 6
+seconds. Typical dwell time is 4 seconds at 250 °C.
+3. By solder paste reflow
+Reflow soldering requires the solder paste (a suspension of
+fine solder particles, flux and binding agent) to be applied to
+the substrate by screen printing, stencilling or pressure syringe
+dispensing before device placement.
+Several techniques exist for reflowing, for example,
+
+thermal
+
+conduction by heated belt, infrared, and vapour-phase reflow.
+Dwell times vary between 50 and 300 seconds according to
+method. Typical reflow temperatures range from 215 to 250°C.
+Pre-heating is necessary to dry paste and to evaporate binding
+
+agent.
+Pre-heating duration: 45 minutes at 45 °C.
+4. Repairing soldered joints
+The same precautions and limits apply as in (1) above.
+
+@
+
+PHILIPS
+
+DH
+
+| Li
+
+DS
+
+|
+
+(
+
+se
+
+1991
+
+61
+
+
